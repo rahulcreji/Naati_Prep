@@ -627,8 +627,11 @@ function formatTime(seconds) {
   return `${Math.floor(seconds / 60)}:${String(Math.floor(seconds % 60)).padStart(2, "0")}`;
 }
 
-function player(conversation, audio, label) {
-  const sound = el("audio", { preload: "none", src: fileUrl(conversation, audio.file) });
+// A recording's player. knownLength (seconds) is for the reader's own recordings: Chrome reports the length of a
+// freshly recorded file as Infinity until it has been played through once
+function player(src, label, knownLength = 0) {
+  const sound = el("audio", { preload: knownLength ? "auto" : "none", src });
+  const length = () => (isFinite(sound.duration) && sound.duration > 0 ? sound.duration : knownLength);
   const button = el("button", { class: "play", type: "button" });
   const seek = el("input", { class: "seek", type: "range", min: "0", max: "100", step: "0.1", value: "0", "aria-label": `${label} position` });
   const time = el("span", { class: "time" }, "0:00");
@@ -637,11 +640,11 @@ function player(conversation, audio, label) {
   speed.value = String(playbackSpeed);
 
   function update() {
-    const position = sound.duration ? (sound.currentTime / sound.duration) * 100 : 0;
+    const position = length() ? Math.min((sound.currentTime / length()) * 100, 100) : 0;
     seek.value = position;
     seek.style.setProperty("--progress", `${position}%`);
-    time.textContent = sound.duration
-      ? `${formatTime(sound.currentTime)} / ${formatTime(sound.duration)}`
+    time.textContent = length()
+      ? `${formatTime(sound.currentTime)} / ${formatTime(length())}`
       : formatTime(sound.currentTime);
   }
 
@@ -654,7 +657,7 @@ function player(conversation, audio, label) {
   // play() is cancelled (and its promise rejected) if the recording is paused before it starts - that is fine
   button.addEventListener("click", () => (sound.paused ? sound.play().catch(() => {}) : sound.pause()));
   seek.addEventListener("input", () => {
-    if (sound.duration) sound.currentTime = (seek.value / 100) * sound.duration;
+    if (length()) sound.currentTime = (seek.value / 100) * length();
   });
   speed.addEventListener("change", () => setSpeed(Number(speed.value)));
   sound.addEventListener("play", () => {
@@ -662,7 +665,10 @@ function player(conversation, audio, label) {
     setPlaying(true);
   });
   sound.addEventListener("pause", () => setPlaying(false));
-  sound.addEventListener("ended", () => setPlaying(false));
+  sound.addEventListener("ended", () => {
+    setPlaying(false);
+    update();
+  });
   sound.addEventListener("timeupdate", update);
   sound.addEventListener("loadedmetadata", update);
   setPlaying(false);
@@ -682,8 +688,145 @@ function part(kind, conversation, segment, text) {
     el("div", { class: "part-label" },
       el("span", {}, isAnswer ? "Model answer" : "Listen"),
       el("span", { class: `lang lang-${languageCode(audio.language)}` }, audio.language)),
-    player(conversation, audio, label),
+    player(fileUrl(conversation, audio.file), label),
     text ? el("p", { class: "part-text", lang: languageCode(audio.language) }, text) : null);
+}
+
+// ---------------------------------------------------------------------------------------------------------
+// Recording your own answer
+//
+// Each segment has a Record button for the reader to record their interpretation and play it back. A recording is
+// kept only in this browser's memory while the dialogue is open: going to another page, Reset or reloading throws
+// it away, and nothing is uploaded.
+
+// The longest recording, so a forgotten one does not keep the microphone on
+const MAX_RECORDING_SECONDS = 180;
+
+const recordingUrls = new Set(); // object URLs of the recordings on this page
+let stopRecording = null; // stops the recording in progress (true: throw it away), if there is one
+let recordingGeneration = 0; // goes up when the page's recordings are thrown away
+
+function discardRecordings() {
+  recordingGeneration += 1;
+  if (stopRecording) stopRecording(true);
+  for (const url of recordingUrls) URL.revokeObjectURL(url);
+  recordingUrls.clear();
+}
+
+function canRecord() {
+  return Boolean(navigator.mediaDevices && navigator.mediaDevices.getUserMedia && window.MediaRecorder);
+}
+
+function microphoneError(error) {
+  if (!canRecord()) return "Recording does not work in this browser. Open the page in Chrome or Safari to record.";
+  const name = error && error.name;
+  if (name === "NotAllowedError" || name === "SecurityError") {
+    return "The microphone is blocked. Allow it for this site in your browser settings, then try again.";
+  }
+  if (name === "NotFoundError" || name === "OverconstrainedError") return "No microphone was found on this device.";
+  return "Could not start the microphone. Close other apps that are using it and try again.";
+}
+
+function recorder(segment) {
+  const language = segment.answer.language;
+  const button = el("button", { class: "record", type: "button" });
+  const message = el("span", { class: "record-status", "aria-live": "polite" });
+  const playback = el("div", { class: "part recording hidden" });
+  let url = null;
+  let recording = false;
+
+  function showIdle() {
+    recording = false;
+    button.disabled = false;
+    button.classList.remove("recording");
+    button.replaceChildren(icon(ICONS.mic), url ? "Record again" : "Record your answer");
+  }
+
+  async function start() {
+    if (stopRecording) stopRecording(false); // one recording at a time: keep the other one
+    stopAllAudio();
+    const generation = recordingGeneration;
+    button.disabled = true;
+    message.textContent = "Starting the microphone…";
+    let stream;
+    let media;
+    try {
+      if (!canRecord()) throw new Error("unsupported");
+      stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+      media = new MediaRecorder(stream);
+    } catch (error) {
+      if (stream) stream.getTracks().forEach((track) => track.stop());
+      message.textContent = microphoneError(error);
+      showIdle();
+      return;
+    }
+    const release = () => stream.getTracks().forEach((track) => track.stop());
+    if (generation !== recordingGeneration) return release(); // the reader left the page meanwhile
+
+    const chunks = [];
+    const started = Date.now();
+    let discard = false;
+    let timer = null;
+
+    function stop(throwAway) {
+      discard = discard || throwAway;
+      if (media.state !== "inactive") media.stop();
+    }
+
+    function tick() {
+      const seconds = (Date.now() - started) / 1000;
+      message.textContent = `Recording… ${formatTime(seconds)}`;
+      if (seconds >= MAX_RECORDING_SECONDS) stop(false);
+    }
+
+    media.addEventListener("dataavailable", (event) => {
+      if (event.data && event.data.size) chunks.push(event.data);
+    });
+    // Also fires if the microphone goes away mid-recording
+    media.addEventListener("stop", () => {
+      clearInterval(timer);
+      release();
+      if (stopRecording === stop) stopRecording = null;
+      if (discard || generation !== recordingGeneration) return;
+      message.textContent = "";
+      const blob = new Blob(chunks, { type: media.mimeType || (chunks[0] && chunks[0].type) || "audio/webm" });
+      if (!blob.size) {
+        message.textContent = "Nothing was recorded. Try again.";
+        showIdle();
+        return;
+      }
+      if (url) {
+        URL.revokeObjectURL(url);
+        recordingUrls.delete(url);
+      }
+      url = URL.createObjectURL(blob);
+      recordingUrls.add(url);
+      playback.replaceChildren(
+        el("div", { class: "part-label" },
+          el("span", {}, "Your recording"),
+          el("span", { class: `lang lang-${languageCode(language)}` }, language)),
+        player(url, `Your recording, segment ${segment.number}`, (Date.now() - started) / 1000));
+      playback.classList.remove("hidden");
+      showIdle();
+    });
+
+    stopRecording = stop;
+    media.start();
+    recording = true;
+    button.disabled = false;
+    button.classList.add("recording");
+    button.replaceChildren(el("span", { class: "rec-dot", "aria-hidden": "true" }), "Stop recording");
+    timer = setInterval(tick, 250);
+    tick();
+  }
+
+  button.addEventListener("click", () => {
+    if (recording && stopRecording) stopRecording(false);
+    else if (!recording) start();
+  });
+  showIdle();
+
+  return { button, message, playback };
 }
 
 // transcript.json (made by pdf_to_audio_enhance_google.py) -> its segments by number, or null if the
@@ -769,9 +912,12 @@ async function showConversation(conversation) {
         onclick: () => setAnswerVisible(item, answerPart.classList.contains("hidden")),
       });
       answers.push(item);
+      const record = recorder(segment);
       bubble.append(
         el("p", { class: "your-turn" }, icon(ICONS.mic), `Your turn: interpret it into ${target}`),
-        item.button,
+        el("div", { class: "turn-actions" }, record.button, item.button),
+        record.message,
+        record.playback,
         answerPart);
       setAnswerVisible(item, false);
     }
@@ -812,6 +958,7 @@ async function showConversation(conversation) {
     onclick: () => {
       resetProgress(conversation);
       stopAllAudio();
+      discardRecordings();
       showConversation(conversation);
     },
   }, icon(ICONS.reset), "Reset");
@@ -883,6 +1030,7 @@ function stopAllAudio() {
 
 function route() {
   stopAllAudio();
+  discardRecordings();
   const path = currentPath();
   const conversation = conversations.find((c) => c.path === path);
   if (conversation) showConversation(conversation);
