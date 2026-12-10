@@ -707,6 +707,7 @@ let stopRecording = null; // stops the recording in progress (true: throw it awa
 let recordingGeneration = 0; // goes up when the page's recordings are thrown away
 
 function discardRecordings() {
+  cancelAutoRecord();
   recordingGeneration += 1;
   if (stopRecording) stopRecording(true);
   for (const url of recordingUrls) URL.revokeObjectURL(url);
@@ -715,6 +716,84 @@ function discardRecordings() {
 
 function canRecord() {
   return Boolean(navigator.mediaDevices && navigator.mediaDevices.getUserMedia && window.MediaRecorder);
+}
+
+// Exam mode, as in the NAATI test: BEEP_DELAY_MS after a question has played to the end a beep sounds and the
+// recording of the reader's answer starts by itself. It is on unless the reader turns it off (remembered).
+const AUTO_RECORD_KEY = "tlf-naati-autorecord-v1";
+const BEEP_DELAY_MS = 200;
+const BEEP_SECONDS = 0.35;
+
+function loadAutoRecord() {
+  try {
+    return localStorage.getItem(AUTO_RECORD_KEY) !== "off";
+  } catch {
+    return true;
+  }
+}
+
+let autoRecord = loadAutoRecord();
+let autoRecordToken = 0; // goes up to cancel a beep and recording that is waiting to start
+let beepContext = null;
+
+function setAutoRecord(on) {
+  autoRecord = on;
+  cancelAutoRecord();
+  try {
+    localStorage.setItem(AUTO_RECORD_KEY, on ? "on" : "off");
+  } catch {
+    // ignore
+  }
+}
+
+function cancelAutoRecord() {
+  autoRecordToken += 1;
+}
+
+// The beep's sound engine. Made when the reader presses Play, so the first beep is not late (starting it takes
+// a moment) and the browser allows its sound
+function beepEngine() {
+  const Context = window.AudioContext || window.webkitAudioContext;
+  if (!Context) return null;
+  beepContext = beepContext || new Context();
+  if (beepContext.state === "suspended") beepContext.resume().catch(() => {});
+  return beepContext;
+}
+
+// A short beep made in the browser (no sound file). Resolves when it has finished, so it is not recorded
+function beep() {
+  const context = beepEngine();
+  if (!context) return Promise.resolve();
+  return context.resume().catch(() => {}).then(() => new Promise((resolve) => {
+    const tone = context.createOscillator();
+    const volume = context.createGain();
+    const now = context.currentTime;
+    tone.type = "sine";
+    tone.frequency.value = 1000;
+    volume.gain.setValueAtTime(0, now);
+    volume.gain.linearRampToValueAtTime(0.3, now + 0.02);
+    volume.gain.setValueAtTime(0.3, now + BEEP_SECONDS - 0.05);
+    volume.gain.linearRampToValueAtTime(0, now + BEEP_SECONDS);
+    tone.connect(volume).connect(context.destination);
+    tone.onended = () => resolve();
+    tone.start(now);
+    tone.stop(now + BEEP_SECONDS);
+    setTimeout(resolve, BEEP_SECONDS * 1000 + 300); // in case onended never fires
+  }));
+}
+
+// Called when a question has played to the end: wait, beep, then start the recorder - unless the reader plays
+// something, records, or leaves the page meanwhile
+function beepThenRecord(record) {
+  if (!autoRecord || !canRecord()) return;
+  cancelAutoRecord();
+  const token = autoRecordToken;
+  setTimeout(async () => {
+    if (token !== autoRecordToken) return;
+    await beep();
+    if (token !== autoRecordToken) return;
+    record.start();
+  }, BEEP_DELAY_MS);
 }
 
 function microphoneError(error) {
@@ -743,6 +822,7 @@ function recorder(segment) {
   }
 
   async function start() {
+    cancelAutoRecord();
     if (stopRecording) stopRecording(false); // one recording at a time: keep the other one
     stopAllAudio();
     const generation = recordingGeneration;
@@ -826,7 +906,11 @@ function recorder(segment) {
   });
   showIdle();
 
-  return { button, message, playback };
+  // start() for exam mode - does nothing if this segment is already recording or its microphone is starting
+  const autoStart = () => {
+    if (!recording && !button.disabled) start();
+  };
+  return { button, message, playback, start: autoStart };
 }
 
 // transcript.json (made by pdf_to_audio_enhance_google.py) -> its segments by number, or null if the
@@ -913,6 +997,8 @@ async function showConversation(conversation) {
       });
       answers.push(item);
       const record = recorder(segment);
+      // Exam mode: the question's end -> a beep -> the recording of the reader's interpretation starts
+      if (questionPart) questionPart.querySelector("audio").addEventListener("ended", () => beepThenRecord(record));
       bubble.append(
         el("p", { class: "your-turn" }, icon(ICONS.mic), `Your turn: interpret it into ${target}`),
         el("div", { class: "turn-actions" }, record.button, item.button),
@@ -950,6 +1036,22 @@ async function showConversation(conversation) {
       },
     }, icon(ICONS.text), "Show text")
     : null;
+
+  const autoToggle = el("button", {
+    class: "button button-outline",
+    type: "button",
+    title: "After each question: a beep, then your answer is recorded automatically, as in the NAATI test",
+    onclick: () => {
+      setAutoRecord(!autoRecord);
+      showAutoToggle();
+    },
+  });
+  function showAutoToggle() {
+    autoToggle.setAttribute("aria-pressed", String(autoRecord));
+    autoToggle.classList.toggle("on", autoRecord);
+    autoToggle.replaceChildren(icon(ICONS.mic), autoRecord ? "Auto-record: On" : "Auto-record: Off");
+  }
+  showAutoToggle();
 
   const reset = el("button", {
     class: "button button-ghost",
@@ -989,7 +1091,7 @@ async function showConversation(conversation) {
   const page = el("div", { class: "container narrow page conversation-page" },
     el("div", { class: "toolbar sticky" },
       el("div", { class: "toolbar-progress" }, counter, bar),
-      el("div", { class: "toolbar-actions" }, textToggle, toggleAll, reset)),
+      el("div", { class: "toolbar-actions" }, canRecord() ? autoToggle : null, textToggle, toggleAll, reset)),
     legend,
     ...segments,
     finished,
@@ -1038,8 +1140,10 @@ function route() {
   else showHome();
 }
 
-// Only one recording plays at a time
+// Only one recording plays at a time. Playing anything also cancels a beep and recording waiting to start
 document.addEventListener("play", (event) => {
+  cancelAutoRecord();
+  if (autoRecord && canRecord()) beepEngine();
   for (const audio of document.querySelectorAll("audio")) {
     if (audio !== event.target) audio.pause();
   }
