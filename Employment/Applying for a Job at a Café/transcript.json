@@ -1,0 +1,200 @@
+{
+  "source_pdf": "t_6b1932f024c88191a5c2c02f955eb5ae.chatgpt",
+  "context": "A person enquires about a job at a café through a friend. They discuss work responsibilities, payment and customer service.",
+  "speakers": [
+    {
+      "name": "Café Manager",
+      "language": "english",
+      "gender": "male"
+    },
+    {
+      "name": "Job Seeker",
+      "language": "malayalam",
+      "gender": "male"
+    }
+  ],
+  "segments": [
+    {
+      "number": 1,
+      "speaker": "Café Manager",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_1_english_question.mp3",
+        "language": "English",
+        "text": "Hello, how can I help you? Are you enquiring about the job vacancy at our café?"
+      },
+      "answer": {
+        "file": "answers/seg_1_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "നമസ്കാരം. നിങ്ങളെ എങ്ങനെയാണ് സഹായിക്കേണ്ടത്? ഞങ്ങളുടെ ഭക്ഷണശാലയിലെ തൊഴിൽ ഒഴിവിനെക്കുറിച്ചാണോ നിങ്ങൾ അന്വേഷിക്കുന്നത്?"
+      }
+    },
+    {
+      "number": 2,
+      "speaker": "Job Seeker",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_2_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "അതെ. എന്റെ ഒരു സുഹൃത്ത് ഇവിടെ ജോലി ചെയ്യുന്നുണ്ട്. അദ്ദേഹമാണ് ഇവിടെ ഒരു ഒഴിവുണ്ടെന്ന് എന്നോട് പറഞ്ഞത്."
+      },
+      "answer": {
+        "file": "answers/seg_2_english_answer.mp3",
+        "language": "English",
+        "text": "Yes. One of my friends works here. He told me that there is a vacancy here."
+      }
+    },
+    {
+      "number": 3,
+      "speaker": "Café Manager",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_3_english_question.mp3",
+        "language": "English",
+        "text": "That's right. We are looking for someone who can help with daily café operations and serve customers."
+      },
+      "answer": {
+        "file": "answers/seg_3_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "അത് ശരിയാണ്. ഭക്ഷണശാലയിലെ ദൈനംദിന പ്രവർത്തനങ്ങളിൽ സഹായിക്കാനും ഉപഭോക്താക്കൾക്ക് സേവനം നൽകാനും കഴിയുന്ന ഒരാളെയാണ് ഞങ്ങൾ അന്വേഷിക്കുന്നത്."
+      }
+    },
+    {
+      "number": 4,
+      "speaker": "Job Seeker",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_4_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "എനിക്ക് ഉപഭോക്താക്കളുമായി ഇടപഴകാൻ താൽപ്പര്യമുണ്ട്. കൂടാതെ ഭക്ഷണശാലയിൽ ജോലി ചെയ്ത കുറച്ച് പരിചയവുമുണ്ട്."
+      },
+      "answer": {
+        "file": "answers/seg_4_english_answer.mp3",
+        "language": "English",
+        "text": "I am interested in interacting with customers. I also have some experience working in a café."
+      }
+    },
+    {
+      "number": 5,
+      "speaker": "Café Manager",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_5_english_question.mp3",
+        "language": "English",
+        "text": "That's good. The responsibilities include taking orders, serving food, cleaning tables and washing dishes when required."
+      },
+      "answer": {
+        "file": "answers/seg_5_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "അത് നല്ലതാണ്. ഭക്ഷണാവശ്യങ്ങൾ കുറിച്ചെടുക്കുക, ഭക്ഷണം വിളമ്പുക, മേശകൾ വൃത്തിയാക്കുക, ആവശ്യമുള്ളപ്പോൾ പാത്രങ്ങൾ കഴുകുക എന്നിവ ഉത്തരവാദിത്തങ്ങളിൽ ഉൾപ്പെടുന്നു."
+      }
+    },
+    {
+      "number": 6,
+      "speaker": "Job Seeker",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_6_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "എനിക്ക് ഈ ജോലികൾ ചെയ്യാൻ കഴിയും. ജോലി സമയവും ആഴ്ചയിൽ ലഭിക്കുന്ന വിശ്രമദിവസവും അറിയാൻ ഞാൻ ആഗ്രഹിക്കുന്നു."
+      },
+      "answer": {
+        "file": "answers/seg_6_english_answer.mp3",
+        "language": "English",
+        "text": "I can do these tasks. I would like to know the working hours and the weekly day off."
+      }
+    },
+    {
+      "number": 7,
+      "speaker": "Café Manager",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_7_english_question.mp3",
+        "language": "English",
+        "text": "The working schedule will be discussed with you. We can also arrange your shifts depending on your availability."
+      },
+      "answer": {
+        "file": "answers/seg_7_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "ജോലി സമയക്രമത്തെക്കുറിച്ച് നിങ്ങളുമായി ചർച്ച ചെയ്യുന്നതായിരിക്കും. നിങ്ങളുടെ ലഭ്യതയ്ക്കനുസരിച്ച് ജോലി സമയങ്ങൾ ക്രമീകരിക്കാനും ഞങ്ങൾക്ക് കഴിയും."
+      }
+    },
+    {
+      "number": 8,
+      "speaker": "Job Seeker",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_8_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "ശരി. ശമ്പളം എങ്ങനെയാണ് നൽകുന്നത്? ആഴ്ചതോറുമാണോ അതോ മാസത്തിലൊരിക്കലാണോ ശമ്പളം ലഭിക്കുന്നത്?"
+      },
+      "answer": {
+        "file": "answers/seg_8_english_answer.mp3",
+        "language": "English",
+        "text": "Okay. How is the salary paid? Will I receive it weekly or monthly?"
+      }
+    },
+    {
+      "number": 9,
+      "speaker": "Café Manager",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_9_english_question.mp3",
+        "language": "English",
+        "text": "We generally process payments according to the agreed payment schedule. I can explain the details before you start."
+      },
+      "answer": {
+        "file": "answers/seg_9_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "സമ്മതിച്ച വേതനക്രമം അനുസരിച്ചാണ് ഞങ്ങൾ സാധാരണയായി പണം നൽകുന്നത്. നിങ്ങൾ ജോലി ആരംഭിക്കുന്നതിന് മുൻപ് ഞാൻ വിശദാംശങ്ങൾ പറഞ്ഞുതരാം."
+      }
+    },
+    {
+      "number": 10,
+      "speaker": "Job Seeker",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_10_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "നന്ദി. എനിക്ക് ഈ ജോലി ചെയ്യാൻ താൽപ്പര്യമുണ്ട്. അടുത്തതായി എന്താണ് ചെയ്യേണ്ടത്?"
+      },
+      "answer": {
+        "file": "answers/seg_10_english_answer.mp3",
+        "language": "English",
+        "text": "Thank you. I am interested in taking this job. What should I do next?"
+      }
+    },
+    {
+      "number": 11,
+      "speaker": "Café Manager",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_11_english_question.mp3",
+        "language": "English",
+        "text": "You can provide your contact details and work experience. We will review your application and contact you."
+      },
+      "answer": {
+        "file": "answers/seg_11_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "നിങ്ങളുടെ ബന്ധപ്പെടാനുള്ള വിവരങ്ങളും തൊഴിൽപരിചയവും നൽകാം. ഞങ്ങൾ നിങ്ങളുടെ അപേക്ഷ പരിശോധിച്ച ശേഷം നിങ്ങളെ ബന്ധപ്പെടുന്നതാണ്."
+      }
+    },
+    {
+      "number": 12,
+      "speaker": "Job Seeker",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_12_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "തീർച്ചയായും. ഈ അവസരം നൽകിയതിന് നന്ദി. നിങ്ങളുടെ മറുപടിക്കായി ഞാൻ കാത്തിരിക്കും."
+      },
+      "answer": {
+        "file": "answers/seg_12_english_answer.mp3",
+        "language": "English",
+        "text": "Certainly. Thank you for giving me this opportunity. I will wait for your response."
+      }
+    }
+  ],
+  "source_url": "https://chatgpt.com/s/t_6b1932f024c88191a5c2c02f955eb5ae",
+  "source_dialogue": 1
+}

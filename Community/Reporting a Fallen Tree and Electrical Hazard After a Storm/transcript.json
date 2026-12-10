@@ -1,0 +1,200 @@
+{
+  "source_pdf": "t_6b185fa7a2208191bc75ee9db22566cf.chatgpt",
+  "context": "A resident contacts the relevant authority after a storm causes a large tree to fall near their property. The fallen tree blocks the driveway and may have affected electrical lines. They request urgent assistance.",
+  "speakers": [
+    {
+      "name": "Council Officer",
+      "language": "english",
+      "gender": "male"
+    },
+    {
+      "name": "Resident",
+      "language": "malayalam",
+      "gender": "male"
+    }
+  ],
+  "segments": [
+    {
+      "number": 1,
+      "speaker": "Council Officer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_1_english_question.mp3",
+        "language": "English",
+        "text": "Good morning. You've reached the local council assistance line. How can I help you? Are you reporting an emergency or requesting maintenance services?"
+      },
+      "answer": {
+        "file": "answers/seg_1_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "സുപ്രഭാതം. നിങ്ങൾ പ്രാദേശിക ഭരണസമിതിയുടെ സഹായവിഭാഗത്തിലേക്കാണ് വിളിച്ചിരിക്കുന്നത്. ഞാൻ നിങ്ങളെ എങ്ങനെയാണ് സഹായിക്കേണ്ടത്? നിങ്ങൾ ഒരു അടിയന്തര സാഹചര്യം അറിയിക്കാനാണോ അതോ അറ്റകുറ്റപ്പണി സേവനങ്ങൾ ആവശ്യപ്പെടാനാണോ വിളിക്കുന്നത്?"
+      }
+    },
+    {
+      "number": 2,
+      "speaker": "Resident",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_2_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "കഴിഞ്ഞ രാത്രിയുണ്ടായ ശക്തമായ കൊടുങ്കാറ്റിനെത്തുടർന്ന് ഞങ്ങളുടെ വീടിന് സമീപമുള്ള ഒരു വലിയ മരം കടപുഴകി വീണു. അത് വാഹനങ്ങൾ പോകുന്ന വഴിയും തടസ്സപ്പെടുത്തിയിട്ടുണ്ട്."
+      },
+      "answer": {
+        "file": "answers/seg_2_english_answer.mp3",
+        "language": "English",
+        "text": "Following a severe storm last night, a large tree near our house was uprooted and fell. It has also blocked the driveway for vehicles."
+      }
+    },
+    {
+      "number": 3,
+      "speaker": "Council Officer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_3_english_question.mp3",
+        "language": "English",
+        "text": "I'm sorry to hear that. Is anyone injured? Also, could you confirm whether the fallen tree has damaged any nearby buildings, vehicles or electrical infrastructure?"
+      },
+      "answer": {
+        "file": "answers/seg_3_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "അതുകേട്ടതിൽ ഖേദിക്കുന്നു. ആർക്കെങ്കിലും പരിക്കേറ്റിട്ടുണ്ടോ? കൂടാതെ വീണ മരം സമീപത്തെ കെട്ടിടങ്ങൾക്കോ വാഹനങ്ങൾക്കോ വൈദ്യുതി സംവിധാനങ്ങൾക്കോ കേടുപാടുകൾ വരുത്തിയിട്ടുണ്ടോ എന്ന് വ്യക്തമാക്കാമോ?"
+      }
+    },
+    {
+      "number": 4,
+      "speaker": "Resident",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_4_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "ഭാഗ്യവശാൽ ആർക്കും പരിക്കേറ്റിട്ടില്ല. എന്നാൽ മരത്തിന്റെ ചില കൊമ്പുകൾ വൈദ്യുതിക്കമ്പികൾക്ക് സമീപമാണ് വീണിരിക്കുന്നത്. അതിനാൽ ഇതൊരു അപകടകരമായ സാഹചര്യമാകുമെന്ന് എനിക്ക് ആശങ്കയുണ്ട്."
+      },
+      "answer": {
+        "file": "answers/seg_4_english_answer.mp3",
+        "language": "English",
+        "text": "Fortunately, nobody has been injured. However, some branches of the tree have fallen close to the electrical wires, so I am concerned that this could be a dangerous situation."
+      }
+    },
+    {
+      "number": 5,
+      "speaker": "Council Officer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_5_english_question.mp3",
+        "language": "English",
+        "text": "Thank you for reporting this. Please stay away from the fallen tree and any nearby electrical wires. Don't attempt to move the branches yourself."
+      },
+      "answer": {
+        "file": "answers/seg_5_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "ഈ വിവരം അറിയിച്ചതിന് നന്ദി. വീണ മരത്തിൽ നിന്നും സമീപത്തുള്ള വൈദ്യുതിക്കമ്പികളിൽ നിന്നും ദയവായി അകലം പാലിക്കുക. കൊമ്പുകൾ സ്വയം മാറ്റാൻ ശ്രമിക്കരുത്."
+      }
+    },
+    {
+      "number": 6,
+      "speaker": "Resident",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_6_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "ഞങ്ങൾ ഇതിനകം തന്നെ ആ സ്ഥലത്തുനിന്ന് മാറിനിൽക്കുന്നുണ്ട്. എന്നാൽ മരം നീക്കം ചെയ്യാതെ വാഹനങ്ങൾ കടന്നുപോകുന്നതിനും സമീപത്തെ വീടുകളിലേക്ക് പ്രവേശിക്കുന്നതിനും തടസ്സമുണ്ടാകും."
+      },
+      "answer": {
+        "file": "answers/seg_6_english_answer.mp3",
+        "language": "English",
+        "text": "We have already stayed away from that area. However, without removing the tree, vehicle movement and access to nearby houses will remain obstructed."
+      }
+    },
+    {
+      "number": 7,
+      "speaker": "Council Officer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_7_english_question.mp3",
+        "language": "English",
+        "text": "I understand. We'll arrange for the relevant council team to assess the damage. Since electrical wires may be affected, we'll also notify the electricity provider."
+      },
+      "answer": {
+        "file": "answers/seg_7_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "എനിക്ക് മനസ്സിലാകുന്നുണ്ട്. നാശനഷ്ടങ്ങൾ വിലയിരുത്തുന്നതിനായി ബന്ധപ്പെട്ട ഭരണസമിതി സംഘത്തെ ഞങ്ങൾ ഏർപ്പാടാക്കാം. വൈദ്യുതിക്കമ്പികൾക്ക് കേടുപാടുകൾ സംഭവിച്ചിരിക്കാൻ സാധ്യതയുള്ളതിനാൽ ഞങ്ങൾ വൈദ്യുതി വിതരണ സ്ഥാപനത്തെയും വിവരം അറിയിക്കും."
+      }
+    },
+    {
+      "number": 8,
+      "speaker": "Resident",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_8_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "വൈദ്യുതി ബന്ധവും പരിശോധിക്കേണ്ടതുണ്ട്. ഞങ്ങളുടെ വീടിന് സമീപമുള്ള വൈദ്യുതി വിതരണം തടസ്സപ്പെട്ടിട്ടുണ്ട്. കഴിയുന്നതും വേഗം വൈദ്യുതി ജീവനക്കാരെ അയച്ച് ആവശ്യമായ പരിശോധന നടത്തണമെന്ന് അഭ്യർത്ഥിക്കുന്നു."
+      },
+      "answer": {
+        "file": "answers/seg_8_english_answer.mp3",
+        "language": "English",
+        "text": "The electricity connection also needs to be checked. The power supply near our house has been disrupted. I request that electricity workers be sent as soon as possible to conduct the necessary inspection."
+      }
+    },
+    {
+      "number": 9,
+      "speaker": "Council Officer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_9_english_question.mp3",
+        "language": "English",
+        "text": "Certainly. I'll mark this as an urgent report and forward the details to the appropriate teams. Could you provide your address and contact number for coordination?"
+      },
+      "answer": {
+        "file": "answers/seg_9_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "തീർച്ചയായും. ഞാനിത് ഒരു അടിയന്തര പരാതിയായി രേഖപ്പെടുത്തി വിവരങ്ങൾ ബന്ധപ്പെട്ട സംഘങ്ങൾക്ക് കൈമാറാം. കാര്യങ്ങൾ ഏകോപിപ്പിക്കുന്നതിനായി നിങ്ങളുടെ വിലാസവും ബന്ധപ്പെടാനുള്ള നമ്പറും നൽകാമോ?"
+      }
+    },
+    {
+      "number": 10,
+      "speaker": "Resident",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_10_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "തീർച്ചയായും. ഞാൻ എന്റെ വിലാസവും ഫോൺ നമ്പറും നൽകാം. പരിശോധനാ സംഘം എപ്പോൾ എത്തുമെന്നും മരം നീക്കം ചെയ്യുന്നതിനുള്ള നടപടികൾ എത്രയും വേഗം ആരംഭിക്കുമോ എന്നും ദയവായി എന്നെ അറിയിക്കണം."
+      },
+      "answer": {
+        "file": "answers/seg_10_english_answer.mp3",
+        "language": "English",
+        "text": "Certainly. I will provide my address and phone number. Please let me know when the inspection team will arrive and whether the procedures to remove the tree will begin as soon as possible."
+      }
+    },
+    {
+      "number": 11,
+      "speaker": "Council Officer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_11_english_question.mp3",
+        "language": "English",
+        "text": "We'll contact you once the team has been assigned. The electricity provider will separately assess the electrical hazard and arrange any necessary repairs."
+      },
+      "answer": {
+        "file": "answers/seg_11_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "സംഘത്തെ നിയോഗിച്ചുകഴിഞ്ഞാൽ ഞങ്ങൾ നിങ്ങളെ ബന്ധപ്പെടും. വൈദ്യുതി വിതരണ സ്ഥാപനം വൈദ്യുതി മൂലമുള്ള അപകടസാധ്യത പ്രത്യേകമായി വിലയിരുത്തുകയും ആവശ്യമായ അറ്റകുറ്റപ്പണികൾ ഏർപ്പാടാക്കുകയും ചെയ്യും."
+      }
+    },
+    {
+      "number": 12,
+      "speaker": "Resident",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_12_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "നന്ദി. ഈ പ്രശ്നം എത്രയും വേഗം പരിഹരിക്കപ്പെടുമെന്ന് പ്രതീക്ഷിക്കുന്നു. പരിശോധന പൂർത്തിയാകുന്നതുവരെ ഞങ്ങൾ സുരക്ഷിതമായ അകലം പാലിക്കുകയും ബന്ധപ്പെട്ട നിർദേശങ്ങൾ അനുസരിക്കുകയും ചെയ്യും."
+      },
+      "answer": {
+        "file": "answers/seg_12_english_answer.mp3",
+        "language": "English",
+        "text": "Thank you. I hope this issue will be resolved as soon as possible. We will maintain a safe distance and follow the relevant instructions until the inspection is completed."
+      }
+    }
+  ],
+  "source_url": "https://chatgpt.com/s/t_6b185fa7a2208191bc75ee9db22566cf",
+  "source_dialogue": 2
+}

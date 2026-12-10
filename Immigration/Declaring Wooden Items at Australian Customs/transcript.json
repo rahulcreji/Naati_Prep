@@ -1,0 +1,200 @@
+{
+  "source_pdf": "t_6b19119b075c8191b4b092a6193634e9.chatgpt",
+  "context": "A Customs Officer and a Traveller discuss declaring wooden items brought from India upon entering Australia.",
+  "speakers": [
+    {
+      "name": "Customs Officer",
+      "language": "english",
+      "gender": "male"
+    },
+    {
+      "name": "Traveller",
+      "language": "malayalam",
+      "gender": "male"
+    }
+  ],
+  "segments": [
+    {
+      "number": 1,
+      "speaker": "Customs Officer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_1_english_question.mp3",
+        "language": "English",
+        "text": "Good morning. Are you carrying any wooden items, food products or other goods that need to be declared when entering Australia?"
+      },
+      "answer": {
+        "file": "answers/seg_1_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "സുപ്രഭാതം. ഓസ്‌ട്രേലിയയിലേക്ക് പ്രവേശിക്കുമ്പോൾ പ്രഖ്യാപിക്കേണ്ട തടികൊണ്ടുള്ള വസ്തുക്കളോ ഭക്ഷ്യവസ്തുക്കളോ മറ്റ് സാധനങ്ങളോ നിങ്ങളുടെ കൈവശമുണ്ടോ?"
+      }
+    },
+    {
+      "number": 2,
+      "speaker": "Traveller",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_2_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "അതെ ഇന്ത്യയിൽ നിന്ന് കൊണ്ടുവന്ന കുറച്ച് തടികൊണ്ടുള്ള കളിപ്പാട്ടങ്ങളും അലങ്കാരവസ്തുക്കളും എന്റെ പക്കലുണ്ട്. അവയെക്കുറിച്ച് അധികൃതരെ അറിയിക്കേണ്ടതുണ്ടോ എന്ന് എനിക്ക് അറിയില്ല."
+      },
+      "answer": {
+        "file": "answers/seg_2_english_answer.mp3",
+        "language": "English",
+        "text": "Yes, I have some wooden toys and decorative items that I brought from India. I am not sure whether I need to inform the authorities about them."
+      }
+    },
+    {
+      "number": 3,
+      "speaker": "Customs Officer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_3_english_question.mp3",
+        "language": "English",
+        "text": "Yes, all wooden products must be declared because they may contain insects or pests that could harm Australia's environment."
+      },
+      "answer": {
+        "file": "answers/seg_3_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "അതെ എല്ലാ തടിയുൽപ്പന്നങ്ങളും പ്രഖ്യാപിക്കേണ്ടതാണ്. കാരണം ഓസ്‌ട്രേലിയയുടെ പരിസ്ഥിതിക്ക് ദോഷമുണ്ടാക്കാൻ സാധ്യതയുള്ള പ്രാണികളോ കീടങ്ങളോ അവയിൽ ഉണ്ടായേക്കാം."
+      }
+    },
+    {
+      "number": 4,
+      "speaker": "Traveller",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_4_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "ഈ വസ്തുക്കളെല്ലാം ഇന്ത്യയിൽ നിർമ്മിച്ചതാണ്. ചിലത് കുട്ടികൾക്കുള്ള കളിപ്പാട്ടങ്ങളാണ്. മറ്റുള്ളവ വീട്ടിൽ അലങ്കാരത്തിനായി ഉപയോഗിക്കുന്ന ചെറിയ വസ്തുക്കളാണ്."
+      },
+      "answer": {
+        "file": "answers/seg_4_english_answer.mp3",
+        "language": "English",
+        "text": "All these items were made in India. Some are toys for children. Others are small decorative objects used at home."
+      }
+    },
+    {
+      "number": 5,
+      "speaker": "Customs Officer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_5_english_question.mp3",
+        "language": "English",
+        "text": "Have these wooden items been treated or polished? We need to check whether they contain untreated timber, soil or any harmful biological material."
+      },
+      "answer": {
+        "file": "answers/seg_5_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "ഈ തടിവസ്തുക്കൾ സംസ്കരിക്കുകയോ മിനുക്കുകയോ ചെയ്തിട്ടുണ്ടോ? സംസ്കരിക്കാത്ത തടിയോ മണ്ണോ ദോഷകരമായ ജൈവവസ്തുക്കളോ അവയിൽ അടങ്ങിയിട്ടുണ്ടോ എന്ന് ഞങ്ങൾക്ക് പരിശോധിക്കേണ്ടതുണ്ട്."
+      }
+    },
+    {
+      "number": 6,
+      "speaker": "Traveller",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_6_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "ചില കളിപ്പാട്ടങ്ങൾ മിനുക്കിയിട്ടുണ്ട്. എന്നാൽ മറ്റുള്ളവയ്ക്ക് പ്രത്യേകമായ സംസ്കരണമൊന്നും നടത്തിയിട്ടില്ല. ആവശ്യമെങ്കിൽ പരിശോധനയ്ക്കായി എല്ലാ വസ്തുക്കളും പുറത്തെടുത്ത് കാണിക്കാം."
+      },
+      "answer": {
+        "file": "answers/seg_6_english_answer.mp3",
+        "language": "English",
+        "text": "Some toys have been polished, but the others have not undergone any special treatment. I can take all the items out for inspection if necessary."
+      }
+    },
+    {
+      "number": 7,
+      "speaker": "Customs Officer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_7_english_question.mp3",
+        "language": "English",
+        "text": "Please place all the items on the inspection counter. We need to examine them before deciding whether they can be brought into the country."
+      },
+      "answer": {
+        "file": "answers/seg_7_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "ദയവായി എല്ലാ വസ്തുക്കളും പരിശോധനാ മേശപ്പുറത്ത് വയ്ക്കുക. അവ രാജ്യത്തേക്ക് കൊണ്ടുവരാൻ അനുവദിക്കാമോ എന്ന് തീരുമാനിക്കുന്നതിന് മുൻപ് ഞങ്ങൾക്ക് പരിശോധിക്കേണ്ടതുണ്ട്."
+      }
+    },
+    {
+      "number": 8,
+      "speaker": "Traveller",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_8_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "ഇവയൊന്നും വിൽക്കാനുള്ളതല്ല. കുടുംബാംഗങ്ങൾക്കും കുട്ടികൾക്കും സമ്മാനമായി നൽകാനാണ് കൊണ്ടുവന്നത്. അതിനാൽ വാണിജ്യ ആവശ്യങ്ങൾക്കുള്ള പ്രത്യേക അനുമതി ആവശ്യമുണ്ടോ?"
+      },
+      "answer": {
+        "file": "answers/seg_8_english_answer.mp3",
+        "language": "English",
+        "text": "None of these items are for sale. I brought them as gifts for family members and children. Therefore, is special permission required for commercial purposes?"
+      }
+    },
+    {
+      "number": 9,
+      "speaker": "Customs Officer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_9_english_question.mp3",
+        "language": "English",
+        "text": "If these are personal gifts, commercial permits may not be necessary. However, they must still comply with Australia's biosecurity regulations."
+      },
+      "answer": {
+        "file": "answers/seg_9_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "ഇവ വ്യക്തിപരമായ സമ്മാനങ്ങളാണെങ്കിൽ വാണിജ്യ ആവശ്യങ്ങൾക്കുള്ള അനുമതിപത്രങ്ങൾ വേണ്ടി വന്നേക്കില്ല. എന്നിരുന്നാലും അവ ഓസ്‌ട്രേലിയയുടെ ജൈവസുരക്ഷാ ചട്ടങ്ങൾ പാലിച്ചിരിക്കണം."
+      }
+    },
+    {
+      "number": 10,
+      "speaker": "Traveller",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_10_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "മനസ്സിലായി. ഏതെങ്കിലും വസ്തുക്കൾ കൊണ്ടുവരാൻ അനുവാദമില്ലെന്ന് പരിശോധനയിൽ കണ്ടെത്തിയാൽ അവയ്ക്ക് എന്ത് സംഭവിക്കും? അവ തിരികെ അയയ്ക്കേണ്ടി വരുമോ?"
+      },
+      "answer": {
+        "file": "answers/seg_10_english_answer.mp3",
+        "language": "English",
+        "text": "I understand. If the inspection finds that any items are not permitted to be brought in, what will happen to them? Will they have to be sent back?"
+      }
+    },
+    {
+      "number": 11,
+      "speaker": "Customs Officer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_11_english_question.mp3",
+        "language": "English",
+        "text": "Depending on the inspection results, restricted items may need to be treated, sent back or surrendered to the authorities. We will explain the available options."
+      },
+      "answer": {
+        "file": "answers/seg_11_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "പരിശോധനാഫലത്തെ ആശ്രയിച്ച് നിയന്ത്രിത വസ്തുക്കൾ സംസ്കരിക്കുകയോ തിരികെ അയയ്ക്കുകയോ അധികാരികൾക്ക് കൈമാറുകയോ ചെയ്യേണ്ടി വന്നേക്കാം. ലഭ്യമായ മാർഗങ്ങൾ ഞങ്ങൾ വിശദീകരിക്കുന്നതാണ്."
+      }
+    },
+    {
+      "number": 12,
+      "speaker": "Traveller",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_12_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "ശരി. ആവശ്യമായ എല്ലാ നടപടികളും ഞാൻ പാലിക്കാം. നിയമങ്ങൾ ലംഘിക്കാൻ എനിക്ക് താൽപര്യമില്ല. പരിശോധനയുമായി പൂർണ്ണമായി സഹകരിക്കാം. നന്ദി."
+      },
+      "answer": {
+        "file": "answers/seg_12_english_answer.mp3",
+        "language": "English",
+        "text": "All right. I will follow all the required procedures. I do not want to break any rules. I will fully cooperate with the inspection. Thank you."
+      }
+    }
+  ],
+  "source_url": "https://chatgpt.com/s/t_6b19119b075c8191b4b092a6193634e9",
+  "source_dialogue": 1
+}

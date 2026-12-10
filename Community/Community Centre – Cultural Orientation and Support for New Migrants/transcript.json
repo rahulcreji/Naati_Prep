@@ -1,0 +1,200 @@
+{
+  "source_pdf": "t_6b192d801c6481918794f4cf27e3b492.chatgpt",
+  "context": "A newly arrived migrant speaks with a community centre officer about cultural orientation, English classes, and support services available in Australia.",
+  "speakers": [
+    {
+      "name": "Community centre officer",
+      "language": "english",
+      "gender": "male"
+    },
+    {
+      "name": "Newly arrived migrant",
+      "language": "malayalam",
+      "gender": "male"
+    }
+  ],
+  "segments": [
+    {
+      "number": 1,
+      "speaker": "Community centre officer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_1_english_question.mp3",
+        "language": "English",
+        "text": "Good morning. Welcome to our community centre. We provide cultural orientation, English classes and information about services available to new migrants."
+      },
+      "answer": {
+        "file": "answers/seg_1_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "സുപ്രഭാതം. ഞങ്ങളുടെ സാമൂഹിക കേന്ദ്രത്തിലേക്ക് സ്വാഗതം. പുതിയ കുടിയേറ്റക്കാർക്കായി സാംസ്കാരിക പരിചയപ്പെടുത്തൽ, ഇംഗ്ലീഷ് പരിശീലനം, ലഭ്യമായ സേവനങ്ങളെക്കുറിച്ചുള്ള വിവരങ്ങൾ എന്നിവ ഞങ്ങൾ നൽകുന്നുണ്ട്."
+      }
+    },
+    {
+      "number": 2,
+      "speaker": "Newly arrived migrant",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_2_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "നന്ദി. ഞാൻ അടുത്തിടെയാണ് ഓസ്‌ട്രേലിയയിൽ എത്തിയത്. ഇവിടെ ലഭ്യമായ സേവനങ്ങളെക്കുറിച്ചും പുതിയ സാഹചര്യങ്ങളുമായി എങ്ങനെ പൊരുത്തപ്പെടാമെന്നും അറിയാൻ ഞാൻ ആഗ്രഹിക്കുന്നു."
+      },
+      "answer": {
+        "file": "answers/seg_2_english_answer.mp3",
+        "language": "English",
+        "text": "Thank you. I recently arrived in Australia. I would like to know about the services available here and how to adjust to the new environment."
+      }
+    },
+    {
+      "number": 3,
+      "speaker": "Community centre officer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_3_english_question.mp3",
+        "language": "English",
+        "text": "We conduct cultural orientation programmes to help new migrants understand Australian culture, community activities and available support services."
+      },
+      "answer": {
+        "file": "answers/seg_3_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "ഓസ്‌ട്രേലിയൻ സംസ്കാരം, സാമൂഹിക പ്രവർത്തനങ്ങൾ, ലഭ്യമായ സഹായ സേവനങ്ങൾ എന്നിവ മനസ്സിലാക്കാൻ പുതിയ കുടിയേറ്റക്കാരെ സഹായിക്കുന്നതിനായി ഞങ്ങൾ സാംസ്കാരിക പരിചയപ്പെടുത്തൽ പരിപാടികൾ നടത്താറുണ്ട്."
+      }
+    },
+    {
+      "number": 4,
+      "speaker": "Newly arrived migrant",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_4_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "എനിക്ക് ഇംഗ്ലീഷ് ഭാഷ മെച്ചപ്പെടുത്തേണ്ടതുണ്ട്. ഇവിടെ സൗജന്യമായി ഇംഗ്ലീഷ് പഠിക്കാനുള്ള പരിശീലന പരിപാടികൾ ലഭ്യമാണോ?"
+      },
+      "answer": {
+        "file": "answers/seg_4_english_answer.mp3",
+        "language": "English",
+        "text": "I need to improve my English language skills. Are free classes available here to learn English?"
+      }
+    },
+    {
+      "number": 5,
+      "speaker": "Community centre officer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_5_english_question.mp3",
+        "language": "English",
+        "text": "Yes, we have English language programmes for eligible migrants. These classes can help you improve your communication skills and become more confident."
+      },
+      "answer": {
+        "file": "answers/seg_5_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "അതെ. അർഹരായ കുടിയേറ്റക്കാർക്കായി ഞങ്ങൾക്ക് ഇംഗ്ലീഷ് ഭാഷാ പഠന പരിപാടികളുണ്ട്. ആശയവിനിമയ കഴിവുകൾ മെച്ചപ്പെടുത്താനും കൂടുതൽ ആത്മവിശ്വാസം നേടാനും ഈ പരിശീലനം നിങ്ങളെ സഹായിക്കും."
+      }
+    },
+    {
+      "number": 6,
+      "speaker": "Newly arrived migrant",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_6_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "അത് വളരെ പ്രയോജനകരമാണ്. കൂടാതെ എനിക്ക് ജോലി അന്വേഷിക്കാനും ഇവിടെ എന്റെ മുൻകാല തൊഴിൽ പരിചയം ഉപയോഗപ്പെടുത്താനും സഹായം ആവശ്യമുണ്ട്."
+      },
+      "answer": {
+        "file": "answers/seg_6_english_answer.mp3",
+        "language": "English",
+        "text": "That would be very beneficial. In addition, I need help to search for a job and utilise my previous work experience here."
+      }
+    },
+    {
+      "number": 7,
+      "speaker": "Community centre officer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_7_english_question.mp3",
+        "language": "English",
+        "text": "We offer job assistance and information about employment opportunities. We also conduct workshops to help migrants prepare for employment."
+      },
+      "answer": {
+        "file": "answers/seg_7_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "ഞങ്ങൾ തൊഴിൽ സഹായവും തൊഴിലവസരങ്ങളെക്കുറിച്ചുള്ള വിവരങ്ങളും നൽകുന്നുണ്ട്. തൊഴിലിനായി തയ്യാറെടുക്കാൻ കുടിയേറ്റക്കാരെ സഹായിക്കുന്നതിന് ഞങ്ങൾ ശിൽപ്പശാലകളും നടത്താറുണ്ട്."
+      }
+    },
+    {
+      "number": 8,
+      "speaker": "Newly arrived migrant",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_8_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "എന്റെ നാട്ടിൽ നേടിയ യോഗ്യതകൾക്ക് ഇവിടെ അംഗീകാരം ലഭിക്കുമോ? അതിനായി എന്തെങ്കിലും പ്രത്യേക വിലയിരുത്തൽ നടത്തേണ്ടതുണ്ടോ?"
+      },
+      "answer": {
+        "file": "answers/seg_8_english_answer.mp3",
+        "language": "English",
+        "text": "Will the qualifications obtained in my home country be recognised here? Do I need to undergo any specific assessment for that?"
+      }
+    },
+    {
+      "number": 9,
+      "speaker": "Community centre officer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_9_english_question.mp3",
+        "language": "English",
+        "text": "Certain professional qualifications require formal skills assessment in Australia. The relevant professional body can provide information about the recognition process."
+      },
+      "answer": {
+        "file": "answers/seg_9_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "ഓസ്‌ട്രേലിയയിൽ ചില തൊഴിൽപരമായ യോഗ്യതകൾക്ക് ഔദ്യോഗിക നൈപുണ്യ വിലയിരുത്തൽ ആവശ്യമാണ്. ബന്ധപ്പെട്ട തൊഴിൽ സംഘടനയ്ക്ക് അംഗീകാര നടപടിക്രമങ്ങളെക്കുറിച്ചുള്ള വിവരങ്ങൾ നൽകാൻ കഴിയും."
+      }
+    },
+    {
+      "number": 10,
+      "speaker": "Newly arrived migrant",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_10_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "ശരി. അത്തരം വിലയിരുത്തലിന് എങ്ങനെ അപേക്ഷിക്കാമെന്നും ആവശ്യമായ രേഖകൾ ഏതൊക്കെയാണെന്നും അറിയാൻ എനിക്ക് താൽപര്യമുണ്ട്."
+      },
+      "answer": {
+        "file": "answers/seg_10_english_answer.mp3",
+        "language": "English",
+        "text": "Alright. I would like to know how to apply for such an assessment and what documents are required."
+      }
+    },
+    {
+      "number": 11,
+      "speaker": "Community centre officer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_11_english_question.mp3",
+        "language": "English",
+        "text": "We can guide you to the relevant organisation. You can also attend our free information sessions to understand the application process."
+      },
+      "answer": {
+        "file": "answers/seg_11_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "ബന്ധപ്പെട്ട സ്ഥാപനത്തിലേക്ക് ഞങ്ങൾ നിങ്ങൾക്ക് മാർഗനിർദേശം നൽകാം. അപേക്ഷാ നടപടിക്രമങ്ങൾ മനസ്സിലാക്കാൻ ഞങ്ങളുടെ സൗജന്യ വിവരദാന പരിപാടികളിലും നിങ്ങൾക്ക് പങ്കെടുക്കാവുന്നതാണ്."
+      }
+    },
+    {
+      "number": 12,
+      "speaker": "Newly arrived migrant",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_12_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "വളരെ നന്ദി. ഇവിടെ പുതിയ ജീവിതം ആരംഭിക്കാനും ജോലി കണ്ടെത്താനും ഈ സേവനങ്ങൾ എനിക്ക് ഏറെ സഹായകരമാകും."
+      },
+      "answer": {
+        "file": "answers/seg_12_english_answer.mp3",
+        "language": "English",
+        "text": "Thank you very much. These services will be very helpful for me to start a new life and find a job here."
+      }
+    }
+  ],
+  "source_url": "https://chatgpt.com/s/t_6b192d801c6481918794f4cf27e3b492",
+  "source_dialogue": 1
+}

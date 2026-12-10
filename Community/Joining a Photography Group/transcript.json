@@ -1,0 +1,170 @@
+{
+  "source_pdf": "t_6b185fa7a2208191bc75ee9db22566cf.chatgpt",
+  "context": "A person enquires about joining a local photography group that organises exhibitions and monthly photography competitions.",
+  "speakers": [
+    {
+      "name": "Club Representative",
+      "language": "english",
+      "gender": "male"
+    },
+    {
+      "name": "Client",
+      "language": "malayalam",
+      "gender": "male"
+    }
+  ],
+  "segments": [
+    {
+      "number": 1,
+      "speaker": "Club Representative",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_1_english_question.mp3",
+        "language": "English",
+        "text": "Good morning. Welcome to our photography club. How can I help you? Are you interested in joining our group or enquiring about our upcoming photography exhibitions?"
+      },
+      "answer": {
+        "file": "answers/seg_1_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "സുപ്രഭാതം. ഞങ്ങളുടെ ഛായാഗ്രഹണ സമിതിയിലേക്ക് സ്വാഗതം. ഞാൻ നിങ്ങളെ എങ്ങനെയാണ് സഹായിക്കേണ്ടത്? ഞങ്ങളുടെ സംഘത്തിൽ ചേരാനാണോ അതോ വരാനിരിക്കുന്ന ഛായാഗ്രഹണ പ്രദർശനങ്ങളെക്കുറിച്ച് അറിയാനാണോ താല്പര്യം?"
+      }
+    },
+    {
+      "number": 2,
+      "speaker": "Client",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_2_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "അതെ. എനിക്ക് ഛായാഗ്രഹണത്തിൽ വളരെയധികം താല്പര്യമുണ്ട്. നിങ്ങളുടെ സമിതി സംഘടിപ്പിക്കുന്ന പ്രദർശനങ്ങളെയും മത്സരങ്ങളെയും കുറിച്ച് അറിയാനും അംഗത്വമെടുക്കാനും ഞാൻ ആഗ്രഹിക്കുന്നു."
+      },
+      "answer": {
+        "file": "answers/seg_2_english_answer.mp3",
+        "language": "English",
+        "text": "Yes. I am very interested in photography. I would like to learn about the exhibitions and competitions organised by your club and become a member."
+      }
+    },
+    {
+      "number": 3,
+      "speaker": "Club Representative",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_3_english_question.mp3",
+        "language": "English",
+        "text": "That's wonderful. We organise photography exhibitions every two months and hold competitions monthly. These activities help members improve their skills and gain confidence."
+      },
+      "answer": {
+        "file": "answers/seg_3_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "അത് വളരെ നല്ലതാണ്. ഞങ്ങൾ രണ്ടു മാസത്തിലൊരിക്കൽ ഛായാഗ്രഹണ പ്രദർശനങ്ങളും എല്ലാ മാസവും മത്സരങ്ങളും സംഘടിപ്പിക്കാറുണ്ട്. ഈ പ്രവർത്തനങ്ങൾ അംഗങ്ങളെ അവരുടെ കഴിവുകൾ മെച്ചപ്പെടുത്താനും ആത്മവിശ്വാസം നേടാനും സഹായിക്കും."
+      }
+    },
+    {
+      "number": 4,
+      "speaker": "Client",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_4_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "മത്സരങ്ങളിൽ പങ്കെടുക്കാൻ മുൻപരിചയം ആവശ്യമുണ്ടോ? ഞാൻ ഇപ്പോൾ ഛായാഗ്രഹണം പഠിച്ചുകൊണ്ടിരിക്കുകയാണ്. എന്റെ ചിത്രങ്ങൾ മറ്റുള്ളവരുമായി പങ്കുവെച്ച് അവരുടെ അഭിപ്രായങ്ങൾ അറിയാൻ ഞാൻ ആഗ്രഹിക്കുന്നു."
+      },
+      "answer": {
+        "file": "answers/seg_4_english_answer.mp3",
+        "language": "English",
+        "text": "Is previous experience necessary to participate in competitions? I am currently learning photography. I would like to share my pictures with others and receive their feedback."
+      }
+    },
+    {
+      "number": 5,
+      "speaker": "Club Representative",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_5_english_question.mp3",
+        "language": "English",
+        "text": "Not at all. Beginners are welcome. We encourage everyone to participate, regardless of their experience. You will also get opportunities to learn from experienced photographers."
+      },
+      "answer": {
+        "file": "answers/seg_5_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "ഒട്ടും ആവശ്യമില്ല. തുടക്കക്കാരെ ഞങ്ങൾ സ്വാഗതം ചെയ്യുന്നു. മുൻപരിചയം നോക്കാതെ പങ്കെടുക്കാൻ ഞങ്ങൾ എല്ലാവരെയും പ്രോത്സാഹിപ്പിക്കുന്നു. പരിചയസമ്പന്നരായ ഛായാഗ്രാഹകരിൽ നിന്ന് പഠിക്കാനുള്ള അവസരങ്ങളും നിങ്ങൾക്ക് ലഭിക്കും."
+      }
+    },
+    {
+      "number": 6,
+      "speaker": "Client",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_6_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "അംഗത്വമെടുക്കുന്നതിനുള്ള നടപടിക്രമം എന്താണ്? നേരിട്ട് സമിതിയിൽ വരണമോ അതോ അന്തർജാലം വഴി പേര് ചേർക്കാൻ കഴിയുമോ? പേര് ചേർക്കാനുള്ള കണ്ണി എനിക്ക് അയച്ചുതരാമോ?"
+      },
+      "answer": {
+        "file": "answers/seg_6_english_answer.mp3",
+        "language": "English",
+        "text": "What is the procedure for getting membership? Do I need to come to the club in person, or can I register online? Could you send me the registration link?"
+      }
+    },
+    {
+      "number": 7,
+      "speaker": "Club Representative",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_7_english_question.mp3",
+        "language": "English",
+        "text": "Certainly. You can register online by completing the application form. On your first visit, we will also introduce you to the group and explain our activities."
+      },
+      "answer": {
+        "file": "answers/seg_7_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "തീർച്ചയായും. അപേക്ഷാ പത്രിക പൂരിപ്പിച്ച് നിങ്ങൾക്ക് അന്തർജാലം വഴി പേര് ചേർക്കാം. നിങ്ങളുടെ ആദ്യ സന്ദർശനത്തിൽ ഞങ്ങൾ നിങ്ങളെ സംഘത്തിന് പരിചയപ്പെടുത്തുകയും ഞങ്ങളുടെ പ്രവർത്തനങ്ങൾ വിശദീകരിക്കുകയും ചെയ്യും."
+      }
+    },
+    {
+      "number": 8,
+      "speaker": "Client",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_8_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "വളരെ നല്ലത്. ദയവായി പേര് ചേർക്കാനുള്ള കണ്ണി എനിക്ക് അയച്ചുതരൂ. ഛായാഗ്രഹണ പരിപാടികളിലും പ്രതിമാസ മത്സരങ്ങളിലും പങ്കെടുക്കാൻ ഞാൻ വളരെ ആവേശത്തിലാണ്."
+      },
+      "answer": {
+        "file": "answers/seg_8_english_answer.mp3",
+        "language": "English",
+        "text": "That's great. Please send me the registration link. I am very excited to participate in photography events and monthly competitions."
+      }
+    },
+    {
+      "number": 9,
+      "speaker": "Club Representative",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_9_english_question.mp3",
+        "language": "English",
+        "text": "Of course. I will send you the link shortly. Once you complete the registration, we will contact you with information about the next meeting and upcoming events."
+      },
+      "answer": {
+        "file": "answers/seg_9_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "തീർച്ചയായും. ഞാൻ ഉടൻ തന്നെ നിങ്ങൾക്ക് കണ്ണി അയച്ചുതരാം. നിങ്ങൾ പേര് ചേർത്തുകഴിഞ്ഞാൽ അടുത്ത യോഗത്തെക്കുറിച്ചും വരാനിരിക്കുന്ന പരിപാടികളെക്കുറിച്ചുമുള്ള വിവരങ്ങളുമായി ഞങ്ങൾ ബന്ധപ്പെടും."
+      }
+    },
+    {
+      "number": 10,
+      "speaker": "Client",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_10_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "നന്ദി. നിങ്ങളുടെ സംഘത്തിൽ ചേരാനും മറ്റ് ഛായാഗ്രഹണ പ്രേമികളെ പരിചയപ്പെടാനും എനിക്ക് വളരെ സന്തോഷമുണ്ട്. അടുത്ത യോഗത്തിൽ എല്ലാവരെയും കാണാമെന്ന് പ്രതീക്ഷിക്കുന്നു."
+      },
+      "answer": {
+        "file": "answers/seg_10_english_answer.mp3",
+        "language": "English",
+        "text": "Thank you. I am very happy to join your group and meet other photography enthusiasts. I hope to see everyone at the next meeting."
+      }
+    }
+  ],
+  "source_url": "https://chatgpt.com/s/t_6b185fa7a2208191bc75ee9db22566cf",
+  "source_dialogue": 1
+}

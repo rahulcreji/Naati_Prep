@@ -1,0 +1,200 @@
+{
+  "source_pdf": "t_6b1933c1b90c81919245343f297f4b8f.chatgpt",
+  "context": "An employee approaches a union representative to discuss workplace conditions, break times and concerns about raising issues with the employer.",
+  "speakers": [
+    {
+      "name": "Union Representative",
+      "language": "english",
+      "gender": "male"
+    },
+    {
+      "name": "Employee",
+      "language": "malayalam",
+      "gender": "male"
+    }
+  ],
+  "segments": [
+    {
+      "number": 1,
+      "speaker": "Union Representative",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_1_english_question.mp3",
+        "language": "English",
+        "text": "Good morning. How can I help you today? Are you having any difficulties with your workplace conditions?"
+      },
+      "answer": {
+        "file": "answers/seg_1_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "സുപ്രഭാതം. ഇന്ന് ഞാൻ നിങ്ങളെ എങ്ങനെയാണ് സഹായിക്കേണ്ടത്? നിങ്ങളുടെ ജോലിസ്ഥലത്തെ സാഹചര്യങ്ങളുമായി ബന്ധപ്പെട്ട് എന്തെങ്കിലും ബുദ്ധിമുട്ടുകൾ നേരിടുന്നുണ്ടോ?"
+      }
+    },
+    {
+      "number": 2,
+      "speaker": "Employee",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_2_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "അതെ. ജോലി സമയവും ഇടവേളകളും സംബന്ധിച്ച് ചില ആശങ്കകളുണ്ട്. എന്റെ നിലവിലെ തൊഴിൽ സാഹചര്യങ്ങളെക്കുറിച്ച് കൂടുതൽ വ്യക്തത ലഭിക്കാനാണ് ഞാൻ ആഗ്രഹിക്കുന്നത്."
+      },
+      "answer": {
+        "file": "answers/seg_2_english_answer.mp3",
+        "language": "English",
+        "text": "Yes. I have some concerns about working hours and breaks. I would like to get more clarity about my current working conditions."
+      }
+    },
+    {
+      "number": 3,
+      "speaker": "Union Representative",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_3_english_question.mp3",
+        "language": "English",
+        "text": "I understand. Your workplace conditions should be clearly established, and your employer should understand their responsibilities under the applicable employment arrangements."
+      },
+      "answer": {
+        "file": "answers/seg_3_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "എനിക്ക് മനസ്സിലാകുന്നു. നിങ്ങളുടെ ജോലിസ്ഥലത്തെ സാഹചര്യങ്ങൾ വ്യക്തമായി നിശ്ചയിച്ചിരിക്കണം. ബാധകമായ തൊഴിൽ വ്യവസ്ഥകൾ പ്രകാരമുള്ള ഉത്തരവാദിത്തങ്ങളെക്കുറിച്ച് തൊഴിലുടമയ്ക്ക് വ്യക്തമായ ധാരണ ഉണ്ടായിരിക്കണം."
+      }
+    },
+    {
+      "number": 4,
+      "speaker": "Employee",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_4_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "എന്റെ ജോലിക്കിടയിൽ ഇടവേള ലഭിക്കുന്ന സമയമാണ് പ്രധാന പ്രശ്നം. രാവിലെ പത്തു മണി മുതൽ പന്ത്രണ്ടു മണി വരെയുള്ള സമയത്താണ് ഇടവേള ലഭിക്കുന്നതെങ്കിൽ എനിക്ക് കൂടുതൽ സൗകര്യമായിരിക്കും."
+      },
+      "answer": {
+        "file": "answers/seg_4_english_answer.mp3",
+        "language": "English",
+        "text": "The main issue is the timing of my break during work. It would be more convenient for me if I could get my break between 10 am and 12 pm."
+      }
+    },
+    {
+      "number": 5,
+      "speaker": "Union Representative",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_5_english_question.mp3",
+        "language": "English",
+        "text": "We can discuss this with your employer. If the break cannot be provided at that time, you may discuss an alternative arrangement."
+      },
+      "answer": {
+        "file": "answers/seg_5_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "നമുക്ക് ഈ വിഷയം നിങ്ങളുടെ തൊഴിലുടമയുമായി ചർച്ച ചെയ്യാം. ആ സമയത്ത് ഇടവേള നൽകാൻ കഴിയുന്നില്ലെങ്കിൽ മറ്റൊരു ക്രമീകരണത്തെക്കുറിച്ച് നിങ്ങൾക്ക് ചർച്ച ചെയ്യാവുന്നതാണ്."
+      }
+    },
+    {
+      "number": 6,
+      "speaker": "Employee",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_6_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "തൊഴിൽ സാഹചര്യങ്ങളെക്കുറിച്ച് സംസാരിക്കുന്നത് എന്റെ ജോലിയെ ബാധിക്കുമോ എന്ന് എനിക്ക് ആശങ്കയുണ്ട്. സ്ഥാപനത്തിന് സാമ്പത്തിക ബുദ്ധിമുട്ടുകളുണ്ടെങ്കിൽ എന്തായിരിക്കും സംഭവിക്കുക?"
+      },
+      "answer": {
+        "file": "answers/seg_6_english_answer.mp3",
+        "language": "English",
+        "text": "I am concerned whether discussing my working conditions will affect my job. What would happen if the organisation is facing financial difficulties?"
+      }
+    },
+    {
+      "number": 7,
+      "speaker": "Union Representative",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_7_english_question.mp3",
+        "language": "English",
+        "text": "Your concerns should be discussed properly. However, the organisation's financial position and your employment conditions are separate matters that need to be considered."
+      },
+      "answer": {
+        "file": "answers/seg_7_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "നിങ്ങളുടെ ആശങ്കകൾ ശരിയായ രീതിയിൽ ചർച്ച ചെയ്യപ്പെടണം. എന്നിരുന്നാലും സ്ഥാപനത്തിന്റെ സാമ്പത്തിക സ്ഥിതിയും നിങ്ങളുടെ തൊഴിൽ സാഹചര്യങ്ങളും പ്രത്യേകം പരിഗണിക്കേണ്ട വ്യത്യസ്ത വിഷയങ്ങളാണ്."
+      }
+    },
+    {
+      "number": 8,
+      "speaker": "Employee",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_8_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "എന്റെ ജോലിക്ക് ഞാൻ വലിയ പ്രാധാന്യം നൽകുന്നുണ്ട്. അതിനാൽ എന്റെ തൊഴിൽ സുരക്ഷിതമായിരിക്കണമെന്നും നിലവിലുള്ള സാഹചര്യങ്ങൾ മെച്ചപ്പെടണമെന്നും ഞാൻ ആഗ്രഹിക്കുന്നു."
+      },
+      "answer": {
+        "file": "answers/seg_8_english_answer.mp3",
+        "language": "English",
+        "text": "My job is very important to me. Therefore, I want my employment to remain secure and my existing conditions to improve."
+      }
+    },
+    {
+      "number": 9,
+      "speaker": "Union Representative",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_9_english_question.mp3",
+        "language": "English",
+        "text": "You can raise your concerns through the appropriate channels. If necessary, the union can also help you communicate with your employer."
+      },
+      "answer": {
+        "file": "answers/seg_9_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "അനുയോജ്യമായ മാർഗങ്ങളിലൂടെ നിങ്ങളുടെ ആശങ്കകൾ ഉന്നയിക്കാവുന്നതാണ്. ആവശ്യമെങ്കിൽ തൊഴിലുടമയുമായി ആശയവിനിമയം നടത്താൻ തൊഴിലാളി സംഘടനയ്ക്കും നിങ്ങളെ സഹായിക്കാനാകും."
+      }
+    },
+    {
+      "number": 10,
+      "speaker": "Employee",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_10_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "എന്നാൽ എന്റെ ആശങ്കകൾ അറിയിച്ചാൽ തൊഴിലുടമയുമായി അഭിപ്രായവ്യത്യാസമുണ്ടാകുമോ എന്ന് എനിക്ക് ഭയമുണ്ട്. അതിനാൽ എങ്ങനെ മുന്നോട്ടുപോകണമെന്ന് അറിയാൻ ഞാൻ ആഗ്രഹിക്കുന്നു."
+      },
+      "answer": {
+        "file": "answers/seg_10_english_answer.mp3",
+        "language": "English",
+        "text": "However, I am afraid that raising my concerns might create disagreements with my employer. Therefore, I would like to know how to proceed."
+      }
+    },
+    {
+      "number": 11,
+      "speaker": "Union Representative",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_11_english_question.mp3",
+        "language": "English",
+        "text": "You do not have to handle this alone. We can discuss the matter with the employer and, if necessary, consider conciliation."
+      },
+      "answer": {
+        "file": "answers/seg_11_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "നിങ്ങൾ ഇത് ഒറ്റയ്ക്ക് കൈകാര്യം ചെയ്യേണ്ടതില്ല. നമുക്ക് തൊഴിലുടമയുമായി ഈ വിഷയം ചർച്ച ചെയ്യാം. ആവശ്യമെങ്കിൽ അനുരഞ്ജന നടപടികളും പരിഗണിക്കാം."
+      }
+    },
+    {
+      "number": 12,
+      "speaker": "Employee",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_12_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "നിങ്ങളുടെ സഹായത്തിന് നന്ദി. എന്റെ തൊഴിൽ സാഹചര്യങ്ങൾ മെച്ചപ്പെടുത്തുന്നതിനും അവകാശങ്ങൾ സംരക്ഷിക്കുന്നതിനും നിങ്ങളുടെ സഹായം ഞാൻ പ്രതീക്ഷിക്കുന്നു."
+      },
+      "answer": {
+        "file": "answers/seg_12_english_answer.mp3",
+        "language": "English",
+        "text": "Thank you for your assistance. I hope for your help in improving my working conditions and protecting my rights."
+      }
+    }
+  ],
+  "source_url": "https://chatgpt.com/s/t_6b1933c1b90c81919245343f297f4b8f",
+  "source_dialogue": 1
+}

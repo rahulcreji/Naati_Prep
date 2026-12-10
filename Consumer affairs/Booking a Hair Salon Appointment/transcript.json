@@ -1,0 +1,230 @@
+{
+  "source_pdf": "t_6b1828c50658819194304f5b11a05571.chatgpt",
+  "context": "A customer is inquiring about hair care services and booking an appointment with a hairdresser.",
+  "speakers": [
+    {
+      "name": "Hairdresser",
+      "language": "english",
+      "gender": "male"
+    },
+    {
+      "name": "Customer",
+      "language": "malayalam",
+      "gender": "male"
+    }
+  ],
+  "segments": [
+    {
+      "number": 1,
+      "speaker": "Hairdresser",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_1_english_question.mp3",
+        "language": "English",
+        "text": "Good afternoon and welcome to our hair salon. How can I help you today? Are you looking for a haircut, or would you like to know about our other hair care services?"
+      },
+      "answer": {
+        "file": "answers/seg_1_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "നമസ്കാരം. ഞങ്ങളുടെ മുടി സംരക്ഷണ കേന്ദ്രത്തിലേക്ക് സ്വാഗതം. ഇന്ന് ഞാൻ നിങ്ങളെ എങ്ങനെയാണ് സഹായിക്കേണ്ടത്? നിങ്ങൾ മുടി വെട്ടാനാണോ ഉദ്ദേശിക്കുന്നത് അതോ ഞങ്ങളുടെ മറ്റ് മുടി സംരക്ഷണ സേവനങ്ങളെക്കുറിച്ച് അറിയാനാണോ ആഗ്രഹിക്കുന്നത്?"
+      }
+    },
+    {
+      "number": 2,
+      "speaker": "Customer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_2_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "നമസ്കാരം. ഞാൻ ഇതുവഴി പോകുമ്പോഴാണ് ഇവിടെ കയറിയത്. എനിക്ക് മുടി വെട്ടണം. കൂടാതെ മുടിക്ക് നിറം നൽകാനും ആഗ്രഹമുണ്ട്. ഇന്ന് തന്നെ അതിനുള്ള സൗകര്യമുണ്ടോ എന്ന് അറിയാനാണ് ഞാൻ വന്നത്."
+      },
+      "answer": {
+        "file": "answers/seg_2_english_answer.mp3",
+        "language": "English",
+        "text": "Hello. I was passing by and decided to come in. I need a haircut and would also like to colour my hair. I came to check whether you have availability today."
+      }
+    },
+    {
+      "number": 3,
+      "speaker": "Hairdresser",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_3_english_question.mp3",
+        "language": "English",
+        "text": "We are quite busy today, unfortunately. I am sorry, but we do not have any available appointments until 4:00 pm. I can check our schedule for the coming days if you prefer."
+      },
+      "answer": {
+        "file": "answers/seg_3_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "നിർഭാഗ്യവശാൽ ഇന്ന് ഞങ്ങൾക്ക് നല്ല തിരക്കുണ്ട്. ക്ഷമിക്കണം. വൈകുന്നേരം നാലു മണിവരെ ഒഴിവുള്ള സമയമില്ല. നിങ്ങൾക്ക് താല്പര്യമുണ്ടെങ്കിൽ അടുത്ത ദിവസങ്ങളിലെ സമയപ്പട്ടിക ഞാൻ പരിശോധിക്കാം."
+      }
+    },
+    {
+      "number": 4,
+      "speaker": "Customer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_4_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "അയ്യോ അത് കുറച്ച് ബുദ്ധിമുട്ടായല്ലോ! നാളെ എനിക്ക് വരാൻ സാധിക്കില്ല. എന്നാൽ മറ്റേതെങ്കിലും ദിവസം വരാം. ഇവിടെ മുടിയുടെ സംരക്ഷണത്തിനായി ഏതൊക്കെ പരിചരണങ്ങളാണ് നൽകുന്നത്? നിറം നൽകുന്നതിന് മുൻപ് പ്രത്യേക പരിചരണം ആവശ്യമുണ്ടോ?"
+      },
+      "answer": {
+        "file": "answers/seg_4_english_answer.mp3",
+        "language": "English",
+        "text": "Oh, that is a bit inconvenient! I cannot come tomorrow, but I can come on another day. What hair care treatments do you offer here? Is any special treatment required before colouring?"
+      }
+    },
+    {
+      "number": 5,
+      "speaker": "Hairdresser",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_5_english_question.mp3",
+        "language": "English",
+        "text": "That depends on your hair condition. We offer deep conditioning and scalp massage. Colouring can usually be done alongside these treatments, depending on your hair type and requirements."
+      },
+      "answer": {
+        "file": "answers/seg_5_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "അത് നിങ്ങളുടെ മുടിയുടെ അവസ്ഥയെ ആശ്രയിച്ചിരിക്കും. ഞങ്ങൾ ആഴത്തിലുള്ള ഈർപ്പപരിചരണവും തലയോട്ടി തിരുമ്മലും നൽകുന്നുണ്ട്. നിങ്ങളുടെ മുടിയുടെ തരവും ആവശ്യങ്ങളും അനുസരിച്ച് സാധാരണയായി ഈ പരിചരണങ്ങൾക്കൊപ്പം നിറം നൽകാനും സാധിക്കും."
+      }
+    },
+    {
+      "number": 6,
+      "speaker": "Customer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_6_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "അത് വളരെ നല്ലതാണ്. എനിക്ക് മുടി വെട്ടുകയും നിറം നൽകുകയും വേണം. കൂടാതെ മുടി വരണ്ടുപോകുന്നതിനാൽ ഈർപ്പം നിലനിർത്താനുള്ള പരിചരണവും ചെയ്യാൻ ആഗ്രഹിക്കുന്നു. തലയോട്ടി തിരുമ്മലും ഉൾപ്പെടുത്താമോ?"
+      },
+      "answer": {
+        "file": "answers/seg_6_english_answer.mp3",
+        "language": "English",
+        "text": "That is very good. I need a haircut and hair colouring. Also, since my hair gets dry, I want to do a moisture-retaining treatment. Could you include a scalp massage as well?"
+      }
+    },
+    {
+      "number": 7,
+      "speaker": "Hairdresser",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_7_english_question.mp3",
+        "language": "English",
+        "text": "Absolutely. I recommend colouring your hair first, followed by conditioning. We can finish with a scalp massage. The entire appointment should take approximately two hours."
+      },
+      "answer": {
+        "file": "answers/seg_7_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "തീർച്ചയായും. ആദ്യം മുടിക്ക് നിറം നൽകാനും അതിനുശേഷം ഈർപ്പപരിചരണം നടത്താനുമാണ് ഞാൻ നിർദ്ദേശിക്കുന്നത്. അവസാനം നമുക്ക് തലയോട്ടി തിരുമ്മൽ നൽകാം. മുഴുവൻ കൂടിക്കാഴ്ചയ്ക്കും ഏകദേശം രണ്ടു മണിക്കൂർ വേണ്ടിവരും."
+      }
+    },
+    {
+      "number": 8,
+      "speaker": "Customer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_8_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "അത് എനിക്ക് സമ്മതമാണ്. ചൊവ്വാഴ്ച രാവിലെ പതിനൊന്നു മണിക്ക് സമയം ലഭിക്കുമോ? രാവിലെ മകളെ വിദ്യാലയത്തിൽ എത്തിച്ച ശേഷം എനിക്ക് വരാൻ സാധിക്കും. വൈകുന്നേരം അവളെ തിരികെ കൂട്ടിക്കൊണ്ടുവരേണ്ടതുണ്ട്."
+      },
+      "answer": {
+        "file": "answers/seg_8_english_answer.mp3",
+        "language": "English",
+        "text": "That is acceptable to me. Is an appointment available on Tuesday at 11:00 am? I can come after dropping my daughter at school in the morning. I need to pick her up in the evening."
+      }
+    },
+    {
+      "number": 9,
+      "speaker": "Hairdresser",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_9_english_question.mp3",
+        "language": "English",
+        "text": "Yes, we have appointments available at 11:00 am and 2:00 pm. I would recommend the morning appointment, as all these services together will take around two hours."
+      },
+      "answer": {
+        "file": "answers/seg_9_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "അതെ. രാവിലെ പതിനൊന്നു മണിക്കും ഉച്ചകഴിഞ്ഞ് രണ്ടു മണിക്കും ഒഴിവുള്ള സമയങ്ങളുണ്ട്. ഈ സേവനങ്ങളെല്ലാം ഒരുമിച്ച് ചെയ്യാൻ ഏകദേശം രണ്ടു മണിക്കൂർ വേണ്ടിവരുമെന്നതിനാൽ രാവിലത്തെ സമയമാണ് ഞാൻ ശുപാർശ ചെയ്യുന്നത്."
+      }
+    },
+    {
+      "number": 10,
+      "speaker": "Customer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_10_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "രാവിലത്തെ സമയമാണ് എനിക്ക് കൂടുതൽ അനുയോജ്യം. വൈകുന്നേരം മകളെ വിദ്യാലയത്തിൽ നിന്ന് തിരികെ കൂട്ടിക്കൊണ്ടുവരേണ്ടതിനാൽ ഉച്ചകഴിഞ്ഞുള്ള സമയം ബുദ്ധിമുട്ടായിരിക്കും. കൂടാതെ നിങ്ങളുടെ സേവനങ്ങൾക്ക് എത്രയാണ് നിരക്ക്?"
+      },
+      "answer": {
+        "file": "answers/seg_10_english_answer.mp3",
+        "language": "English",
+        "text": "The morning time is more suitable for me. The afternoon time would be difficult because I have to pick up my daughter from school in the evening. Also, how much do you charge for your services?"
+      }
+    },
+    {
+      "number": 11,
+      "speaker": "Hairdresser",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_11_english_question.mp3",
+        "language": "English",
+        "text": "The total cost depends on your hair length and the colour you choose. We can assess your hair first and provide an accurate price before starting any treatment."
+      },
+      "answer": {
+        "file": "answers/seg_11_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "ആകെ ചെലവ് നിങ്ങളുടെ മുടിയുടെ നീളത്തെയും നിങ്ങൾ തിരഞ്ഞെടുക്കുന്ന നിറത്തെയും ആശ്രയിച്ചിരിക്കും. ഏതെങ്കിലും പരിചരണം ആരംഭിക്കുന്നതിന് മുൻപ് ഞങ്ങൾക്ക് നിങ്ങളുടെ മുടി പരിശോധിച്ച് കൃത്യമായ നിരക്ക് പറയാനാകും."
+      }
+    },
+    {
+      "number": 12,
+      "speaker": "Customer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_12_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "അത് നല്ലതാണ്. ജോലി ആരംഭിക്കുന്നതിന് മുൻപ് ചെലവ് അറിയാൻ ഞാൻ ആഗ്രഹിക്കുന്നു. എനിക്ക് അലർജി ഉണ്ടാകാറുള്ളതിനാൽ ഉപയോഗിക്കുന്ന നിറത്തിൽ ദോഷകരമായ വസ്തുക്കളൊന്നുമില്ലെന്ന് ഉറപ്പുവരുത്താമോ? ആവശ്യമെങ്കിൽ ആദ്യം ചെറിയൊരു പരിശോധന നടത്താം."
+      },
+      "answer": {
+        "file": "answers/seg_12_english_answer.mp3",
+        "language": "English",
+        "text": "That is good. I would like to know the cost before the work begins. Since I get allergies, could you ensure that there are no harmful substances in the colour used? If necessary, we can do a small test first."
+      }
+    },
+    {
+      "number": 13,
+      "speaker": "Hairdresser",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_13_english_question.mp3",
+        "language": "English",
+        "text": "Certainly. We can conduct a small test beforehand to check for any allergic reactions. I will reserve Tuesday at 11:00 am for you. Could you please provide your contact number?"
+      },
+      "answer": {
+        "file": "answers/seg_13_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "തീർച്ചയായും. അലർജി പ്രതികരണങ്ങൾ ഉണ്ടോ എന്ന് പരിശോധിക്കാൻ നമുക്ക് മുൻകൂട്ടി ചെറിയൊരു പരിശോധന നടത്താം. ചൊവ്വാഴ്ച രാവിലെ പതിനൊന്നു മണിക്കുള്ള സമയം ഞാൻ നിങ്ങൾക്കായി മാറ്റിവെക്കാം. ദയവായി നിങ്ങളുടെ ബന്ധപ്പെടാനുള്ള നമ്പർ നൽകാമോ?"
+      }
+    },
+    {
+      "number": 14,
+      "speaker": "Customer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_14_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "നന്ദി. ഇതാണ് എന്റെ ഫോൺ നമ്പർ. സമയവും മറ്റ് വിവരങ്ങളും ഒരു സന്ദേശമായി അയച്ചുതരാമോ? അതനുസരിച്ച് എനിക്ക് മകളുടെ കാര്യങ്ങൾ ക്രമീകരിക്കാൻ സാധിക്കും. ചൊവ്വാഴ്ച കാണാം. സഹായിച്ചതിന് വളരെ നന്ദി."
+      },
+      "answer": {
+        "file": "answers/seg_14_english_answer.mp3",
+        "language": "English",
+        "text": "Thank you. Here is my phone number. Could you please send the time and other details as a message? That way I can arrange things for my daughter accordingly. See you on Tuesday. Thank you very much for your help."
+      }
+    }
+  ],
+  "source_url": "https://chatgpt.com/s/t_6b1828c50658819194304f5b11a05571",
+  "source_dialogue": 1
+}

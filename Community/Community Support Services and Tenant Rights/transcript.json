@@ -1,0 +1,170 @@
+{
+  "source_pdf": "t_6b192d3144548191bcdb22d8b4d10004.chatgpt",
+  "context": "A community support worker speaks with a new resident seeking information about community support services and tenant rights.",
+  "speakers": [
+    {
+      "name": "Community support worker",
+      "language": "english",
+      "gender": "male"
+    },
+    {
+      "name": "New resident seeking information",
+      "language": "malayalam",
+      "gender": "male"
+    }
+  ],
+  "segments": [
+    {
+      "number": 1,
+      "speaker": "Community support worker",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_1_english_question.mp3",
+        "language": "English",
+        "text": "Good morning. Welcome to our community support centre. We provide information about tenant rights, community services and settling into the country."
+      },
+      "answer": {
+        "file": "answers/seg_1_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "സുപ്രഭാതം. ഞങ്ങളുടെ സാമൂഹിക പിന്തുണാ കേന്ദ്രത്തിലേക്ക് സ്വാഗതം. വാടകക്കാരുടെ അവകാശങ്ങൾ, സാമൂഹിക സേവനങ്ങൾ, രാജ്യത്ത് സ്ഥിരതാമസമാക്കൽ എന്നിവയെക്കുറിച്ചുള്ള വിവരങ്ങൾ ഞങ്ങൾ നൽകുന്നു."
+      }
+    },
+    {
+      "number": 2,
+      "speaker": "New resident seeking information",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_2_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "നന്ദി. ഈ രാജ്യത്ത് പുതുതായി എത്തിയ എനിക്ക് ഇവിടുത്തെ നിയമങ്ങളെക്കുറിച്ചും വാടകക്കാരുടെ അവകാശങ്ങളെക്കുറിച്ചും കൂടുതൽ അറിയാൻ താല്പര്യമുണ്ട്."
+      },
+      "answer": {
+        "file": "answers/seg_2_english_answer.mp3",
+        "language": "English",
+        "text": "Thank you. As I have recently arrived in this country, I am interested in learning more about the laws here and tenant rights."
+      }
+    },
+    {
+      "number": 3,
+      "speaker": "Community support worker",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_3_english_question.mp3",
+        "language": "English",
+        "text": "We regularly conduct information sessions and training programmes. These cover tenant rights, community support and other useful services."
+      },
+      "answer": {
+        "file": "answers/seg_3_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "ഞങ്ങൾ പതിവായി വിവരങ്ങൾ നൽകുന്ന യോഗങ്ങളും പരിശീലന പരിപാടികളും നടത്താറുണ്ട്. വാടകക്കാരുടെ അവകാശങ്ങൾ, സാമൂഹിക പിന്തുണ, മറ്റ് ഉപകാരപ്രദമായ സേവനങ്ങൾ എന്നിവ ഇതിൽ ഉൾപ്പെടുന്നു."
+      }
+    },
+    {
+      "number": 4,
+      "speaker": "New resident seeking information",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_4_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "അത്തരം പരിപാടികളിൽ പങ്കെടുക്കാൻ എനിക്ക് താല്പര്യമുണ്ട്. കൂടാതെ പാചകം, വൃത്തിയാക്കൽ തുടങ്ങിയ ദൈനംദിന കാര്യങ്ങളെക്കുറിച്ചും പഠിക്കാൻ കഴിയുമോ?"
+      },
+      "answer": {
+        "file": "answers/seg_4_english_answer.mp3",
+        "language": "English",
+        "text": "I am interested in attending those programmes. Also, can I learn about everyday activities such as cooking and cleaning?"
+      }
+    },
+    {
+      "number": 5,
+      "speaker": "Community support worker",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_5_english_question.mp3",
+        "language": "English",
+        "text": "Yes, we also organise community activities where people can learn new skills, meet others and understand how to manage their daily lives."
+      },
+      "answer": {
+        "file": "answers/seg_5_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "അതെ, ആളുകൾക്ക് പുതിയ കഴിവുകൾ പഠിക്കാനും മറ്റുള്ളവരെ പരിചയപ്പെടാനും ദൈനംദിന ജീവിതം എങ്ങനെ മുന്നോട്ടുകൊണ്ടുപോകാമെന്ന് മനസ്സിലാക്കാനും സാധിക്കുന്ന സാമൂഹിക പ്രവർത്തനങ്ങളും ഞങ്ങൾ സംഘടിപ്പിക്കാറുണ്ട്."
+      }
+    },
+    {
+      "number": 6,
+      "speaker": "New resident seeking information",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_6_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "അത് വളരെ നല്ല കാര്യമാണ്. പുതിയ ആളുകളെ പരിചയപ്പെടാനും ഈ സമൂഹത്തിന്റെ ഭാഗമാകാനും ഞാൻ ആഗ്രഹിക്കുന്നു."
+      },
+      "answer": {
+        "file": "answers/seg_6_english_answer.mp3",
+        "language": "English",
+        "text": "That is very good. I would like to meet new people and become part of this community."
+      }
+    },
+    {
+      "number": 7,
+      "speaker": "Community support worker",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_7_english_question.mp3",
+        "language": "English",
+        "text": "You can also join local groups and participate in community events. There are opportunities to volunteer and develop new skills."
+      },
+      "answer": {
+        "file": "answers/seg_7_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "നിങ്ങൾക്ക് പ്രാദേശിക കൂട്ടായ്മകളിൽ ചേരാനും സാമൂഹിക പരിപാടികളിൽ പങ്കെടുക്കാനും കഴിയും. സന്നദ്ധപ്രവർത്തനങ്ങളിൽ ഏർപ്പെടാനും പുതിയ കഴിവുകൾ വികസിപ്പിക്കാനും അവസരങ്ങളുണ്ട്."
+      }
+    },
+    {
+      "number": 8,
+      "speaker": "New resident seeking information",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_8_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "ഞാൻ സന്നദ്ധപ്രവർത്തനങ്ങളിൽ പങ്കെടുക്കാൻ ആഗ്രഹിക്കുന്നു. അതിനായി ആരെയാണ് ബന്ധപ്പെടേണ്ടത്? എനിക്ക് കൂടുതൽ വിവരങ്ങൾ ലഭിക്കുമോ?"
+      },
+      "answer": {
+        "file": "answers/seg_8_english_answer.mp3",
+        "language": "English",
+        "text": "I would like to participate in volunteering activities. Whom should I contact for that? Can I get more information?"
+      }
+    },
+    {
+      "number": 9,
+      "speaker": "Community support worker",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_9_english_question.mp3",
+        "language": "English",
+        "text": "Certainly. You can contact us if you need any assistance. We can guide you towards suitable activities and community services."
+      },
+      "answer": {
+        "file": "answers/seg_9_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "തീർച്ചയായും. നിങ്ങൾക്ക് എന്തെങ്കിലും സഹായം ആവശ്യമുണ്ടെങ്കിൽ ഞങ്ങളെ ബന്ധപ്പെടാം. അനുയോജ്യമായ പ്രവർത്തനങ്ങളിലേക്കും സാമൂഹിക സേവനങ്ങളിലേക്കും ഞങ്ങൾ നിങ്ങൾക്ക് മാർഗനിർദേശം നൽകാം."
+      }
+    },
+    {
+      "number": 10,
+      "speaker": "New resident seeking information",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_10_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "വളരെ നന്ദി. പുതിയൊരു സ്ഥലത്ത് ജീവിതം ആരംഭിക്കാൻ ഇത്തരം സഹായങ്ങൾ എനിക്ക് ഏറെ ഉപകാരപ്പെടും. നിങ്ങളുടെ സഹായത്തെ ഞാൻ വിലമതിക്കുന്നു."
+      },
+      "answer": {
+        "file": "answers/seg_10_english_answer.mp3",
+        "language": "English",
+        "text": "Thank you very much. This kind of assistance will be very useful for me when settling into a new place. I appreciate your help."
+      }
+    }
+  ],
+  "source_url": "https://chatgpt.com/s/t_6b192d3144548191bcdb22d8b4d10004",
+  "source_dialogue": 1
+}

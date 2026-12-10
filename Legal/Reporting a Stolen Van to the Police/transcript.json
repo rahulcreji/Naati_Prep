@@ -1,0 +1,185 @@
+{
+  "source_pdf": "t_6b1831cbde5c8191b35f4f497815271a.chatgpt",
+  "context": "A person is reporting a stolen van to a police officer.",
+  "speakers": [
+    {
+      "name": "Police Officer",
+      "language": "english",
+      "gender": "male"
+    },
+    {
+      "name": "പരാതിക്കാരൻ",
+      "language": "malayalam",
+      "gender": "male"
+    }
+  ],
+  "segments": [
+    {
+      "number": 1,
+      "speaker": "Police Officer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_1_english_question.mp3",
+        "language": "English",
+        "text": "Good morning. How can I assist you today?"
+      },
+      "answer": {
+        "file": "answers/seg_1_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "സുപ്രഭാതം. ഇന്ന് ഞാൻ നിങ്ങളെ എങ്ങനെയാണ് സഹായിക്കേണ്ടത്?"
+      }
+    },
+    {
+      "number": 2,
+      "speaker": "പരാതിക്കാരൻ",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_2_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "എന്റെ ചരക്കുവണ്ടി മോഷണം പോയി. അതിനെക്കുറിച്ച് പരാതി നൽകാനാണ് ഞാൻ വന്നത്."
+      },
+      "answer": {
+        "file": "answers/seg_2_english_answer.mp3",
+        "language": "English",
+        "text": "My van has been stolen. I have come to file a complaint about it."
+      }
+    },
+    {
+      "number": 3,
+      "speaker": "Police Officer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_3_english_question.mp3",
+        "language": "English",
+        "text": "When did you last see the vehicle? Was it parked outside your house, and did you notice anything unusual before leaving it there last night?"
+      },
+      "answer": {
+        "file": "answers/seg_3_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "നിങ്ങൾ അവസാനമായി വാഹനം കണ്ടത് എപ്പോഴാണ്? അത് വീടിനു പുറത്താണോ നിർത്തിയിട്ടിരുന്നത്? ഇന്നലെ രാത്രി അവിടെ നിർത്തിയിട്ടു പോകുന്നതിനു മുൻപ് അസാധാരണമായി എന്തെങ്കിലും ശ്രദ്ധിച്ചിരുന്നോ?"
+      }
+    },
+    {
+      "number": 4,
+      "speaker": "പരാതിക്കാരൻ",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_4_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "ഇന്നലെ രാത്രി ഒൻപതു മണിയോടെ വീടിന്റെ മുന്നിൽ നിർത്തിയിട്ടതാണ്. ഇന്ന് രാവിലെ ജോലിക്ക് പോകാൻ ഇറങ്ങിയപ്പോഴാണ് അത് കാണാനില്ലെന്ന വിവരം ശ്രദ്ധിച്ചത്."
+      },
+      "answer": {
+        "file": "answers/seg_4_english_answer.mp3",
+        "language": "English",
+        "text": "I parked it in front of my house at around 9:00 last night. I noticed it was missing when I left for work this morning."
+      }
+    },
+    {
+      "number": 5,
+      "speaker": "Police Officer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_5_english_question.mp3",
+        "language": "English",
+        "text": "Could you provide the registration number, colour and model of the van? We will need these details to circulate an alert to other police units."
+      },
+      "answer": {
+        "file": "answers/seg_5_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "ചരക്കുവണ്ടിയുടെ രജിസ്ട്രേഷൻ നമ്പർ, നിറം, മാതൃക എന്നിവ നൽകാമോ? മറ്റ് പോലീസ് വിഭാഗങ്ങൾക്ക് മുന്നറിയിപ്പ് നൽകാൻ ഞങ്ങൾക്ക് ഈ വിവരങ്ങൾ ആവശ്യമാണ്."
+      }
+    },
+    {
+      "number": 6,
+      "speaker": "പരാതിക്കാരൻ",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_6_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "വെള്ള നിറത്തിലുള്ള ടൊയോട്ട ഹൈഏസ് ചരക്കുവണ്ടിയാണത്. രജിസ്ട്രേഷൻ നമ്പർ കെ.എ. പൂജ്യം അഞ്ച് എം.എൻ. നാല് എട്ട് രണ്ട് ഒന്ന് ആണ്. പിന്നിലെ വാതിലിന് സമീപം ചെറിയൊരു പോറലുമുണ്ട്."
+      },
+      "answer": {
+        "file": "answers/seg_6_english_answer.mp3",
+        "language": "English",
+        "text": "It is a white Toyota HiAce van. The registration number is KA 05 MN 4821. There is also a small scratch near the rear door."
+      }
+    },
+    {
+      "number": 7,
+      "speaker": "Police Officer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_7_english_question.mp3",
+        "language": "English",
+        "text": "Was anything valuable left inside the vehicle? Please mention any missing documents or equipment, as we will need to include them in your complaint."
+      },
+      "answer": {
+        "file": "answers/seg_7_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "വാഹനത്തിനുള്ളിൽ വിലപിടിപ്പുള്ള എന്തെങ്കിലും സാധനങ്ങൾ ഉണ്ടായിരുന്നോ? കാണാതായ രേഖകളോ ഉപകരണങ്ങളോ ഉണ്ടെങ്കിൽ ദയവായി പറയുക. കാരണം അവയും നിങ്ങളുടെ പരാതിയിൽ ഉൾപ്പെടുത്തേണ്ടതുണ്ട്."
+      }
+    },
+    {
+      "number": 8,
+      "speaker": "പരാതിക്കാരൻ",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_8_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "ജോലിക്ക് ഉപയോഗിക്കുന്ന ഉപകരണങ്ങളും ചില പ്രധാനപ്പെട്ട രേഖകളും അതിനുള്ളിലുണ്ടായിരുന്നു. കൂടാതെ വണ്ടിയുടെ താക്കോൽ എന്റെ കൈവശമുണ്ട്."
+      },
+      "answer": {
+        "file": "answers/seg_8_english_answer.mp3",
+        "language": "English",
+        "text": "Tools used for work and some important documents were inside it. Also, I have the vehicle's key with me."
+      }
+    },
+    {
+      "number": 9,
+      "speaker": "Police Officer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_9_english_question.mp3",
+        "language": "English",
+        "text": "We will check nearby surveillance camera footage and contact local residents. If you have a recent photograph of the van, please provide it to help us identify the vehicle more quickly."
+      },
+      "answer": {
+        "file": "answers/seg_9_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "ഞങ്ങൾ സമീപത്തെ നിരീക്ഷണ ക്യാമറകളിലെ ദൃശ്യങ്ങൾ പരിശോധിക്കുകയും പ്രദേശവാസികളുമായി ബന്ധപ്പെടുകയും ചെയ്യും. ചരക്കുവണ്ടിയുടെ അടുത്തിടെ എടുത്ത ചിത്രം നിങ്ങളുടെ കൈവശമുണ്ടെങ്കിൽ ദയവായി നൽകുക. വാഹനം വേഗത്തിൽ തിരിച്ചറിയാൻ അത് ഞങ്ങളെ സഹായിക്കും."
+      }
+    },
+    {
+      "number": 10,
+      "speaker": "പരാതിക്കാരൻ",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_10_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "എന്റെ കൈവശം വാഹനത്തിന്റെ ചിത്രമുണ്ട്. ഇൻഷുറൻസ് നഷ്ടപരിഹാരം ലഭിക്കാൻ പരാതിയുടെ ഒരു പകർപ്പ് ആവശ്യമുണ്ടോ?"
+      },
+      "answer": {
+        "file": "answers/seg_10_english_answer.mp3",
+        "language": "English",
+        "text": "I have a photograph of the vehicle. Will I need a copy of the complaint to claim insurance compensation?"
+      }
+    },
+    {
+      "number": 11,
+      "speaker": "Police Officer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_11_english_question.mp3",
+        "language": "English",
+        "text": "Yes, we will give you a complaint reference number. Keep it safely and contact us if you receive any information about the missing van."
+      },
+      "answer": {
+        "file": "answers/seg_11_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "അതെ, ഞങ്ങൾ നിങ്ങൾക്ക് ഒരു പരാതി സൂചനാ നമ്പർ നൽകും. അത് സുരക്ഷിതമായി സൂക്ഷിക്കുക. കാണാതായ ചരക്കുവണ്ടിയെക്കുറിച്ച് എന്തെങ്കിലും വിവരം ലഭിക്കുകയാണെങ്കിൽ ഞങ്ങളെ ബന്ധപ്പെടുക."
+      }
+    }
+  ],
+  "source_url": "https://chatgpt.com/s/t_6b1831cbde5c8191b35f4f497815271a",
+  "source_dialogue": 1
+}

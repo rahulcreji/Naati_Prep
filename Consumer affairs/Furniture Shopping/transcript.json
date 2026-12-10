@@ -1,0 +1,200 @@
+{
+  "source_pdf": "t_6b19a43db7d48191b0afc53f9e578a1d.chatgpt",
+  "context": "A customer is speaking with a furniture supplier about replacing old furniture in their house and inquiring about available options and packages.",
+  "speakers": [
+    {
+      "name": "Furniture Supplier",
+      "language": "english",
+      "gender": "male"
+    },
+    {
+      "name": "Customer",
+      "language": "malayalam",
+      "gender": "male"
+    }
+  ],
+  "segments": [
+    {
+      "number": 1,
+      "speaker": "Furniture Supplier",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_1_english_question.mp3",
+        "language": "English",
+        "text": "Good morning. How can I help you? Are you looking for individual furniture items or would you prefer a complete furniture package?"
+      },
+      "answer": {
+        "file": "answers/seg_1_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "സുപ്രഭാതം. ഞാൻ നിങ്ങളെ എങ്ങനെയാണ് സഹായിക്കേണ്ടത്? നിങ്ങൾ ഓരോ വീട്ടുപകരണങ്ങളാണോ നോക്കുന്നത് അതോ ഒരു സമ്പൂർണ്ണ വീട്ടുപകരണ സമാഹാരമാണോ താല്പര്യപ്പെടുന്നത്?"
+      }
+    },
+    {
+      "number": 2,
+      "speaker": "Customer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_2_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "അടുത്ത മാസം ഞാൻ വീട്ടിലെ പഴയ വീട്ടുപകരണങ്ങൾ മാറ്റാൻ പദ്ധതിയിടുന്നുണ്ട്. അതിനാൽ ലഭ്യമായ വീട്ടുപകരണങ്ങളുടെ ഒരു പട്ടിക അയച്ചുതരാമോ?"
+      },
+      "answer": {
+        "file": "answers/seg_2_english_answer.mp3",
+        "language": "English",
+        "text": "I am planning to replace the old furniture in my house next month. So could you please send me a list of available furniture?"
+      }
+    },
+    {
+      "number": 3,
+      "speaker": "Furniture Supplier",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_3_english_question.mp3",
+        "language": "English",
+        "text": "Certainly. We have different furniture collections. I can send you a list of available designs, materials and prices."
+      },
+      "answer": {
+        "file": "answers/seg_3_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "തീർച്ചയായും. ഞങ്ങളുടെ പക്കൽ വിവിധ വീട്ടുപകരണ ശേഖരങ്ങളുണ്ട്. ലഭ്യമായ രൂപകൽപ്പനകൾ, നിർമ്മാണ സാമഗ്രികൾ, വിലകൾ എന്നിവയുടെ ഒരു പട്ടിക ഞാൻ നിങ്ങൾക്ക് അയച്ചുതരാം."
+      }
+    },
+    {
+      "number": 4,
+      "speaker": "Customer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_4_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "എനിക്ക് ആധുനിക രൂപകൽപ്പനകളാണ് കൂടുതൽ ഇഷ്ടം. എന്നിരുന്നാലും പുരാതന മാതൃകയിലുള്ള വീട്ടുപകരണങ്ങൾ കാണാനും ഞാൻ ആഗ്രഹിക്കുന്നുണ്ട്."
+      },
+      "answer": {
+        "file": "answers/seg_4_english_answer.mp3",
+        "language": "English",
+        "text": "I prefer modern designs. However, I would also like to see antique-style furniture."
+      }
+    },
+    {
+      "number": 5,
+      "speaker": "Furniture Supplier",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_5_english_question.mp3",
+        "language": "English",
+        "text": "No problem. We have both modern and antique collections. Our furniture is available in different materials and designs."
+      },
+      "answer": {
+        "file": "answers/seg_5_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "അതിൽ പ്രശ്നമില്ല. ആധുനികവും പുരാതനവുമായ ശേഖരങ്ങൾ ഞങ്ങളുടെ പക്കലുണ്ട്. ഞങ്ങളുടെ വീട്ടുപകരണങ്ങൾ വിവിധ സാമഗ്രികളിലും രൂപകൽപ്പനകളിലും ലഭ്യമാണ്."
+      }
+    },
+    {
+      "number": 6,
+      "speaker": "Customer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_6_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "എനിക്ക് ഈടുനിൽക്കുന്നതും വൃത്തിയാക്കാൻ എളുപ്പമുള്ളതുമായ വീട്ടുപകരണങ്ങളാണ് ആവശ്യം. ദിവസേനയുള്ള ഉപയോഗത്തിന് അനുയോജ്യമായവയാണ് എനിക്ക് വേണ്ടത്."
+      },
+      "answer": {
+        "file": "answers/seg_6_english_answer.mp3",
+        "language": "English",
+        "text": "I need durable furniture that is easy to clean. I need items that are suitable for everyday use."
+      }
+    },
+    {
+      "number": 7,
+      "speaker": "Furniture Supplier",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_7_english_question.mp3",
+        "language": "English",
+        "text": "I would recommend steel-frame tables and waterproof chairs. These are commonly used in restaurants because they are durable and easy to maintain."
+      },
+      "answer": {
+        "file": "answers/seg_7_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "ഉരുക്ക് ചട്ടക്കൂടുള്ള മേശകളും വെള്ളം തട്ടിയാൽ കേടാകാത്ത കസേരകളുമാണ് ഞാൻ നിർദേശിക്കുന്നത്. ഈടുനിൽക്കുന്നതും പരിപാലിക്കാൻ എളുപ്പമുള്ളതുമായതിനാൽ ഇവ ഭക്ഷണശാലകളിൽ സാധാരണയായി ഉപയോഗിക്കാറുണ്ട്."
+      }
+    },
+    {
+      "number": 8,
+      "speaker": "Customer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_8_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "അത് നല്ലൊരു നിർദേശമാണ്. എന്നാൽ എന്റെ സാമ്പത്തിക പരിധി പരിമിതമാണ്. എനിക്ക് നല്ല നിലവാരമുള്ളതും താങ്ങാനാവുന്ന വിലയിലുള്ളതുമായ വീട്ടുപകരണങ്ങൾ വേണം."
+      },
+      "answer": {
+        "file": "answers/seg_8_english_answer.mp3",
+        "language": "English",
+        "text": "That is a good suggestion. However, my budget is limited. I need good-quality furniture at an affordable price."
+      }
+    },
+    {
+      "number": 9,
+      "speaker": "Furniture Supplier",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_9_english_question.mp3",
+        "language": "English",
+        "text": "We have several affordable options. I can show you different models that offer good quality without exceeding your budget."
+      },
+      "answer": {
+        "file": "answers/seg_9_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "താങ്ങാനാവുന്ന വിലയിലുള്ള നിരവധി മാർഗ്ഗങ്ങൾ ഞങ്ങളുടെ പക്കലുണ്ട്. നിങ്ങളുടെ സാമ്പത്തിക പരിധി കവിയാതെ നല്ല നിലവാരം നൽകുന്ന വിവിധ മാതൃകകൾ ഞാൻ കാണിച്ചുതരാം."
+      }
+    },
+    {
+      "number": 10,
+      "speaker": "Customer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_10_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "ഓരോ മാതൃകയുടെയും വിലയും അതിനായി ഉപയോഗിച്ചിരിക്കുന്ന സാമഗ്രികളും അറിയാൻ ഞാൻ ആഗ്രഹിക്കുന്നു. ദയവായി വീട്ടുപകരണ സമാഹാരത്തിന്റെ വിശദാംശങ്ങളും നൽകണം."
+      },
+      "answer": {
+        "file": "answers/seg_10_english_answer.mp3",
+        "language": "English",
+        "text": "I would like to know the price of each model and the materials used in it. Please also provide the details of the furniture package."
+      }
+    },
+    {
+      "number": 11,
+      "speaker": "Furniture Supplier",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_11_english_question.mp3",
+        "language": "English",
+        "text": "I can send the product list and package details by email. You can compare the options before making your purchase."
+      },
+      "answer": {
+        "file": "answers/seg_11_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "ഉൽപ്പന്നങ്ങളുടെ പട്ടികയും സമാഹാരത്തിന്റെ വിശദാംശങ്ങളും ഞാൻ ഇമെയിൽ വഴി അയച്ചുതരാം. വാങ്ങുന്നതിന് മുൻപ് നിങ്ങൾക്ക് ലഭ്യമായ മാർഗ്ഗങ്ങൾ താരതമ്യം ചെയ്തുനോക്കാവുന്നതാണ്."
+      }
+    },
+    {
+      "number": 12,
+      "speaker": "Customer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_12_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "നന്ദി. ഞാൻ പട്ടിക പരിശോധിച്ച ശേഷം അനുയോജ്യമായ വീട്ടുപകരണങ്ങൾ തിരഞ്ഞെടുക്കാം. അടുത്ത മാസം സാധനങ്ങൾ വാങ്ങുന്നതിനായി ഞാൻ വീണ്ടും നിങ്ങളെ ബന്ധപ്പെടാം."
+      },
+      "answer": {
+        "file": "answers/seg_12_english_answer.mp3",
+        "language": "English",
+        "text": "Thank you. I will review the list and select suitable furniture. I will contact you again next month to make the purchase."
+      }
+    }
+  ],
+  "source_url": "https://chatgpt.com/s/t_6b19a43db7d48191b0afc53f9e578a1d",
+  "source_dialogue": 1
+}

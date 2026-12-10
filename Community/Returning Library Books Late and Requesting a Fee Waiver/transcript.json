@@ -1,0 +1,230 @@
+{
+  "source_pdf": "t_6b185920c3cc81918c7cc5ec4ed75b7b.chatgpt",
+  "context": "A customer visits a city library to return an overdue book and requests a waiver of the late return fee.",
+  "speakers": [
+    {
+      "name": "Librarian",
+      "language": "english",
+      "gender": "male"
+    },
+    {
+      "name": "Customer",
+      "language": "malayalam",
+      "gender": "male"
+    }
+  ],
+  "segments": [
+    {
+      "number": 1,
+      "speaker": "Librarian",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_1_english_question.mp3",
+        "language": "English",
+        "text": "Good morning. Welcome to the city library. How can I assist you today? Are you returning a borrowed book or looking for something else?"
+      },
+      "answer": {
+        "file": "answers/seg_1_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "സുപ്രഭാതം. നഗര ഗ്രന്ഥശാലയിലേക്ക് സ്വാഗതം. ഇന്ന് ഞാൻ നിങ്ങളെ എങ്ങനെയാണ് സഹായിക്കേണ്ടത്? കടമെടുത്ത പുസ്തകം തിരികെ നൽകാനാണോ അതോ മറ്റെന്തെങ്കിലും അന്വേഷിക്കുകയാണോ?"
+      }
+    },
+    {
+      "number": 2,
+      "speaker": "Customer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_2_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "അതെ. ഞാൻ കടമെടുത്ത ഒരു പുസ്തകം തിരികെ നൽകാനാണ് വന്നത്. എന്നാൽ നിശ്ചയിച്ച അവസാന തീയതി കഴിഞ്ഞുപോയി. വൈകിയതിനുള്ള പിഴ എത്രയാണെന്ന് അറിയാൻ ആഗ്രഹിക്കുന്നു."
+      },
+      "answer": {
+        "file": "answers/seg_2_english_answer.mp3",
+        "language": "English",
+        "text": "Yes. I have come to return a book I borrowed. However, the due date has passed. I would like to know how much the late fee is."
+      }
+    },
+    {
+      "number": 3,
+      "speaker": "Librarian",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_3_english_question.mp3",
+        "language": "English",
+        "text": "Certainly. Let me check your borrowing details. Could you please provide your library card number and date of birth to verify your membership?"
+      },
+      "answer": {
+        "file": "answers/seg_3_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "തീർച്ചയായും. പുസ്തകം എടുത്ത വിവരങ്ങൾ ഞാൻ പരിശോധിക്കാം. അംഗത്വം സ്ഥിരീകരിക്കുന്നതിനായി ഗ്രന്ഥശാലാ പത്രികാ സംഖ്യയും ജനനത്തീയതിയും ദയവായി നൽകാമോ?"
+      }
+    },
+    {
+      "number": 4,
+      "speaker": "Customer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_4_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "തീർച്ചയായും. ഇതാ എന്റെ ഗ്രന്ഥശാലാ അംഗത്വ പത്രിക. ആവശ്യമായ വിവരങ്ങൾ ഇതിലുണ്ട്. പുസ്തകം കഴിഞ്ഞ മാസം പന്ത്രണ്ടാം തീയതിയാണ് തിരികെ നൽകേണ്ടിയിരുന്നത്."
+      },
+      "answer": {
+        "file": "answers/seg_4_english_answer.mp3",
+        "language": "English",
+        "text": "Certainly. Here is my library membership card. The necessary details are in it. The book was due to be returned on the 12th of last month."
+      }
+    },
+    {
+      "number": 5,
+      "speaker": "Librarian",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_5_english_question.mp3",
+        "language": "English",
+        "text": "Thank you. I have located your account. According to our records, the book was due on May 12, but it is being returned late."
+      },
+      "answer": {
+        "file": "answers/seg_5_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "നന്ദി. ഞാൻ നിങ്ങളുടെ വിവരങ്ങൾ കണ്ടെത്തി. ഞങ്ങളുടെ രേഖകൾ പ്രകാരം പുസ്തകം മെയ് പന്ത്രണ്ടിനാണ് തിരികെ നൽകേണ്ടിയിരുന്നത്. എന്നാൽ ഇത് വൈകിയാണ് തിരികെ നൽകുന്നത്."
+      }
+    },
+    {
+      "number": 6,
+      "speaker": "Customer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_6_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "അതെ. എനിക്ക് അത് അറിയാം. കഴിഞ്ഞ ആഴ്ച തിരികെ നൽകേണ്ടതായിരുന്നു. എന്നാൽ ജോലിത്തിരക്കും മറ്റ് വ്യക്തിപരമായ കാര്യങ്ങളും കാരണം ഗ്രന്ഥശാലയിൽ എത്താൻ സാധിച്ചില്ല."
+      },
+      "answer": {
+        "file": "answers/seg_6_english_answer.mp3",
+        "language": "English",
+        "text": "Yes, I am aware of that. I should have returned it last week, but due to work commitments and other personal matters, I could not come to the library."
+      }
+    },
+    {
+      "number": 7,
+      "speaker": "Librarian",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_7_english_question.mp3",
+        "language": "English",
+        "text": "I understand. Our standard late return fee is 150 cents. The amount is calculated according to the library's overdue borrowing policy."
+      },
+      "answer": {
+        "file": "answers/seg_7_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "എനിക്ക് മനസ്സിലാകുന്നു. പുസ്തകം വൈകി തിരികെ നൽകുന്നതിനുള്ള ഞങ്ങളുടെ സാധാരണ പിഴ നൂറ്റമ്പത് സെന്റാണ്. ഗ്രന്ഥശാലയുടെ കാലാവധി കഴിഞ്ഞ പുസ്തകങ്ങൾക്കായുള്ള നയമനുസരിച്ചാണ് ഈ തുക കണക്കാക്കുന്നത്."
+      }
+    },
+    {
+      "number": 8,
+      "speaker": "Customer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_8_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "അത്രയും തുക അടയ്ക്കേണ്ടിവരുമെന്ന് ഞാൻ കരുതിയിരുന്നില്ല. എന്റെ സാഹചര്യം പരിഗണിച്ച് ഈ പിഴ ഒഴിവാക്കിത്തരാൻ കഴിയുമോ? ഇത് മനഃപൂർവ്വമായ കാലതാമസമായിരുന്നില്ല."
+      },
+      "answer": {
+        "file": "answers/seg_8_english_answer.mp3",
+        "language": "English",
+        "text": "I was not expecting to pay that much. Considering my circumstances, could you waive this fee? This was not an intentional delay."
+      }
+    },
+    {
+      "number": 9,
+      "speaker": "Librarian",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_9_english_question.mp3",
+        "language": "English",
+        "text": "I understand your situation. However, fee waivers are subject to certain conditions. I can check whether you qualify for an exemption under our library policy."
+      },
+      "answer": {
+        "file": "answers/seg_9_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "ഞാൻ നിങ്ങളുടെ സാഹചര്യം മനസ്സിലാക്കുന്നു. എന്നാൽ പിഴ ഒഴിവാക്കുന്നതിന് ചില നിബന്ധനകളുണ്ട്. ഞങ്ങളുടെ ഗ്രന്ഥശാലാ നയപ്രകാരം നിങ്ങൾക്ക് ഇളവിന് അർഹതയുണ്ടോ എന്ന് ഞാൻ പരിശോധിക്കാം."
+      }
+    },
+    {
+      "number": 10,
+      "speaker": "Customer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_10_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "നന്ദി. ഞാൻ സ്ഥിരമായി ഈ ഗ്രന്ഥശാലയിൽ നിന്ന് പുസ്തകങ്ങൾ എടുക്കാറുണ്ട്. ഇതുവരെ പുസ്തകങ്ങൾ തിരികെ നൽകുന്നതിൽ കാലതാമസം വരുത്തിയിട്ടില്ല. അതും പരിഗണിക്കണമെന്ന് ഞാൻ അഭ്യർത്ഥിക്കുന്നു."
+      },
+      "answer": {
+        "file": "answers/seg_10_english_answer.mp3",
+        "language": "English",
+        "text": "Thank you. I regularly borrow books from this library. So far, I have never delayed returning books. I request you to consider that as well."
+      }
+    },
+    {
+      "number": 11,
+      "speaker": "Librarian",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_11_english_question.mp3",
+        "language": "English",
+        "text": "That is helpful. Since you have maintained a good borrowing record, I will review your request and check whether the late fee can be waived."
+      },
+      "answer": {
+        "file": "answers/seg_11_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "അത് സഹായകരമാണ്. നിങ്ങൾ നല്ലൊരു പുസ്തകമെടുക്കൽ ചരിത്രം നിലനിർത്തിയിട്ടുള്ളതിനാൽ നിങ്ങളുടെ അപേക്ഷ പരിശോധിച്ച് വൈകിയതിനുള്ള പിഴ ഒഴിവാക്കാൻ കഴിയുമോ എന്ന് ഞാൻ നോക്കാം."
+      }
+    },
+    {
+      "number": 12,
+      "speaker": "Customer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_12_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "വളരെ നന്ദി. ഭാവിയിൽ പുസ്തകങ്ങൾ നിശ്ചിത സമയത്തിനുള്ളിൽ തിരികെ നൽകാൻ ഞാൻ കൂടുതൽ ശ്രദ്ധിക്കും. ഇത്തരമൊരു സാഹചര്യം വീണ്ടും ഉണ്ടാകാതിരിക്കാൻ ഞാൻ ശ്രമിക്കും."
+      },
+      "answer": {
+        "file": "answers/seg_12_english_answer.mp3",
+        "language": "English",
+        "text": "Thank you very much. In the future, I will take more care to return books within the specified time. I will try to prevent such a situation from happening again."
+      }
+    },
+    {
+      "number": 13,
+      "speaker": "Librarian",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_13_english_question.mp3",
+        "language": "English",
+        "text": "You are welcome. I have reviewed your request and will inform you of the decision. Please remember that returning books on time helps other members access them."
+      },
+      "answer": {
+        "file": "answers/seg_13_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "സന്തോഷം. ഞാൻ നിങ്ങളുടെ അപേക്ഷ പരിശോധിച്ച് തീരുമാനം നിങ്ങളെ അറിയിക്കാം. പുസ്തകങ്ങൾ കൃത്യസമയത്ത് തിരികെ നൽകുന്നത് മറ്റ് അംഗങ്ങൾക്കും അവ ലഭ്യമാകാൻ സഹായിക്കുമെന്ന് ദയവായി ഓർക്കുക."
+      }
+    },
+    {
+      "number": 14,
+      "speaker": "Customer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_14_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "തീർച്ചയായും. നിങ്ങളുടെ സഹായത്തിന് നന്ദി. ഇനി പുസ്തകങ്ങൾ തിരികെ നൽകേണ്ട തീയതികൾ ഞാൻ ശ്രദ്ധിക്കുകയും ആവശ്യമെങ്കിൽ മുൻകൂട്ടി ഓർമ്മപ്പെടുത്തലുകൾ ക്രമീകരിക്കുകയും ചെയ്യാം."
+      },
+      "answer": {
+        "file": "answers/seg_14_english_answer.mp3",
+        "language": "English",
+        "text": "Certainly. Thank you for your help. In future, I will pay attention to the due dates for returning books and arrange reminders in advance if needed."
+      }
+    }
+  ],
+  "source_url": "https://chatgpt.com/s/t_6b185920c3cc81918c7cc5ec4ed75b7b",
+  "source_dialogue": 1
+}

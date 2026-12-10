@@ -1,0 +1,230 @@
+{
+  "source_pdf": "t_6b182845d06c81918dd13cdc598702a1.chatgpt",
+  "context": "Conversation between Two Friends",
+  "speakers": [
+    {
+      "name": "Friend 1",
+      "language": "english",
+      "gender": "male"
+    },
+    {
+      "name": "Friend 2",
+      "language": "malayalam",
+      "gender": "male"
+    }
+  ],
+  "segments": [
+    {
+      "number": 1,
+      "speaker": "Friend 1",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_1_english_question.mp3",
+        "language": "English",
+        "text": "Hi! It's so good to see you. It's been such a long time since we last had coffee together. Come, let's sit here and have a cup of coffee."
+      },
+      "answer": {
+        "file": "answers/seg_1_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "നമസ്കാരം! നിന്നെ കണ്ടതിൽ വളരെ സന്തോഷം. നമ്മൾ ഒരുമിച്ച് കാപ്പി കുടിച്ചിട്ട് ഒരുപാട് നാളായി. വാ നമുക്ക് ഇവിടെയിരുന്ന് ഒരു കോപ്പ കാപ്പി കുടിക്കാം."
+      }
+    },
+    {
+      "number": 2,
+      "speaker": "Friend 2",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_2_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "നിന്നെ വീണ്ടും കണ്ടതിലും എനിക്ക് വളരെ സന്തോഷമുണ്ട്. നമ്മൾ അവസാനമായി സംസാരിക്കുകയും ഒരുമിച്ച് സമയം ചെലവഴിക്കുകയും ചെയ്തിട്ട് ഒരുപാട് നാളായി."
+      },
+      "answer": {
+        "file": "answers/seg_2_english_answer.mp3",
+        "language": "English",
+        "text": "I'm very happy to see you again too. It's been a long time since we last talked and spent time together."
+      }
+    },
+    {
+      "number": 3,
+      "speaker": "Friend 1",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_3_english_question.mp3",
+        "language": "English",
+        "text": "I recently heard about this coffee shop next to the community centre. It's very popular with local people."
+      },
+      "answer": {
+        "file": "answers/seg_3_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "സാമൂഹിക കേന്ദ്രത്തിന് അടുത്തുള്ള ഈ കാപ്പിക്കടയെക്കുറിച്ച് ഞാൻ അടുത്തിടെയാണ് കേട്ടത്. പ്രദേശവാസികൾക്കിടയിൽ ഇത് വളരെ ജനപ്രിയമാണ്."
+      }
+    },
+    {
+      "number": 4,
+      "speaker": "Friend 2",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_4_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "അതെ ശരിയാണ്! ധാരാളം സ്വാഭാവിക വെളിച്ചവും ശുദ്ധവായുവും ലഭിക്കുന്ന നല്ലൊരു സ്ഥലമാണിത്. ഇവിടുത്തെ അന്തരീക്ഷവും വളരെ സുഖകരമാണ്."
+      },
+      "answer": {
+        "file": "answers/seg_4_english_answer.mp3",
+        "language": "English",
+        "text": "Yes, that's right! It's a nice place with plenty of natural light and fresh air. The atmosphere here is also very comfortable."
+      }
+    },
+    {
+      "number": 5,
+      "speaker": "Friend 1",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_5_english_question.mp3",
+        "language": "English",
+        "text": "Yes, that's true. Have you noticed that the community centre needs to be repainted? It's in a rather poor condition."
+      },
+      "answer": {
+        "file": "answers/seg_5_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "അതെ ശരിയാണ്. സാമൂഹിക കേന്ദ്രത്തിന് വീണ്ടും ചായം പൂശേണ്ടതുണ്ടെന്ന് നീ ശ്രദ്ധിച്ചോ? അത് വളരെ മോശം അവസ്ഥയിലാണ്."
+      }
+    },
+    {
+      "number": 6,
+      "speaker": "Friend 2",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_6_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "അതെ ഞാനും അത് ശ്രദ്ധിച്ചിരുന്നു. മുൻവശത്തെ ഭാഗത്തിന് വലിയ കേടുപാടുകളൊന്നുമില്ല. എന്നാൽ മറുവശത്തുള്ള പ്രവേശനകവാടത്തിന് കാര്യമായ കേടുപാടുകൾ സംഭവിച്ചിട്ടുണ്ട്. അറ്റകുറ്റപ്പണികൾക്കായി അവർ പ്രത്യേകമായി പണം മാറ്റിവെച്ചിട്ടുണ്ടോ?"
+      },
+      "answer": {
+        "file": "answers/seg_6_english_answer.mp3",
+        "language": "English",
+        "text": "Yes, I noticed that too. The front area isn't too bad, but the entrance at the other end is badly damaged. Have they set aside money specifically for maintenance?"
+      }
+    },
+    {
+      "number": 7,
+      "speaker": "Friend 1",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_7_english_question.mp3",
+        "language": "English",
+        "text": "Probably not. They rely on donations, and it's a shame that the community centre has been left in such a poor condition."
+      },
+      "answer": {
+        "file": "answers/seg_7_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "ഒരുപക്ഷേ ഉണ്ടാകില്ല. അവർ സംഭാവനകളെയാണ് ആശ്രയിക്കുന്നത്. സാമൂഹിക കേന്ദ്രം ഇത്രയും മോശമായ അവസ്ഥയിൽ ഉപേക്ഷിക്കപ്പെട്ടത് വളരെ കഷ്ടമാണ്."
+      }
+    },
+    {
+      "number": 8,
+      "speaker": "Friend 2",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_8_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "അതെ ശരിയാണ്. പക്ഷേ എനിക്ക് ഒരു ആശയം തോന്നുന്നുണ്ട്. എന്തുകൊണ്ട് നമുക്ക് തന്നെ ഈ സാമൂഹിക കേന്ദ്രത്തിന് ചായം പൂശിക്കൂടാ? അങ്ങനെ ചെയ്താൽ അതിന്റെ രൂപവും മെച്ചപ്പെടുത്താം."
+      },
+      "answer": {
+        "file": "answers/seg_8_english_answer.mp3",
+        "language": "English",
+        "text": "Yes, that's true. But I have an idea. Why don't we paint the community centre ourselves? That way, we can also improve its appearance."
+      }
+    },
+    {
+      "number": 9,
+      "speaker": "Friend 1",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_9_english_question.mp3",
+        "language": "English",
+        "text": "That's a great idea! I have some experience with painting. I recently painted my own house, so I could help with the work."
+      },
+      "answer": {
+        "file": "answers/seg_9_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "അത് വളരെ നല്ലൊരു ആശയമാണ്! ചായം പൂശുന്നതിൽ എനിക്ക് കുറച്ച് പരിചയമുണ്ട്. ഞാൻ അടുത്തിടെ എന്റെ സ്വന്തം വീട് ചായം പൂശിയിരുന്നു. അതിനാൽ എനിക്ക് ഈ ജോലിയിൽ സഹായിക്കാനാകും."
+      }
+    },
+    {
+      "number": 10,
+      "speaker": "Friend 2",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_10_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "നമുക്ക് തന്നെ ഈ ജോലി ചെയ്യാമെന്നാണ് ഞാൻ ആദ്യം കരുതിയത്. പക്ഷേ ഇതൊരു വലിയ കെട്ടിടമാണ്. അതിനാൽ സഹായത്തിനായി കുറച്ചുപേരെക്കൂടി കൂടെ കൂട്ടേണ്ടിവരുമെന്ന് തോന്നുന്നു."
+      },
+      "answer": {
+        "file": "answers/seg_10_english_answer.mp3",
+        "language": "English",
+        "text": "I initially thought we could do this work ourselves, but it's a big building. So I think we might need to get a few more people to help us."
+      }
+    },
+    {
+      "number": 11,
+      "speaker": "Friend 1",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_11_english_question.mp3",
+        "language": "English",
+        "text": "That's a good idea. We can also ask the centre manager to provide the money needed to buy the paint."
+      },
+      "answer": {
+        "file": "answers/seg_11_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "അത് നല്ലൊരു ആശയമാണ്. ചായം വാങ്ങാൻ ആവശ്യമായ പണം നൽകണമെന്ന് നമുക്ക് കേന്ദ്രത്തിന്റെ നടത്തിപ്പുകാരനോടും ആവശ്യപ്പെടാം."
+      }
+    },
+    {
+      "number": 12,
+      "speaker": "Friend 2",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_12_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "അവർക്ക് ആവശ്യത്തിന് പണമില്ലെങ്കിൽ നമുക്ക് പ്രദേശവാസികളിൽനിന്ന് സംഭാവനകൾ ശേഖരിക്കാം. ഈ നല്ല പ്രവർത്തനത്തിന് പലരും സഹായിക്കാൻ തയ്യാറാകുമെന്ന് ഞാൻ കരുതുന്നു."
+      },
+      "answer": {
+        "file": "answers/seg_12_english_answer.mp3",
+        "language": "English",
+        "text": "If they don't have enough money, we can collect donations from local residents. I think many people will be willing to help with this good cause."
+      }
+    },
+    {
+      "number": 13,
+      "speaker": "Friend 1",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_13_english_question.mp3",
+        "language": "English",
+        "text": "That's a good plan! First, let's finish our coffee. Then we can start making the arrangements."
+      },
+      "answer": {
+        "file": "answers/seg_13_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "അത് നല്ലൊരു പദ്ധതിയാണ്! ആദ്യം നമുക്ക് കാപ്പി കുടിച്ചു തീർക്കാം. അതിനുശേഷം നമുക്ക് ഒരുക്കങ്ങൾ ആരംഭിക്കാം."
+      }
+    },
+    {
+      "number": 14,
+      "speaker": "Friend 2",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_14_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "അതെ അതൊരു മികച്ച ആശയമാണ്. ഈ പ്രവർത്തനത്തിൽ നിന്നോടൊപ്പം സഹകരിക്കാനും ആവശ്യമായ സഹായങ്ങൾ നൽകാനും എനിക്ക് സന്തോഷമേയുള്ളൂ."
+      },
+      "answer": {
+        "file": "answers/seg_14_english_answer.mp3",
+        "language": "English",
+        "text": "Yes, that's a great idea. I would be happy to cooperate with you and provide the necessary help for this project."
+      }
+    }
+  ],
+  "source_url": "https://chatgpt.com/s/t_6b182845d06c81918dd13cdc598702a1",
+  "source_dialogue": 1
+}

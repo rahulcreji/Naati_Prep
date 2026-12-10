@@ -1,0 +1,230 @@
+{
+  "source_pdf": "t_6b16d0073c108191af312095756b885f.chatgpt",
+  "context": "Two neighbours discuss a missing customer payment following the installation of a new payment system at a local shop. One neighbour offers assistance in contacting the service provider.",
+  "speakers": [
+    {
+      "name": "Neighbour 1",
+      "language": "english",
+      "gender": "male"
+    },
+    {
+      "name": "Neighbour 2",
+      "language": "malayalam",
+      "gender": "male"
+    }
+  ],
+  "segments": [
+    {
+      "number": 1,
+      "speaker": "Neighbour 1",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_1_english_question.mp3",
+        "language": "English",
+        "text": "Hi, I noticed you seemed stressed at your shop yesterday. Is everything alright with the new payment system installed last week?"
+      },
+      "answer": {
+        "file": "answers/seg_1_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "നമസ്കാരം ഇന്നലെ കടയിൽ നിങ്ങൾ അൽപ്പം വിഷമിച്ചിരിക്കുന്നതായി ഞാൻ ശ്രദ്ധിച്ചു. കഴിഞ്ഞ ആഴ്ച സ്ഥാപിച്ച പുതിയ പണമിടപാട് സംവിധാനത്തിൽ എല്ലാം ശരിയല്ലേ?"
+      }
+    },
+    {
+      "number": 2,
+      "speaker": "Neighbour 2",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_2_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "അല്ല അത്ര ഗുരുതരമായ പ്രശ്നമൊന്നുമല്ല. കഴിഞ്ഞ ചൊവ്വാഴ്ച രാവിലെ ഒരു ഉപഭോക്താവ് പണം അടച്ചതുമായി ബന്ധപ്പെട്ട് പ്രശ്നമുണ്ടായി. ആ തുക ഇതുവരെ എന്റെ വ്യാപാര ഖാതയിൽ വന്നുചേർന്നിട്ടില്ല. അതാണ് എന്നെ ആശങ്കപ്പെടുത്തുന്നത്."
+      },
+      "answer": {
+        "file": "answers/seg_2_english_answer.mp3",
+        "language": "English",
+        "text": "No, it's not that serious. I had an issue with a customer's payment last Tuesday morning. The amount hasn't reached my business account yet, and that's worrying me."
+      }
+    },
+    {
+      "number": 3,
+      "speaker": "Neighbour 1",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_3_english_question.mp3",
+        "language": "English",
+        "text": "Oh no, that's really frustrating. Have you checked your bank account statement to see whether the payment has been credited?"
+      },
+      "answer": {
+        "file": "answers/seg_3_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "അയ്യോ അത് വളരെ നിരാശാജനകമാണല്ലോ. പണം നിങ്ങളുടെ ഖാതയിൽ വന്നിട്ടുണ്ടോ എന്നറിയാൻ ബാങ്ക് ഖാതാ വിവരപ്പട്ടിക പരിശോധിച്ചോ?"
+      }
+    },
+    {
+      "number": 4,
+      "speaker": "Neighbour 2",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_4_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "അതെ ഞാൻ എല്ലാം വിശദമായി പരിശോധിച്ചു. ആ തുക ഖാതയിൽ വന്നിട്ടില്ല. പക്ഷേ ഉപഭോക്താവ് പണം തീർച്ചയായും അടച്ചിട്ടുണ്ടെന്ന് ഉറപ്പിച്ചു പറയുന്നു."
+      },
+      "answer": {
+        "file": "answers/seg_4_english_answer.mp3",
+        "language": "English",
+        "text": "Yes, I've checked everything carefully. The amount hasn't appeared in my account, but the customer insists that the payment was definitely made."
+      }
+    },
+    {
+      "number": 5,
+      "speaker": "Neighbour 1",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_5_english_question.mp3",
+        "language": "English",
+        "text": "Something similar happened to us once with a large payment. You should contact the company that supplied your payment machine. They can trace the transaction using its identification number."
+      },
+      "answer": {
+        "file": "answers/seg_5_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "വലിയൊരു തുകയുടെ ഇടപാടിൽ ഞങ്ങൾക്കും ഒരിക്കൽ സമാനമായ പ്രശ്നമുണ്ടായിട്ടുണ്ട്. നിങ്ങളുടെ പണമിടപാട് യന്ത്രം നൽകിയ സ്ഥാപനവുമായി ബന്ധപ്പെടണം. ഇടപാട് തിരിച്ചറിയൽ സംഖ്യ ഉപയോഗിച്ച് അവർക്ക് അത് കണ്ടെത്താനാകും."
+      }
+    },
+    {
+      "number": 6,
+      "speaker": "Neighbour 2",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_6_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "ആ ഇടപാട് തിരിച്ചറിയൽ സംഖ്യ എവിടെ കണ്ടെത്താനാകുമെന്ന് എനിക്കറിയില്ല. അന്ന് നൽകിയ രസീതിന്റെ ഒരു പകർപ്പ് എന്റെ കൈവശമുണ്ടാകുമെന്ന് കരുതുന്നു. ഞാൻ അത് പരിശോധിക്കാം."
+      },
+      "answer": {
+        "file": "answers/seg_6_english_answer.mp3",
+        "language": "English",
+        "text": "I'm not sure where to find that transaction identification number. I think I have a copy of the receipt issued that day. I'll check it."
+      }
+    },
+    {
+      "number": 7,
+      "speaker": "Neighbour 1",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_7_english_question.mp3",
+        "language": "English",
+        "text": "Once you find it, contact the technical assistance team responsible for your payment machine. They should be able to investigate the problem and guide you."
+      },
+      "answer": {
+        "file": "answers/seg_7_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "ആ സംഖ്യ കണ്ടെത്തിക്കഴിഞ്ഞാൽ പണമിടപാട് യന്ത്രത്തിന്റെ സാങ്കേതിക സഹായ സംഘവുമായി ബന്ധപ്പെടുക. പ്രശ്നം പരിശോധിച്ച് നിങ്ങൾക്ക് ആവശ്യമായ മാർഗനിർദേശങ്ങൾ നൽകാൻ അവർക്ക് സാധിക്കും."
+      }
+    },
+    {
+      "number": 8,
+      "speaker": "Neighbour 2",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_8_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "ഫോണിലൂടെ കാര്യങ്ങൾ വ്യക്തമായി വിശദീകരിക്കാൻ എനിക്ക് ആശങ്കയുണ്ട്. എന്റെ ഇംഗ്ലീഷ് അത്ര മികച്ചതല്ല. മാത്രമല്ല ഈ പ്രത്യേക പ്രശ്നം കുറച്ചുകൂടി സാങ്കേതിക സ്വഭാവമുള്ളതാണ്."
+      },
+      "answer": {
+        "file": "answers/seg_8_english_answer.mp3",
+        "language": "English",
+        "text": "I'm worried about explaining everything clearly over the phone. My English isn't very good, and this particular issue is quite technical."
+      }
+    },
+    {
+      "number": 9,
+      "speaker": "Neighbour 1",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_9_english_question.mp3",
+        "language": "English",
+        "text": "I completely understand. If you like, I can sit with you during the call or help you prepare an email explaining the problem. Would that be helpful?"
+      },
+      "answer": {
+        "file": "answers/seg_9_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "എനിക്ക് പൂർണ്ണമായും മനസ്സിലാകും. നിങ്ങൾക്ക് താൽപ്പര്യമുണ്ടെങ്കിൽ ഫോൺ വിളിക്കുന്ന സമയത്ത് ഞാൻ കൂടെയിരിക്കാം അല്ലെങ്കിൽ പ്രശ്നം വിശദീകരിക്കുന്ന ഒരു വൈദ്യുത തപാൽ തയ്യാറാക്കാൻ സഹായിക്കാം. അത് ഉപകാരപ്പെടുമോ?"
+      }
+    },
+    {
+      "number": 10,
+      "speaker": "Neighbour 2",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_10_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "അത് വളരെ സഹായകരമായിരിക്കും. സഹായിക്കാമെന്ന് പറഞ്ഞതിന് ഒരുപാട് നന്ദി. നിങ്ങളുടെ ഈ നല്ല മനസ്സിനെയും പിന്തുണയെയും ഞാൻ ശരിക്കും വിലമതിക്കുന്നു."
+      },
+      "answer": {
+        "file": "answers/seg_10_english_answer.mp3",
+        "language": "English",
+        "text": "That would be really helpful. Thank you so much for offering to help. I genuinely appreciate your kindness and support."
+      }
+    },
+    {
+      "number": 11,
+      "speaker": "Neighbour 1",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_11_english_question.mp3",
+        "language": "English",
+        "text": "No problem at all. How about we contact their customer service department tomorrow morning at ten? I'll come to your shop and help you."
+      },
+      "answer": {
+        "file": "answers/seg_11_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "അതിൽ പ്രശ്നമൊന്നുമില്ല. നാളെ രാവിലെ പത്തു മണിക്ക് അവരുടെ ഉപഭോക്തൃ സേവന വിഭാഗവുമായി ബന്ധപ്പെട്ടാലോ? ഞാൻ നിങ്ങളുടെ കടയിൽ വന്നു സഹായിക്കാം."
+      }
+    },
+    {
+      "number": 12,
+      "speaker": "Neighbour 2",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_12_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "അതെ നാളെ രാവിലെ പത്തു മണി എനിക്ക് ഏറ്റവും സൗകര്യപ്രദമാണ്. ഇതോടെ മനസ്സിലെ വലിയൊരു ഭാരം കുറഞ്ഞു. സഹായിച്ചതിന് വീണ്ടും നന്ദി."
+      },
+      "answer": {
+        "file": "answers/seg_12_english_answer.mp3",
+        "language": "English",
+        "text": "Yes, ten o'clock tomorrow morning is most convenient for me. This has taken a huge weight off my mind. Thanks again for your help."
+      }
+    },
+    {
+      "number": 13,
+      "speaker": "Neighbour 1",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_13_english_question.mp3",
+        "language": "English",
+        "text": "Great. Just keep the receipt and all the relevant details ready. We'll go through everything together and try to resolve the issue."
+      },
+      "answer": {
+        "file": "answers/seg_13_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "നന്നായി. രസീതും ബന്ധപ്പെട്ട എല്ലാ വിവരങ്ങളും തയ്യാറാക്കി വെക്കൂ. നമുക്ക് എല്ലാം ഒരുമിച്ച് പരിശോധിച്ച് പ്രശ്നം പരിഹരിക്കാൻ ശ്രമിക്കാം."
+      }
+    },
+    {
+      "number": 14,
+      "speaker": "Neighbour 2",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_14_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "തീർച്ചയായും. അതിനുമുമ്പ് ആവശ്യമായ എല്ലാ രേഖകളും വിവരങ്ങളും ഞാൻ തയ്യാറാക്കി വെക്കാം. ഇത്രയും നല്ലവനും സഹായമനസ്കനുമായ ഒരു അയൽക്കാരനായതിന് ഒരുപാട് നന്ദി."
+      },
+      "answer": {
+        "file": "answers/seg_14_english_answer.mp3",
+        "language": "English",
+        "text": "Certainly. I'll prepare all the necessary documents and information beforehand. Thank you so much for being such a kind and helpful neighbour."
+      }
+    }
+  ],
+  "source_url": "https://chatgpt.com/s/t_6b16d0073c108191af312095756b885f",
+  "source_dialogue": 1
+}

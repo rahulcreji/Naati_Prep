@@ -1,0 +1,230 @@
+{
+  "source_pdf": "t_6b190ebfd0308191a9059ffa6baeafb5.chatgpt",
+  "context": "Based on your handwritten notes, the dialogue focuses on a parent enquiring about a storytelling class for a four-year-old child, including class suitability, schedule, fees, parental involvement and advertising methods.",
+  "speakers": [
+    {
+      "name": "Andy",
+      "language": "english",
+      "gender": "male"
+    },
+    {
+      "name": "Parent",
+      "language": "malayalam",
+      "gender": "male"
+    }
+  ],
+  "segments": [
+    {
+      "number": 1,
+      "speaker": "Andy",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_1_english_question.mp3",
+        "language": "English",
+        "text": "Good morning. This is Andy from Little Stars Children's Learning Centre. We are organising storytelling classes for young children. How can I help you?"
+      },
+      "answer": {
+        "file": "answers/seg_1_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "സുപ്രഭാതം. ലിറ്റിൽ സ്റ്റാർസ് കുട്ടികളുടെ പഠനകേന്ദ്രത്തിൽ നിന്ന് ആൻഡിയാണ് സംസാരിക്കുന്നത്. ഞങ്ങൾ കൊച്ചുകുട്ടികൾക്കായി കഥപറച്ചിൽ ക്ലാസുകൾ സംഘടിപ്പിക്കുന്നുണ്ട്. ഞാൻ നിങ്ങളെ എങ്ങനെയാണ് സഹായിക്കേണ്ടത്?"
+      }
+    },
+    {
+      "number": 2,
+      "speaker": "Parent",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_2_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "സുപ്രഭാതം ആൻഡി, നിങ്ങളുടെ കുട്ടികളുടെ കഥപറച്ചിൽ ക്ലാസിനെക്കുറിച്ചുള്ള പരസ്യം ഞാൻ കണ്ടിരുന്നു. എന്റെ നാലു വയസ്സുള്ള കുട്ടിയെ ഈ ക്ലാസിൽ ചേർക്കാൻ എനിക്ക് താല്പര്യമുണ്ട്. ഈ പ്രായത്തിലുള്ള കുട്ടികൾക്ക് ഇത് അനുയോജ്യമാണോ?"
+      },
+      "answer": {
+        "file": "answers/seg_2_english_answer.mp3",
+        "language": "English",
+        "text": "Good morning, Andy. I saw an advertisement about your children's storytelling classes. I am interested in enrolling my four-year-old child in this class. Is this suitable for children of this age?"
+      }
+    },
+    {
+      "number": 3,
+      "speaker": "Andy",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_3_english_question.mp3",
+        "language": "English",
+        "text": "Yes, absolutely. The program is designed for children aged 4 to 7. It helps develop their imagination, communication skills, listening abilities and confidence through storytelling activities."
+      },
+      "answer": {
+        "file": "answers/seg_3_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "തീർച്ചയായും. നാലു മുതൽ ഏഴു വയസ്സുവരെയുള്ള കുട്ടികൾക്കായാണ് ഈ പരിപാടി രൂപകൽപ്പന ചെയ്തിരിക്കുന്നത്. കഥപറച്ചിൽ പ്രവർത്തനങ്ങളിലൂടെ അവരുടെ ഭാവനാശേഷി, ആശയവിനിമയ ശേഷി, ശ്രവണശേഷി, ആത്മവിശ്വാസം എന്നിവ വികസിപ്പിക്കാൻ ഇത് സഹായിക്കുന്നു."
+      }
+    },
+    {
+      "number": 4,
+      "speaker": "Parent",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_4_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "അത് വളരെ നല്ലതാണ്. എന്റെ കുട്ടിക്ക് കഥകൾ കേൾക്കാനും ചിത്രങ്ങൾ കാണാനും ഇഷ്ടമാണ്. എന്നാൽ മറ്റുള്ളവരുടെ മുന്നിൽ സംസാരിക്കാൻ കുട്ടിക്ക് കുറച്ചു മടിയുണ്ട്. ഈ ക്ലാസിലൂടെ ആ സ്വഭാവത്തിൽ മാറ്റമുണ്ടാകുമോ?"
+      },
+      "answer": {
+        "file": "answers/seg_4_english_answer.mp3",
+        "language": "English",
+        "text": "That is very good. My child likes listening to stories and looking at pictures. However, the child is a little hesitant to speak in front of others. Will this class bring about a change in that behaviour?"
+      }
+    },
+    {
+      "number": 5,
+      "speaker": "Andy",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_5_english_question.mp3",
+        "language": "English",
+        "text": "Certainly. Children participate in group storytelling, role-playing and simple speaking activities. These exercises encourage them to express their thoughts and interact comfortably with other children."
+      },
+      "answer": {
+        "file": "answers/seg_5_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "തീർച്ചയായും. കുട്ടികൾ സംഘമായുള്ള കഥപറച്ചിൽ, കഥാപാത്രാവിഷ്കാരം, ലളിതമായ സംസാരപ്രവർത്തനങ്ങൾ എന്നിവയിൽ പങ്കെടുക്കും. സ്വന്തം ചിന്തകൾ പ്രകടിപ്പിക്കാനും മറ്റു കുട്ടികളുമായി സങ്കോചമില്ലാതെ ഇടപഴകാനും ഈ പരിശീലനങ്ങൾ അവരെ പ്രോത്സാഹിപ്പിക്കും."
+      }
+    },
+    {
+      "number": 6,
+      "speaker": "Parent",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_6_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "ക്ലാസുകൾ ആഴ്ചയിൽ എത്ര ദിവസമാണ് നടത്തുന്നത്? ബുധൻ, വെള്ളി ദിവസങ്ങളിൽ കുട്ടിയെ കൊണ്ടുവരാൻ എനിക്ക് സാധിക്കും. വിദ്യാലയ സമയത്തിന് ശേഷമുള്ള ക്ലാസുകളാണോ നടത്തുന്നത്?"
+      },
+      "answer": {
+        "file": "answers/seg_6_english_answer.mp3",
+        "language": "English",
+        "text": "How many days a week are the classes conducted? I can bring my child on Wednesdays and Fridays. Are the classes held after school hours?"
+      }
+    },
+    {
+      "number": 7,
+      "speaker": "Andy",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_7_english_question.mp3",
+        "language": "English",
+        "text": "We normally conduct classes 3 days a week. The available sessions are on Wednesdays and Fridays, with an additional session on Saturdays. Each class lasts approximately 1 hour."
+      },
+      "answer": {
+        "file": "answers/seg_7_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "ഞങ്ങൾ സാധാരണയായി ആഴ്ചയിൽ മൂന്നു ദിവസമാണ് ക്ലാസുകൾ നടത്തുന്നത്. ബുധൻ, വെള്ളി ദിവസങ്ങളിലും കൂടാതെ ശനിയാഴ്ചകളിൽ ഒരു അധിക ക്ലാസും ലഭ്യമാണ്. ഓരോ ക്ലാസും ഏകദേശം ഒരു മണിക്കൂർ നീണ്ടുനിൽക്കും."
+      }
+    },
+    {
+      "number": 8,
+      "speaker": "Parent",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_8_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "ശരി. അടുത്ത സംഘം എപ്പോഴാണ് ആരംഭിക്കുന്നത്? ഫെബ്രുവരി അഞ്ചിന് വെള്ളിയാഴ്ച വിദ്യാലയ അവധി ആരംഭിക്കുന്നതിനാൽ അതിനുശേഷം ക്ലാസുകൾ തുടങ്ങാൻ സാധിക്കുമോ?"
+      },
+      "answer": {
+        "file": "answers/seg_8_english_answer.mp3",
+        "language": "English",
+        "text": "All right. When does the next batch begin? Since the school holidays start on Friday, 5 February, would it be possible to begin the classes after that?"
+      }
+    },
+    {
+      "number": 9,
+      "speaker": "Andy",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_9_english_question.mp3",
+        "language": "English",
+        "text": "Yes, we are planning to start a new batch during the school holidays. We will confirm the exact starting date and timetable once the registrations are completed."
+      },
+      "answer": {
+        "file": "answers/seg_9_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "അതെ, വിദ്യാലയ അവധിക്കാലത്ത് പുതിയൊരു സംഘം ആരംഭിക്കാൻ ഞങ്ങൾ പദ്ധതിയിടുന്നുണ്ട്. പേരുചേർക്കൽ പൂർത്തിയായതിനു ശേഷം കൃത്യമായ ആരംഭ തീയതിയും സമയക്രമവും സ്ഥിരീകരിക്കുന്നതാണ്."
+      }
+    },
+    {
+      "number": 10,
+      "speaker": "Parent",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_10_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "കുട്ടികൾക്കൊപ്പം മാതാപിതാക്കൾക്കും പങ്കെടുക്കാൻ സാധിക്കുമോ? വീട്ടിൽ കുട്ടികൾക്ക് കഥകൾ വായിച്ചുകൊടുക്കാനും അവരുടെ പഠനപ്രവർത്തനങ്ങളിൽ സഹായിക്കാനും ഞങ്ങൾക്ക് താല്പര്യമുണ്ട്."
+      },
+      "answer": {
+        "file": "answers/seg_10_english_answer.mp3",
+        "language": "English",
+        "text": "Can parents also participate along with the children? We are interested in reading stories to the children at home and helping with their learning activities."
+      }
+    },
+    {
+      "number": 11,
+      "speaker": "Andy",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_11_english_question.mp3",
+        "language": "English",
+        "text": "Parents are welcome to attend selected sessions. We also provide guidance on storytelling techniques and simple activities that parents can practise with their children at home."
+      },
+      "answer": {
+        "file": "answers/seg_11_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "തിരഞ്ഞെടുത്ത ചില ക്ലാസുകളിൽ മാതാപിതാക്കൾക്കും പങ്കെടുക്കാം. കൂടാതെ വീട്ടിൽ കുട്ടികളോടൊപ്പം മാതാപിതാക്കൾക്ക് പരിശീലിക്കാവുന്ന കഥപറച്ചിൽ രീതികളെക്കുറിച്ചും ലളിതമായ പ്രവർത്തനങ്ങളെക്കുറിച്ചും ഞങ്ങൾ മാർഗനിർദേശം നൽകുന്നുണ്ട്."
+      }
+    },
+    {
+      "number": 12,
+      "speaker": "Parent",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_12_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "ഈ പരിപാടിയുടെ നിരക്ക് എത്രയാണ്? പേരുചേർക്കൽ നിരക്ക് പ്രത്യേകം നൽകേണ്ടതുണ്ടോ? ആദ്യമായി പങ്കെടുക്കുന്നവർക്ക് സൗജന്യ പരീക്ഷണ ക്ലാസ് ലഭ്യമാണോ?"
+      },
+      "answer": {
+        "file": "answers/seg_12_english_answer.mp3",
+        "language": "English",
+        "text": "How much is the fee for this program? Do we need to pay a separate registration fee? Is a free trial class available for first-time participants?"
+      }
+    },
+    {
+      "number": 13,
+      "speaker": "Andy",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_13_english_question.mp3",
+        "language": "English",
+        "text": "We offer a free introductory session. After that, the regular program fee will apply. You can contact our office for the detailed fee structure and registration information."
+      },
+      "answer": {
+        "file": "answers/seg_13_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "ഞങ്ങൾ സൗജന്യമായ ഒരു ആമുഖ ക്ലാസ് നൽകുന്നുണ്ട്. അതിനുശേഷം സാധാരണ പരിപാടിയുടെ നിരക്ക് ബാധകമായിരിക്കും. വിശദമായ നിരക്ക് ഘടനയ്ക്കും പേരുചേർക്കൽ വിവരങ്ങൾക്കുമായി നിങ്ങൾക്ക് ഞങ്ങളുടെ കാര്യാലയവുമായി ബന്ധപ്പെടാവുന്നതാണ്."
+      }
+    },
+    {
+      "number": 14,
+      "speaker": "Parent",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_14_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "വളരെ നന്ദി ആൻഡി, പരിപാടിയുടെ വിശദാംശങ്ങൾ എനിക്ക് ഇമെയിൽ ചെയ്യാമോ? കുട്ടിക്ക് ഇത് അനുയോജ്യമാണെന്ന് ബോധ്യപ്പെട്ടാൽ ഉടൻ തന്നെ ഞാൻ പേരു ചേർക്കാം."
+      },
+      "answer": {
+        "file": "answers/seg_14_english_answer.mp3",
+        "language": "English",
+        "text": "Thank you very much, Andy. Could you email me the program details? If I am convinced that it is suitable for my child, I will register immediately."
+      }
+    }
+  ],
+  "source_url": "https://chatgpt.com/s/t_6b190ebfd0308191a9059ffa6baeafb5",
+  "source_dialogue": 1
+}

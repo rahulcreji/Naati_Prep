@@ -1,0 +1,170 @@
+{
+  "source_pdf": "t_6b1926314a38819184ce01ed939a9ca3.chatgpt",
+  "context": "An applicant seeking a work permit is enquiring with an Immigration or Permit Officer about the application process.",
+  "speakers": [
+    {
+      "name": "Immigration / Permit Officer",
+      "language": "english",
+      "gender": "male"
+    },
+    {
+      "name": "Applicant",
+      "language": "malayalam",
+      "gender": "male"
+    }
+  ],
+  "segments": [
+    {
+      "number": 1,
+      "speaker": "Immigration / Permit Officer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_1_english_question.mp3",
+        "language": "English",
+        "text": "Good morning. How can I help you? Are you enquiring about the process of applying for a work permit?"
+      },
+      "answer": {
+        "file": "answers/seg_1_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "സുപ്രഭാതം. ഞാൻ നിങ്ങളെ എങ്ങനെയാണ് സഹായിക്കേണ്ടത്? തൊഴിൽ അനുമതിക്കായി അപേക്ഷിക്കുന്ന നടപടിക്രമങ്ങളെക്കുറിച്ചാണോ നിങ്ങൾ അന്വേഷിക്കുന്നത്?"
+      }
+    },
+    {
+      "number": 2,
+      "speaker": "Applicant",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_2_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "അതെ. എനിക്ക് തൊഴിൽ അനുമതിക്കായി അപേക്ഷിക്കണം. അതിനുള്ള നടപടിക്രമങ്ങളെക്കുറിച്ചും ആവശ്യമായ രേഖകൾ എങ്ങനെ ലഭിക്കുമെന്നും അറിയാൻ ആഗ്രഹിക്കുന്നു."
+      },
+      "answer": {
+        "file": "answers/seg_2_english_answer.mp3",
+        "language": "English",
+        "text": "Yes. I would like to apply for a work permit. I want to know about the application procedure and how to obtain the required documents."
+      }
+    },
+    {
+      "number": 3,
+      "speaker": "Immigration / Permit Officer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_3_english_question.mp3",
+        "language": "English",
+        "text": "You can find information about the application process on our website. The application form is also available online."
+      },
+      "answer": {
+        "file": "answers/seg_3_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "അപേക്ഷാ നടപടിക്രമങ്ങളെക്കുറിച്ചുള്ള വിവരങ്ങൾ ഞങ്ങളുടെ വെബ്സൈറ്റിൽ കണ്ടെത്താനാകും. അപേക്ഷാ പത്രികയും ഓൺലൈനായി ലഭ്യമാണ്."
+      }
+    },
+    {
+      "number": 4,
+      "speaker": "Applicant",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_4_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "ഒരു തൊഴിൽ അനുമതി ഉപയോഗിച്ച് വ്യത്യസ്ത സംസ്ഥാനങ്ങളിൽ ജോലി ചെയ്യാൻ കഴിയുമോ? അതോ ഓരോ സംസ്ഥാനത്തിനും പ്രത്യേകം അനുമതി നേടേണ്ടതുണ്ടോ?"
+      },
+      "answer": {
+        "file": "answers/seg_4_english_answer.mp3",
+        "language": "English",
+        "text": "Can I work in different states using one work permit? Or do I need to obtain a separate permit for each state?"
+      }
+    },
+    {
+      "number": 5,
+      "speaker": "Immigration / Permit Officer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_5_english_question.mp3",
+        "language": "English",
+        "text": "You may be able to use one permit across different states. However, the applicable conditions depend on the type of permit."
+      },
+      "answer": {
+        "file": "answers/seg_5_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "വിവിധ സംസ്ഥാനങ്ങളിൽ ഒരു അനുമതി ഉപയോഗിക്കാൻ നിങ്ങൾക്ക് കഴിഞ്ഞേക്കാം. എന്നാൽ ബാധകമായ വ്യവസ്ഥകൾ അനുമതിയുടെ തരത്തെ ആശ്രയിച്ചിരിക്കും."
+      }
+    },
+    {
+      "number": 6,
+      "speaker": "Applicant",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_6_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "അപേക്ഷ സമർപ്പിച്ചാൽ അനുമതി ലഭിക്കാൻ എത്ര സമയമെടുക്കും? ഏകദേശം ആറാഴ്ചയ്ക്കുള്ളിൽ നടപടികൾ പൂർത്തിയാക്കാൻ കഴിയുമോ?"
+      },
+      "answer": {
+        "file": "answers/seg_6_english_answer.mp3",
+        "language": "English",
+        "text": "How long does it take to receive the permit after submitting the application? Can the process be completed within approximately six weeks?"
+      }
+    },
+    {
+      "number": 7,
+      "speaker": "Immigration / Permit Officer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_7_english_question.mp3",
+        "language": "English",
+        "text": "It may take around six weeks. Please submit all the supporting documents along with your application to avoid delays."
+      },
+      "answer": {
+        "file": "answers/seg_7_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "ഏകദേശം ആറാഴ്ച വേണ്ടിവന്നേക്കാം. കാലതാമസം ഒഴിവാക്കുന്നതിനായി അപേക്ഷയോടൊപ്പം എല്ലാ അനുബന്ധ രേഖകളും സമർപ്പിക്കുക."
+      }
+    },
+    {
+      "number": 8,
+      "speaker": "Applicant",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_8_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "ശരി. അപേക്ഷ ഓൺലൈനായി സമർപ്പിക്കുന്നതാണോ നല്ലത്? നടപടികൾ വേഗത്തിൽ പൂർത്തിയാക്കുന്നതിനായി എത്രയും പെട്ടെന്ന് അപേക്ഷിക്കാൻ ഞാൻ ആഗ്രഹിക്കുന്നു."
+      },
+      "answer": {
+        "file": "answers/seg_8_english_answer.mp3",
+        "language": "English",
+        "text": "All right. Is it better to submit the application online? I would like to apply as soon as possible to complete the process quickly."
+      }
+    },
+    {
+      "number": 9,
+      "speaker": "Immigration / Permit Officer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_9_english_question.mp3",
+        "language": "English",
+        "text": "Yes, you can complete the application through our website. Make sure you provide all the required information and supporting documents."
+      },
+      "answer": {
+        "file": "answers/seg_9_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "അതെ. ഞങ്ങളുടെ വെബ്സൈറ്റ് വഴി നിങ്ങൾക്ക് അപേക്ഷ പൂർത്തിയാക്കാം. ആവശ്യമായ എല്ലാ വിവരങ്ങളും അനുബന്ധ രേഖകളും നൽകിയിട്ടുണ്ടെന്ന് ഉറപ്പുവരുത്തുക."
+      }
+    },
+    {
+      "number": 10,
+      "speaker": "Applicant",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_10_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "വളരെ നന്ദി. വെബ്സൈറ്റിൽ ലഭ്യമായ വിവരങ്ങൾ പരിശോധിച്ച് ആവശ്യമായ എല്ലാ രേഖകളും തയ്യാറാക്കി ഞാൻ ഉടൻ തന്നെ അപേക്ഷ സമർപ്പിക്കാം."
+      },
+      "answer": {
+        "file": "answers/seg_10_english_answer.mp3",
+        "language": "English",
+        "text": "Thank you very much. I will check the information available on the website, prepare all the necessary documents and submit my application soon."
+      }
+    }
+  ],
+  "source_url": "https://chatgpt.com/s/t_6b1926314a38819184ce01ed939a9ca3",
+  "source_dialogue": 1
+}

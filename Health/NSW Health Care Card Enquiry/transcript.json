@@ -1,0 +1,200 @@
+{
+  "source_pdf": "t_6b19a7d921748191afc4e8aa64e03ea7.chatgpt",
+  "context": "A person contacts an NSW health service to enquire about a health care card, eligibility, application procedures and available medical services.",
+  "speakers": [
+    {
+      "name": "Health Service Officer",
+      "language": "english",
+      "gender": "male"
+    },
+    {
+      "name": "Customer",
+      "language": "malayalam",
+      "gender": "male"
+    }
+  ],
+  "segments": [
+    {
+      "number": 1,
+      "speaker": "Health Service Officer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_1_english_question.mp3",
+        "language": "English",
+        "text": "Good morning. NSW Health Services. How can I assist you today? Are you enquiring about a health care card or medical services?"
+      },
+      "answer": {
+        "file": "answers/seg_1_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "സുപ്രഭാതം. എൻഎസ്ഡബ്ല്യു ആരോഗ്യ സേവന വിഭാഗമാണ്. ഇന്ന് എങ്ങനെയാണ് നിങ്ങളെ സഹായിക്കേണ്ടത്? ആരോഗ്യ പരിരക്ഷാ കാർഡിനെക്കുറിച്ചാണോ അതോ ചികിത്സാ സേവനങ്ങളെക്കുറിച്ചാണോ അന്വേഷിക്കുന്നത്?"
+      }
+    },
+    {
+      "number": 2,
+      "speaker": "Customer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_2_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "എനിക്ക് ആരോഗ്യ പരിരക്ഷാ കാർഡിനെക്കുറിച്ച് ചില വിവരങ്ങൾ അറിയണം. അതിനുള്ള യോഗ്യതകളും അപേക്ഷ സമർപ്പിക്കുന്ന രീതിയും വിശദീകരിക്കാമോ?"
+      },
+      "answer": {
+        "file": "answers/seg_2_english_answer.mp3",
+        "language": "English",
+        "text": "I would like some information about the health care card. Could you explain the eligibility requirements and the application process?"
+      }
+    },
+    {
+      "number": 3,
+      "speaker": "Health Service Officer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_3_english_question.mp3",
+        "language": "English",
+        "text": "Certainly. First, I need to understand your current circumstances to guide you towards the appropriate service. Are you currently living in New South Wales?"
+      },
+      "answer": {
+        "file": "answers/seg_3_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "തീർച്ചയായും. അനുയോജ്യമായ സേവനം നിർദേശിക്കുന്നതിനായി ആദ്യം നിങ്ങളുടെ നിലവിലെ സാഹചര്യം മനസ്സിലാക്കേണ്ടതുണ്ട്. നിങ്ങൾ ഇപ്പോൾ ന്യൂ സൗത്ത് വെയിൽസിലാണോ താമസിക്കുന്നത്?"
+      }
+    },
+    {
+      "number": 4,
+      "speaker": "Customer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_4_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "അതെ ഞാൻ ന്യൂ സൗത്ത് വെയിൽസിലാണ് താമസിക്കുന്നത്. ആരോഗ്യപരമായ ചില ആവശ്യങ്ങൾക്കായി സഹായം ലഭിക്കുമോ എന്നറിയാനാണ് ഈ കാർഡിന് അപേക്ഷിക്കാൻ ആഗ്രഹിക്കുന്നത്."
+      },
+      "answer": {
+        "file": "answers/seg_4_english_answer.mp3",
+        "language": "English",
+        "text": "Yes, I live in New South Wales. I would like to apply for this card to find out whether I can receive assistance with some healthcare needs."
+      }
+    },
+    {
+      "number": 5,
+      "speaker": "Health Service Officer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_5_english_question.mp3",
+        "language": "English",
+        "text": "I understand. You may need to provide personal details and supporting documents. We can explain the relevant requirements before you submit your application."
+      },
+      "answer": {
+        "file": "answers/seg_5_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "മനസ്സിലായി. വ്യക്തിഗത വിവരങ്ങളും അനുബന്ധ രേഖകളും നൽകേണ്ടിവന്നേക്കാം. അപേക്ഷ സമർപ്പിക്കുന്നതിന് മുൻപ് ബന്ധപ്പെട്ട ആവശ്യകതകൾ ഞങ്ങൾക്ക് വിശദീകരിക്കാം."
+      }
+    },
+    {
+      "number": 6,
+      "speaker": "Customer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_6_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "അപേക്ഷ അന്തർജാലം വഴി സമർപ്പിക്കാൻ കഴിയുമോ? കൂടാതെ അപേക്ഷയോടൊപ്പം വരുമാനത്തിന്റെ തെളിവും മറ്റ് രേഖകളും നൽകേണ്ടതുണ്ടോ?"
+      },
+      "answer": {
+        "file": "answers/seg_6_english_answer.mp3",
+        "language": "English",
+        "text": "Can I submit the application online? Also, do I need to provide proof of income and other documents with my application?"
+      }
+    },
+    {
+      "number": 7,
+      "speaker": "Health Service Officer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_7_english_question.mp3",
+        "language": "English",
+        "text": "Yes, application options are available. The documents required will depend on your circumstances. Please ensure that the information you provide is accurate."
+      },
+      "answer": {
+        "file": "answers/seg_7_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "അതെ അപേക്ഷ സമർപ്പിക്കുന്നതിനുള്ള സൗകര്യങ്ങളുണ്ട്. ആവശ്യമായ രേഖകൾ നിങ്ങളുടെ സാഹചര്യത്തെ ആശ്രയിച്ചിരിക്കും. നിങ്ങൾ നൽകുന്ന വിവരങ്ങൾ കൃത്യമാണെന്ന് ഉറപ്പാക്കണം."
+      }
+    },
+    {
+      "number": 8,
+      "speaker": "Customer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_8_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "അപേക്ഷ സമർപ്പിച്ചതിനുശേഷം എത്ര സമയത്തിനുള്ളിൽ മറുപടി ലഭിക്കും? അപേക്ഷയുടെ പുരോഗതി അറിയാൻ ആരെയാണ് ബന്ധപ്പെടേണ്ടത്?"
+      },
+      "answer": {
+        "file": "answers/seg_8_english_answer.mp3",
+        "language": "English",
+        "text": "How long will it take to receive a response after submitting the application? Whom should I contact to check the progress of the application?"
+      }
+    },
+    {
+      "number": 9,
+      "speaker": "Health Service Officer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_9_english_question.mp3",
+        "language": "English",
+        "text": "You can contact the relevant service department to check your application status. They will provide information about any additional requirements."
+      },
+      "answer": {
+        "file": "answers/seg_9_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "അപേക്ഷയുടെ സ്ഥിതി പരിശോധിക്കുന്നതിനായി ബന്ധപ്പെട്ട സേവന വിഭാഗവുമായി ബന്ധപ്പെടാം. അധികമായി എന്തെങ്കിലും ആവശ്യകതകളുണ്ടെങ്കിൽ അവർ അതിനെക്കുറിച്ചുള്ള വിവരങ്ങൾ നൽകും."
+      }
+    },
+    {
+      "number": 10,
+      "speaker": "Customer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_10_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "ഈ കാർഡ് ലഭിച്ചാൽ ചികിത്സാ ചെലവുകളിൽ എന്തെങ്കിലും ഇളവുകൾ ലഭിക്കുമോ? ലഭ്യമായ ആനുകൂല്യങ്ങളെക്കുറിച്ച് കൂടുതൽ അറിയാൻ ആഗ്രഹിക്കുന്നു."
+      },
+      "answer": {
+        "file": "answers/seg_10_english_answer.mp3",
+        "language": "English",
+        "text": "If I receive this card, will I get any concessions on medical expenses? I would like to know more about the available benefits."
+      }
+    },
+    {
+      "number": 11,
+      "speaker": "Health Service Officer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_11_english_question.mp3",
+        "language": "English",
+        "text": "The available benefits depend on the type of card and your eligibility. I recommend checking the specific conditions before making any decisions."
+      },
+      "answer": {
+        "file": "answers/seg_11_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "ലഭ്യമായ ആനുകൂല്യങ്ങൾ കാർഡിന്റെ തരത്തെയും നിങ്ങളുടെ യോഗ്യതയെയും ആശ്രയിച്ചിരിക്കും. തീരുമാനമെടുക്കുന്നതിന് മുൻപ് പ്രത്യേക നിബന്ധനകൾ പരിശോധിക്കാൻ ഞാൻ നിർദേശിക്കുന്നു."
+      }
+    },
+    {
+      "number": 12,
+      "speaker": "Customer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_12_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "വിവരങ്ങൾ നൽകിയതിന് നന്ദി. ആവശ്യമായ രേഖകൾ തയ്യാറാക്കി അപേക്ഷ സമർപ്പിക്കാം. കൂടുതൽ സഹായം ആവശ്യമുണ്ടെങ്കിൽ വീണ്ടും നിങ്ങളെ ബന്ധപ്പെടാം."
+      },
+      "answer": {
+        "file": "answers/seg_12_english_answer.mp3",
+        "language": "English",
+        "text": "Thank you for the information. I will prepare the required documents and submit the application. I will contact you again if I need further assistance."
+      }
+    }
+  ],
+  "source_url": "https://chatgpt.com/s/t_6b19a7d921748191afc4e8aa64e03ea7",
+  "source_dialogue": 1
+}

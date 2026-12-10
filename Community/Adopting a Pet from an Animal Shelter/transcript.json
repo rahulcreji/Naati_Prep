@@ -1,0 +1,200 @@
+{
+  "source_pdf": "t_6b185f4e3ae08191a41d838becc891d3.chatgpt",
+  "context": "A parent visits an animal shelter to find a suitable pet for their seven-year-old son. They discuss available animals, adoption procedures, suitability, pet care and the adoption process.",
+  "speakers": [
+    {
+      "name": "Shelter Worker",
+      "language": "english",
+      "gender": "male"
+    },
+    {
+      "name": "Parent",
+      "language": "malayalam",
+      "gender": "male"
+    }
+  ],
+  "segments": [
+    {
+      "number": 1,
+      "speaker": "Shelter Worker",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_1_english_question.mp3",
+        "language": "English",
+        "text": "Good morning. Welcome to our animal shelter. Are you looking to adopt a pet? We have several animals available, and I would be happy to assist you."
+      },
+      "answer": {
+        "file": "answers/seg_1_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "സുപ്രഭാതം. ഞങ്ങളുടെ മൃഗസംരക്ഷണ കേന്ദ്രത്തിലേക്ക് സ്വാഗതം. നിങ്ങൾ ഒരു വളർത്തുമൃഗത്തെ ദത്തെടുക്കാൻ ആഗ്രഹിക്കുന്നുണ്ടോ? ഞങ്ങളുടെ പക്കൽ നിരവധി മൃഗങ്ങൾ ലഭ്യമാണ്. നിങ്ങളെ സഹായിക്കാൻ എനിക്ക് സന്തോഷമേയുള്ളൂ."
+      }
+    },
+    {
+      "number": 2,
+      "speaker": "Parent",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_2_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "അതെ. എന്റെ മകന് ഏഴ് വയസ്സുണ്ട്. അവനൊരു വളർത്തുമൃഗത്തെ വേണമെന്നാണ് ആഗ്രഹം. കുട്ടികളുമായി ഇണങ്ങുന്ന ശാന്തസ്വഭാവമുള്ള ഒരു മൃഗത്തെയാണ് ഞങ്ങൾ അന്വേഷിക്കുന്നത്."
+      },
+      "answer": {
+        "file": "answers/seg_2_english_answer.mp3",
+        "language": "English",
+        "text": "Yes. My son is seven years old, and he wants a pet. We are looking for a gentle animal that gets along well with children."
+      }
+    },
+    {
+      "number": 3,
+      "speaker": "Shelter Worker",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_3_english_question.mp3",
+        "language": "English",
+        "text": "That is lovely. We currently have dogs, cats and rabbits available for adoption. Each animal has a different temperament, so you can choose one that suits your family."
+      },
+      "answer": {
+        "file": "answers/seg_3_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "വളരെ സന്തോഷം. നിലവിൽ ദത്തെടുക്കുന്നതിനായി നായ്ക്കളും പൂച്ചകളും മുയലുകളും ഞങ്ങളുടെ പക്കലുണ്ട്. ഓരോ മൃഗത്തിന്റെയും സ്വഭാവം വ്യത്യസ്തമാണ്. അതിനാൽ നിങ്ങളുടെ കുടുംബത്തിന് അനുയോജ്യമായ ഒന്നിനെ തിരഞ്ഞെടുക്കാം."
+      }
+    },
+    {
+      "number": 4,
+      "speaker": "Parent",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_4_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "നായ്ക്കൾക്ക് സാധാരണയായി കൂടുതൽ പരിചരണവും പരിശീലനവും ആവശ്യമാണെന്ന് ഞാൻ കേട്ടിട്ടുണ്ട്. ഞങ്ങളുടേത് ചെറിയ വീടായതിനാൽ അധികം ശബ്ദമുണ്ടാക്കാത്തതും പരിപാലിക്കാൻ എളുപ്പമുള്ളതുമായ ഒരു മൃഗത്തെയാണ് ഞങ്ങൾക്ക് വേണ്ടത്."
+      },
+      "answer": {
+        "file": "answers/seg_4_english_answer.mp3",
+        "language": "English",
+        "text": "I have heard that dogs generally require more care and training. Since we have a small house, we need a quiet animal that is easy to look after."
+      }
+    },
+    {
+      "number": 5,
+      "speaker": "Shelter Worker",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_5_english_question.mp3",
+        "language": "English",
+        "text": "In that case, a cat or a rabbit might be suitable. Cats are generally independent, while rabbits need a safe enclosure and regular attention."
+      },
+      "answer": {
+        "file": "answers/seg_5_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "അങ്ങനെയെങ്കിൽ ഒരു പൂച്ചയോ മുയലോ അനുയോജ്യമായേക്കാം. പൂച്ചകൾ പൊതുവേ സ്വതന്ത്രസ്വഭാവമുള്ളവയാണ്. എന്നാൽ മുയലുകൾക്ക് സുരക്ഷിതമായ ഒരു കൂടും പതിവായ ശ്രദ്ധയും ആവശ്യമാണ്."
+      }
+    },
+    {
+      "number": 6,
+      "speaker": "Parent",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_6_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "എനിക്ക് പൂച്ചകളോട് പ്രത്യേക താല്പര്യമുണ്ട്. എന്നാൽ വീട്ടിൽ ചെറിയ കുട്ടിയുള്ളതിനാൽ കുട്ടികളുമായി എളുപ്പത്തിൽ ഇണങ്ങുന്ന ആക്രമണസ്വഭാവമില്ലാത്ത ഒരു പൂച്ചയെ തിരഞ്ഞെടുക്കാനാണ് ഞാൻ ആഗ്രഹിക്കുന്നത്."
+      },
+      "answer": {
+        "file": "answers/seg_6_english_answer.mp3",
+        "language": "English",
+        "text": "I am particularly interested in cats. But since we have a young child at home, I would like to choose a cat that easily gets along with children and is not aggressive."
+      }
+    },
+    {
+      "number": 7,
+      "speaker": "Shelter Worker",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_7_english_question.mp3",
+        "language": "English",
+        "text": "We have a few friendly cats that have been assessed by our staff. You can meet them today and observe their behaviour before making a decision."
+      },
+      "answer": {
+        "file": "answers/seg_7_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "ഞങ്ങളുടെ ജീവനക്കാർ പരിശോധിച്ച് വിലയിരുത്തിയ സൗഹൃദസ്വഭാവമുള്ള ഏതാനും പൂച്ചകൾ ഇവിടെയുണ്ട്. ഒരു തീരുമാനമെടുക്കുന്നതിന് മുൻപ് ഇന്ന് നിങ്ങൾക്ക് അവയെ നേരിൽ കാണാനും അവയുടെ സ്വഭാവം നിരീക്ഷിക്കാനും കഴിയും."
+      }
+    },
+    {
+      "number": 8,
+      "speaker": "Parent",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_8_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "അത് നല്ലതാണ്. ദത്തെടുക്കുന്നതിനുള്ള നടപടിക്രമങ്ങൾ എന്തൊക്കെയാണ്? എന്തെങ്കിലും അപേക്ഷാപത്രങ്ങൾ പൂരിപ്പിക്കേണ്ടതുണ്ടോ? അതിനായി പ്രത്യേക നിരക്ക് എന്തെങ്കിലും നൽകേണ്ടതുണ്ടോ?"
+      },
+      "answer": {
+        "file": "answers/seg_8_english_answer.mp3",
+        "language": "English",
+        "text": "That is good. What are the adoption procedures? Do I need to fill out any application forms? Do I have to pay a specific fee for that?"
+      }
+    },
+    {
+      "number": 9,
+      "speaker": "Shelter Worker",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_9_english_question.mp3",
+        "language": "English",
+        "text": "You will need to fill out an adoption application and provide your contact details. The fee covers basic veterinary checks, vaccinations and other necessary services."
+      },
+      "answer": {
+        "file": "answers/seg_9_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "നിങ്ങൾ ദത്തെടുക്കൽ അപേക്ഷ പൂരിപ്പിക്കുകയും ബന്ധപ്പെടാനുള്ള വിവരങ്ങൾ നൽകുകയും വേണം. അടിസ്ഥാന മൃഗചികിത്സാ പരിശോധനകൾ, പ്രതിരോധ കുത്തിവയ്പുകൾ, മറ്റ് ആവശ്യമായ സേവനങ്ങൾ എന്നിവ ആ നിരക്കിൽ ഉൾപ്പെടുന്നു."
+      }
+    },
+    {
+      "number": 10,
+      "speaker": "Parent",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_10_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "മനസ്സിലായി. ദത്തെടുക്കുന്നതിന് മുൻപ് എന്റെ മകനെയും കൂട്ടിക്കൊണ്ടുവന്ന് പൂച്ചയെ പരിചയപ്പെടുത്താൻ കഴിയുമോ? അവർ തമ്മിൽ നല്ലൊരു അടുപ്പം ഉണ്ടാകുന്നുണ്ടോ എന്ന് എനിക്ക് നോക്കണം."
+      },
+      "answer": {
+        "file": "answers/seg_10_english_answer.mp3",
+        "language": "English",
+        "text": "Understood. Can I bring my son and introduce him to the cat before adopting it? I want to see whether they develop a good connection."
+      }
+    },
+    {
+      "number": 11,
+      "speaker": "Shelter Worker",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_11_english_question.mp3",
+        "language": "English",
+        "text": "Of course. We encourage families to meet the animals before adoption. I will arrange a suitable appointment so that your son can interact with the cat under supervision."
+      },
+      "answer": {
+        "file": "answers/seg_11_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "തീർച്ചയായും. ദത്തെടുക്കുന്നതിന് മുൻപ് കുടുംബങ്ങൾ മൃഗങ്ങളെ നേരിൽ കാണുന്നതിനെ ഞങ്ങൾ പ്രോത്സാഹിപ്പിക്കാറുണ്ട്. മേൽനോട്ടത്തിൽ നിങ്ങളുടെ മകന് പൂച്ചയുമായി ഇടപഴകാൻ സാധിക്കുന്ന തരത്തിൽ അനുയോജ്യമായ ഒരു കൂടിക്കാഴ്ച ഞാൻ ക്രമീകരിക്കാം."
+      }
+    },
+    {
+      "number": 12,
+      "speaker": "Parent",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_12_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "വളരെ നന്ദി. വളർത്തുമൃഗത്തിന്റെ ഭക്ഷണം, ആരോഗ്യപരിപാലനം, മറ്റ് ഉത്തരവാദിത്തങ്ങൾ എന്നിവയെക്കുറിച്ചുള്ള നിർദേശങ്ങളും ലഭിക്കുമെന്ന് ഞാൻ പ്രതീക്ഷിക്കുന്നു. കൂടിക്കാഴ്ചയ്ക്ക് ശേഷം തുടർനടപടികൾ സ്വീകരിക്കാം."
+      },
+      "answer": {
+        "file": "answers/seg_12_english_answer.mp3",
+        "language": "English",
+        "text": "Thank you very much. I also hope to receive guidance on the pet's diet, healthcare and other responsibilities. I will take further steps after the appointment."
+      }
+    }
+  ],
+  "source_url": "https://chatgpt.com/s/t_6b185f4e3ae08191a41d838becc891d3",
+  "source_dialogue": 1
+}

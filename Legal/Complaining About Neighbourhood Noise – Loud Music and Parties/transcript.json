@@ -1,0 +1,215 @@
+{
+  "source_pdf": "t_6b191add30988191b7e989538e42b974.chatgpt",
+  "context": "A resident calls the local council officer to complain about neighbourhood noise from loud music and parties.",
+  "speakers": [
+    {
+      "name": "Local Council Officer",
+      "language": "english",
+      "gender": "male"
+    },
+    {
+      "name": "Resident",
+      "language": "malayalam",
+      "gender": "male"
+    }
+  ],
+  "segments": [
+    {
+      "number": 1,
+      "speaker": "Local Council Officer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_1_english_question.mp3",
+        "language": "English",
+        "text": "Good morning. Thank you for calling the local council. How can I assist you today?"
+      },
+      "answer": {
+        "file": "answers/seg_1_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "സുപ്രഭാതം. പ്രാദേശിക ഭരണസമിതിയിലേക്ക് വിളിച്ചതിന് നന്ദി. ഇന്ന് ഞാൻ നിങ്ങളെ എങ്ങനെയാണ് സഹായിക്കേണ്ടത്?"
+      }
+    },
+    {
+      "number": 2,
+      "speaker": "Resident",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_2_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "സുപ്രഭാതം. എന്റെ അയൽവാസികളെക്കുറിച്ച് ഒരു പരാതി അറിയിക്കാനാണ് ഞാൻ വിളിച്ചത്. അവർ രാത്രിയിൽ ഉച്ചത്തിൽ പാട്ട് വയ്ക്കുകയും വിരുന്നുകൾ സംഘടിപ്പിക്കുകയും ചെയ്യുന്നു."
+      },
+      "answer": {
+        "file": "answers/seg_2_english_answer.mp3",
+        "language": "English",
+        "text": "Good morning. I am calling to make a complaint about my neighbours. They play loud music at night and organise parties."
+      }
+    },
+    {
+      "number": 3,
+      "speaker": "Local Council Officer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_3_english_question.mp3",
+        "language": "English",
+        "text": "I understand. Could you please provide some details about the noise? When does it usually happen, and how often do they organise these parties?"
+      },
+      "answer": {
+        "file": "answers/seg_3_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "മനസ്സിലായി. ശബ്ദത്തെക്കുറിച്ച് ചില വിവരങ്ങൾ നൽകാമോ? സാധാരണയായി ഇത് എപ്പോഴാണ് ഉണ്ടാകുന്നത്? എത്ര തവണയാണ് അവർ ഇത്തരം വിരുന്നുകൾ സംഘടിപ്പിക്കുന്നത്?"
+      }
+    },
+    {
+      "number": 4,
+      "speaker": "Resident",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_4_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "മിക്കവാറും വാരാന്ത്യങ്ങളിലാണ് ഇത് സംഭവിക്കുന്നത്. ചിലപ്പോൾ അർദ്ധരാത്രി കഴിഞ്ഞും അവർ ഉച്ചത്തിൽ പാട്ട് വയ്ക്കാറുണ്ട്. ഇതുമൂലം ഞങ്ങൾക്ക് ഉറങ്ങാൻ സാധിക്കുന്നില്ല."
+      },
+      "answer": {
+        "file": "answers/seg_4_english_answer.mp3",
+        "language": "English",
+        "text": "It mostly happens on weekends. Sometimes they play loud music even after midnight. Because of this, we are unable to sleep."
+      }
+    },
+    {
+      "number": 5,
+      "speaker": "Local Council Officer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_5_english_question.mp3",
+        "language": "English",
+        "text": "I understand why you are upset. Does the noise affect your family members as well? Have you experienced this problem for a long time?"
+      },
+      "answer": {
+        "file": "answers/seg_5_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "നിങ്ങൾ അസ്വസ്ഥനാകുന്നത് എന്തുകൊണ്ടാണെന്ന് എനിക്ക് മനസ്സിലാകുന്നുണ്ട്. ഈ ശബ്ദം നിങ്ങളുടെ കുടുംബാംഗങ്ങളെയും ബാധിക്കുന്നുണ്ടോ? നിങ്ങൾ വളരെക്കാലമായി ഈ പ്രശ്നം നേരിടുന്നുണ്ടോ?"
+      }
+    },
+    {
+      "number": 6,
+      "speaker": "Resident",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_6_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "അതെ ഇത് എന്റെ കുടുംബത്തെയും ബാധിക്കുന്നുണ്ട്. ഞങ്ങൾക്ക് വീട്ടിൽ സമാധാനമായി വിശ്രമിക്കാൻ കഴിയുന്നില്ല. കുടുംബത്തോടൊപ്പം സമയം ചെലവഴിക്കുന്നതും ബുദ്ധിമുട്ടായി മാറിയിരിക്കുന്നു."
+      },
+      "answer": {
+        "file": "answers/seg_6_english_answer.mp3",
+        "language": "English",
+        "text": "Yes, it affects my family too. We cannot relax peacefully at home. Spending time with the family has also become difficult."
+      }
+    },
+    {
+      "number": 7,
+      "speaker": "Local Council Officer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_7_english_question.mp3",
+        "language": "English",
+        "text": "Have you spoken to your neighbours about this issue? Sometimes, discussing the matter politely can help resolve the problem."
+      },
+      "answer": {
+        "file": "answers/seg_7_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "ഈ പ്രശ്നത്തെക്കുറിച്ച് നിങ്ങൾ അയൽവാസികളോട് സംസാരിച്ചിട്ടുണ്ടോ? ചിലപ്പോൾ മാന്യമായി കാര്യം ചർച്ച ചെയ്യുന്നത് പ്രശ്നം പരിഹരിക്കാൻ സഹായിക്കും."
+      }
+    },
+    {
+      "number": 8,
+      "speaker": "Resident",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_8_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "അതെ മുമ്പ് അവരോട് സംസാരിക്കാൻ ഞാൻ ശ്രമിച്ചിരുന്നു. എന്നാൽ കാര്യമായ മാറ്റമൊന്നും ഉണ്ടായിട്ടില്ല. വീണ്ടും സംസാരിച്ചിട്ടും പ്രശ്നം തുടരുകയാണ്."
+      },
+      "answer": {
+        "file": "answers/seg_8_english_answer.mp3",
+        "language": "English",
+        "text": "Yes, I tried speaking to them before. However, there has not been any significant change. The problem continues even after speaking to them again."
+      }
+    },
+    {
+      "number": 9,
+      "speaker": "Local Council Officer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_9_english_question.mp3",
+        "language": "English",
+        "text": "You can make a formal complaint to the council. We can look into the matter and advise you on the appropriate steps."
+      },
+      "answer": {
+        "file": "answers/seg_9_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "നിങ്ങൾക്ക് ഭരണസമിതിയിൽ ഔദ്യോഗികമായി പരാതി നൽകാം. ഞങ്ങൾ ഈ വിഷയം പരിശോധിക്കുകയും ഉചിതമായ നടപടികളെക്കുറിച്ച് നിങ്ങൾക്ക് നിർദേശം നൽകുകയും ചെയ്യാം."
+      }
+    },
+    {
+      "number": 10,
+      "speaker": "Resident",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_10_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "പരാതി നൽകുന്നതിനുള്ള നടപടിക്രമം എന്താണ്? ഇതിനായി എന്തെങ്കിലും പ്രത്യേക വിവരങ്ങളോ തെളിവുകളോ നൽകേണ്ടതുണ്ടോ?"
+      },
+      "answer": {
+        "file": "answers/seg_10_english_answer.mp3",
+        "language": "English",
+        "text": "What is the procedure for making a complaint? Do I need to provide any specific information or evidence for this?"
+      }
+    },
+    {
+      "number": 11,
+      "speaker": "Local Council Officer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_11_english_question.mp3",
+        "language": "English",
+        "text": "Please provide the dates and approximate times when the noise occurs. This information will help us assess your complaint and take further action."
+      },
+      "answer": {
+        "file": "answers/seg_11_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "ശബ്ദമുണ്ടാകുന്ന തീയതികളും ഏകദേശ സമയങ്ങളും ദയവായി നൽകുക. നിങ്ങളുടെ പരാതി വിലയിരുത്താനും തുടർനടപടികൾ സ്വീകരിക്കാനും ഈ വിവരങ്ങൾ ഞങ്ങളെ സഹായിക്കും."
+      }
+    },
+    {
+      "number": 12,
+      "speaker": "Resident",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_12_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "ശരി ആവശ്യമായ വിവരങ്ങൾ ഞാൻ നൽകാം. ഞങ്ങളുടെ കുടുംബത്തിന് സമാധാനത്തോടെ ജീവിക്കാൻ കഴിയുന്ന വിധത്തിൽ ഈ പ്രശ്നത്തിന് ഒരു പരിഹാരം കണ്ടെത്തണമെന്ന് ഞാൻ അഭ്യർത്ഥിക്കുന്നു."
+      },
+      "answer": {
+        "file": "answers/seg_12_english_answer.mp3",
+        "language": "English",
+        "text": "All right, I will provide the necessary information. I request you to find a solution to this problem so that our family can live peacefully."
+      }
+    },
+    {
+      "number": 13,
+      "speaker": "Local Council Officer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_13_english_question.mp3",
+        "language": "English",
+        "text": "Certainly. We will review your complaint and guide you through the process. Thank you for bringing this matter to our attention."
+      },
+      "answer": {
+        "file": "answers/seg_13_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "തീർച്ചയായും. ഞങ്ങൾ നിങ്ങളുടെ പരാതി പരിശോധിക്കുകയും നടപടിക്രമങ്ങളിൽ നിങ്ങൾക്ക് മാർഗനിർദേശം നൽകുകയും ചെയ്യും. ഈ വിഷയം ഞങ്ങളുടെ ശ്രദ്ധയിൽപ്പെടുത്തിയതിന് നന്ദി."
+      }
+    }
+  ],
+  "source_url": "https://chatgpt.com/s/t_6b191add30988191b7e989538e42b974",
+  "source_dialogue": 1
+}

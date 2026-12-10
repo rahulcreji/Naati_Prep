@@ -1,0 +1,200 @@
+{
+  "source_pdf": "t_6b185c366368819192055f55739179e2.chatgpt",
+  "context": "A learner driver contacts the Road and Maritime Services office to arrange a practical driving test, check appointment availability, confirm payment requirements and understand the notification process.",
+  "speakers": [
+    {
+      "name": "Officer",
+      "language": "english",
+      "gender": "male"
+    },
+    {
+      "name": "Learner Driver",
+      "language": "malayalam",
+      "gender": "male"
+    }
+  ],
+  "segments": [
+    {
+      "number": 1,
+      "speaker": "Officer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_1_english_question.mp3",
+        "language": "English",
+        "text": "Good morning. You've reached Road and Maritime Services. How can I help you today? Are you enquiring about a learner licence or booking a driving test?"
+      },
+      "answer": {
+        "file": "answers/seg_1_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "സുപ്രഭാതം. റോഡ് ആൻഡ് മാരിടൈം സർവീസസിലേക്കാണ് വിളിച്ചിരിക്കുന്നത്. ഇന്ന് നിങ്ങളെ എങ്ങനെയാണ് സഹായിക്കേണ്ടത്? നിങ്ങൾ പഠിതാവിന്റെ അനുമതിപത്രത്തെക്കുറിച്ചാണോ അതോ വാഹനമോടിക്കൽ പരീക്ഷ മുൻകൂട്ടി നിശ്ചയിക്കുന്നതിനെക്കുറിച്ചാണോ അന്വേഷിക്കുന്നത്?"
+      }
+    },
+    {
+      "number": 2,
+      "speaker": "Learner Driver",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_2_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "എനിക്ക് പ്രായോഗിക വാഹനമോടിക്കൽ പരീക്ഷയ്ക്ക് ഒരു സമയം മുൻകൂട്ടി നിശ്ചയിക്കണം. എനിക്ക് ഇതിനകം പഠിതാവിന്റെ അനുമതിപത്രം ലഭിച്ചിട്ടുണ്ട്. പരീക്ഷയ്ക്കുള്ള നടപടിക്രമങ്ങളെക്കുറിച്ച് കൂടുതൽ അറിയാൻ ഞാൻ ആഗ്രഹിക്കുന്നു."
+      },
+      "answer": {
+        "file": "answers/seg_2_english_answer.mp3",
+        "language": "English",
+        "text": "I would like to book an appointment for a practical driving test. I already have a learner permit, and I would like to know more about the procedures for the test."
+      }
+    },
+    {
+      "number": 3,
+      "speaker": "Officer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_3_english_question.mp3",
+        "language": "English",
+        "text": "Certainly. Could you provide your learner permit number and personal details? I'll check your registration and see which appointment dates are currently available."
+      },
+      "answer": {
+        "file": "answers/seg_3_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "തീർച്ചയായും. നിങ്ങളുടെ പഠിതാവിന്റെ അനുമതിപത്ര ക്രമനമ്പറും വ്യക്തിഗത വിവരങ്ങളും നൽകാമോ? ഞാൻ നിങ്ങളുടെ പേരുവിവരങ്ങൾ പരിശോധിച്ച് നിലവിൽ ലഭ്യമായ തീയതികൾ ഏതൊക്കെയാണെന്ന് നോക്കാം."
+      }
+    },
+    {
+      "number": 4,
+      "speaker": "Learner Driver",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_4_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "ഇതാ എന്റെ അനുമതിപത്ര ക്രമനമ്പർ. ഞാൻ മുമ്പ് ഒരു തവണ പരീക്ഷ എഴുതിയെങ്കിലും വിജയിക്കാനായില്ല. ഇത്തവണ നന്നായി പരിശീലിച്ചതിനാൽ വീണ്ടും പരീക്ഷ എഴുതാൻ ഞാൻ ആഗ്രഹിക്കുന്നു."
+      },
+      "answer": {
+        "file": "answers/seg_4_english_answer.mp3",
+        "language": "English",
+        "text": "Here is my permit number. I attempted the test once before, but I was not successful. As I have practised well this time, I would like to take the test again."
+      }
+    },
+    {
+      "number": 5,
+      "speaker": "Officer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_5_english_question.mp3",
+        "language": "English",
+        "text": "No problem. I can see your registration details. We have a few available appointments next week. Would Wednesday morning or Friday afternoon be convenient for you?"
+      },
+      "answer": {
+        "file": "answers/seg_5_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "ഒരു പ്രശ്നവുമില്ല. എനിക്ക് നിങ്ങളുടെ പേരുവിവരങ്ങൾ കാണാൻ കഴിയുന്നുണ്ട്. അടുത്ത ആഴ്ച കുറച്ച് ഒഴിവുകളുണ്ട്. ബുധനാഴ്ച രാവിലെയോ വെള്ളിയാഴ്ച ഉച്ചകഴിഞ്ഞോ നിങ്ങൾക്ക് സൗകര്യപ്പെടുമോ?"
+      }
+    },
+    {
+      "number": 6,
+      "speaker": "Learner Driver",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_6_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "ബുധനാഴ്ച രാവിലെ പത്തു മണിക്ക് പരീക്ഷ എഴുതാനാണ് എനിക്ക് താല്പര്യം. ആ സമയത്ത് ഒഴിവുണ്ടെങ്കിൽ ദയവായി എനിക്ക് സമയം നിശ്ചയിച്ചു തരണം."
+      },
+      "answer": {
+        "file": "answers/seg_6_english_answer.mp3",
+        "language": "English",
+        "text": "I would prefer to take the test on Wednesday morning at 10:00 am. If that time is available, please book the appointment for me."
+      }
+    },
+    {
+      "number": 7,
+      "speaker": "Officer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_7_english_question.mp3",
+        "language": "English",
+        "text": "Certainly. Before confirming, please ensure that your learner permit is valid on the test date. You should also bring the required identification documents."
+      },
+      "answer": {
+        "file": "answers/seg_7_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "തീർച്ചയായും. ഇത് സ്ഥിരീകരിക്കുന്നതിന് മുമ്പ് പരീക്ഷാ ദിവസം നിങ്ങളുടെ പഠിതാവിന്റെ അനുമതിപത്രത്തിന് സാധുതയുണ്ടെന്ന് ദയവായി ഉറപ്പുവരുത്തുക. നിങ്ങൾ ആവശ്യമായ തിരിച്ചറിയൽ രേഖകളും കൊണ്ടുവരേണ്ടതാണ്."
+      }
+    },
+    {
+      "number": 8,
+      "speaker": "Learner Driver",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_8_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "മനസ്സിലായി. പരീക്ഷയ്ക്കുള്ള നിരക്ക് എപ്പോഴാണ് അടയ്ക്കേണ്ടത്? സമയം നിശ്ചയിക്കുമ്പോൾ തന്നെ പണമടയ്ക്കണമോ അതോ പരീക്ഷാ ദിവസം അടച്ചാൽ മതിയോ?"
+      },
+      "answer": {
+        "file": "answers/seg_8_english_answer.mp3",
+        "language": "English",
+        "text": "Understood. When should I pay the test fee? Do I need to pay when booking the appointment, or can I pay on the test day?"
+      }
+    },
+    {
+      "number": 9,
+      "speaker": "Officer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_9_english_question.mp3",
+        "language": "English",
+        "text": "The payment can be made on the day of the test, according to the applicable booking conditions. Please arrive early to complete the necessary formalities."
+      },
+      "answer": {
+        "file": "answers/seg_9_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "ബാധകമായ മുൻകൂട്ടി നിശ്ചയിക്കൽ നിബന്ധനകൾ അനുസരിച്ച് പരീക്ഷാ ദിവസം പണമടയ്ക്കാവുന്നതാണ്. ആവശ്യമായ നടപടിക്രമങ്ങൾ പൂർത്തിയാക്കാൻ ദയവായി നേരത്തെ എത്തിച്ചേരുക."
+      }
+    },
+    {
+      "number": 10,
+      "speaker": "Learner Driver",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_10_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "സമയം സ്ഥിരീകരിച്ചുകഴിഞ്ഞാൽ എനിക്ക് സന്ദേശം ലഭിക്കുമോ? കൂടാതെ പരീക്ഷയുടെ തീയതിയോ സമയമോ മാറ്റേണ്ടി വന്നാൽ അന്തർജാല സംവിധാനം വഴി അത് ചെയ്യാൻ കഴിയുമോ?"
+      },
+      "answer": {
+        "file": "answers/seg_10_english_answer.mp3",
+        "language": "English",
+        "text": "Will I receive a message once the appointment is confirmed? Also, if I need to change the test date or time, can I do that through the online system?"
+      }
+    },
+    {
+      "number": 11,
+      "speaker": "Officer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_11_english_question.mp3",
+        "language": "English",
+        "text": "Yes, you'll receive an SMS confirmation. You can also check your booking through our online application. Any changes must follow the rescheduling conditions."
+      },
+      "answer": {
+        "file": "answers/seg_11_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "അതെ നിങ്ങൾക്ക് ഒരു ഹ്രസ്വ സ്ഥിരീകരണ സന്ദേശം ലഭിക്കും. ഞങ്ങളുടെ അന്തർജാല സംവിധാനം വഴി നിങ്ങൾക്ക് മുൻകൂട്ടി നിശ്ചയിച്ച സമയം പരിശോധിക്കാനും സാധിക്കും. എന്തെങ്കിലും മാറ്റങ്ങൾ വരുത്തണമെങ്കിൽ പുനഃക്രമീകരണ നിബന്ധനകൾ പാലിക്കേണ്ടതുണ്ട്."
+      }
+    },
+    {
+      "number": 12,
+      "speaker": "Learner Driver",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_12_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "നന്ദി. പരീക്ഷാഫലം എപ്പോൾ ലഭിക്കുമെന്ന് കൂടി അറിയിക്കാമോ? ഞാൻ വിജയിച്ചാൽ അനുമതിപത്രം ലഭിക്കുന്നതിനുള്ള അടുത്ത നടപടിക്രമങ്ങൾ എന്തൊക്കെയാണെന്ന് അറിയാനും ഞാൻ ആഗ്രഹിക്കുന്നു."
+      },
+      "answer": {
+        "file": "answers/seg_12_english_answer.mp3",
+        "language": "English",
+        "text": "Thank you. Could you also let me know when the test results will be available? If I pass, I would also like to know what the next steps are to obtain the licence."
+      }
+    }
+  ],
+  "source_url": "https://chatgpt.com/s/t_6b185c366368819192055f55739179e2",
+  "source_dialogue": 1
+}

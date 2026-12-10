@@ -1,0 +1,230 @@
+{
+  "source_pdf": "t_6b1916fc89e8819192f06ac2d9b3a437.chatgpt",
+  "context": "An aged care facility staff member talks with a woman who is enquiring about residential aged care accommodation.",
+  "speakers": [
+    {
+      "name": "Aged Care Facility Staff Member",
+      "language": "english",
+      "gender": "male"
+    },
+    {
+      "name": "Woman",
+      "language": "malayalam",
+      "gender": "female"
+    }
+  ],
+  "segments": [
+    {
+      "number": 1,
+      "speaker": "Aged Care Facility Staff Member",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_1_english_question.mp3",
+        "language": "English",
+        "text": "Good morning. Welcome to our aged care facility. How can I help you today? Are you looking for permanent accommodation or temporary residential care?"
+      },
+      "answer": {
+        "file": "answers/seg_1_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "സുപ്രഭാതം. ഞങ്ങളുടെ വയോജന സംരക്ഷണ കേന്ദ്രത്തിലേക്ക് സ്വാഗതം. ഇന്ന് ഞാൻ നിങ്ങളെ എങ്ങനെയാണ് സഹായിക്കേണ്ടത്? സ്ഥിരമായ താമസസൗകര്യമാണോ അതോ താൽക്കാലിക താമസ പരിചരണമാണോ നിങ്ങൾ അന്വേഷിക്കുന്നത്?"
+      }
+    },
+    {
+      "number": 2,
+      "speaker": "Woman",
+      "speaker_gender": "female",
+      "question": {
+        "file": "questions/seg_2_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "എന്റെ ഭർത്താവ് മരിച്ചതിനുശേഷം ഒറ്റയ്ക്ക് താമസിക്കുന്നത് ബുദ്ധിമുട്ടായി മാറിയിരിക്കുകയാണ്. അതിനാൽ എനിക്ക് അനുയോജ്യമായ ഒരു താമസസൗകര്യം കണ്ടെത്താൻ നിങ്ങളുടെ സഹായം ആവശ്യമാണ്."
+      },
+      "answer": {
+        "file": "answers/seg_2_english_answer.mp3",
+        "language": "English",
+        "text": "Since my husband passed away, living alone has become difficult for me. Therefore, I need your assistance to find suitable accommodation."
+      }
+    },
+    {
+      "number": 3,
+      "speaker": "Aged Care Facility Staff Member",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_3_english_question.mp3",
+        "language": "English",
+        "text": "I am sorry to hear about your loss. We will certainly do our best to help you. Do you have any specific room preferences?"
+      },
+      "answer": {
+        "file": "answers/seg_3_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "നിങ്ങളുടെ നഷ്ടത്തെക്കുറിച്ച് കേട്ടതിൽ എനിക്ക് വിഷമമുണ്ട്. തീർച്ചയായും നിങ്ങളെ സഹായിക്കാൻ ഞങ്ങൾ പരമാവധി ശ്രമിക്കും. മുറിയുടെ കാര്യത്തിൽ നിങ്ങൾക്ക് പ്രത്യേകമായി എന്തെങ്കിലും മുൻഗണനകൾ ഉണ്ടോ?"
+      }
+    },
+    {
+      "number": 4,
+      "speaker": "Woman",
+      "speaker_gender": "female",
+      "question": {
+        "file": "questions/seg_4_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "എനിക്ക് ഒരു ചെറിയ ഒറ്റമുറി മതി. കഴിയുമെങ്കിൽ ശാന്തമായ അന്തരീക്ഷമുള്ളതും ആവശ്യമായ എല്ലാ സൗകര്യങ്ങളും ഉള്ളതുമായ ഒരു മുറിയാണ് ഞാൻ ആഗ്രഹിക്കുന്നത്."
+      },
+      "answer": {
+        "file": "answers/seg_4_english_answer.mp3",
+        "language": "English",
+        "text": "A small single room would be sufficient for me. If possible, I would prefer a room in a peaceful environment with all the necessary facilities."
+      }
+    },
+    {
+      "number": 5,
+      "speaker": "Aged Care Facility Staff Member",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_5_english_question.mp3",
+        "language": "English",
+        "text": "That is not a problem. We have different room options available. Our staff will help you choose the most suitable room according to your needs."
+      },
+      "answer": {
+        "file": "answers/seg_5_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "അതൊരു പ്രശ്നമല്ല. ഞങ്ങൾക്ക് വിവിധ തരത്തിലുള്ള മുറികൾ ലഭ്യമാണ്. നിങ്ങളുടെ ആവശ്യങ്ങൾക്ക് അനുസരിച്ച് ഏറ്റവും അനുയോജ്യമായ മുറി തിരഞ്ഞെടുക്കാൻ ഞങ്ങളുടെ ജീവനക്കാർ സഹായിക്കും."
+      }
+    },
+    {
+      "number": 6,
+      "speaker": "Woman",
+      "speaker_gender": "female",
+      "question": {
+        "file": "questions/seg_6_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "താമസത്തിനുള്ള ആഴ്ചതോറുമുള്ള ചെലവ് എത്രയാണെന്ന് അറിയാൻ ആഗ്രഹമുണ്ട്. കൂടാതെ പ്രവേശനസമയത്ത് മുൻകൂറായി എന്തെങ്കിലും തുക നിക്ഷേപിക്കേണ്ടതുണ്ടോ?"
+      },
+      "answer": {
+        "file": "answers/seg_6_english_answer.mp3",
+        "language": "English",
+        "text": "I would like to know the weekly accommodation charges. Also, do I need to pay any amount in advance as a deposit at the time of admission?"
+      }
+    },
+    {
+      "number": 7,
+      "speaker": "Aged Care Facility Staff Member",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_7_english_question.mp3",
+        "language": "English",
+        "text": "The weekly fee depends on the room you select and the services included. There is also an initial deposit. We can explain the payment arrangements in detail."
+      },
+      "answer": {
+        "file": "answers/seg_7_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "ആഴ്ചതോറുമുള്ള നിരക്ക് നിങ്ങൾ തിരഞ്ഞെടുക്കുന്ന മുറിയെയും ഉൾപ്പെടുത്തിയിരിക്കുന്ന സേവനങ്ങളെയും ആശ്രയിച്ചിരിക്കുന്നു. കൂടാതെ ഒരു പ്രാരംഭ നിക്ഷേപവുമുണ്ട്. പണമടയ്ക്കൽ ക്രമീകരണങ്ങൾ ഞങ്ങൾ വിശദമായി പറഞ്ഞുതരാം."
+      }
+    },
+    {
+      "number": 8,
+      "speaker": "Woman",
+      "speaker_gender": "female",
+      "question": {
+        "file": "questions/seg_8_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "വൈദ്യസഹായവും ശുശ്രൂഷാ സേവനങ്ങളും ഇവിടെ ലഭ്യമാണോ? ആരോഗ്യപരമായ എന്തെങ്കിലും പ്രശ്നങ്ങൾ ഉണ്ടായാൽ ഉടൻ സഹായം ലഭിക്കുമെന്ന് ഉറപ്പുണ്ടോ?"
+      },
+      "answer": {
+        "file": "answers/seg_8_english_answer.mp3",
+        "language": "English",
+        "text": "Are medical assistance and nursing services available here? Can I be assured of receiving immediate help if I experience any health problems?"
+      }
+    },
+    {
+      "number": 9,
+      "speaker": "Aged Care Facility Staff Member",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_9_english_question.mp3",
+        "language": "English",
+        "text": "Yes, we have a medical team and trained nursing staff. They regularly monitor residents' health and arrange additional medical assistance whenever required."
+      },
+      "answer": {
+        "file": "answers/seg_9_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "അതെ. ഞങ്ങൾക്ക് ഒരു വൈദ്യസംഘവും പരിശീലനം ലഭിച്ച ശുശ്രൂഷാ ജീവനക്കാരും ഉണ്ട്. അവർ താമസക്കാരുടെ ആരോഗ്യം പതിവായി നിരീക്ഷിക്കുകയും ആവശ്യാനുസരണം കൂടുതൽ വൈദ്യസഹായം ഏർപ്പെടുത്തുകയും ചെയ്യും."
+      }
+    },
+    {
+      "number": 10,
+      "speaker": "Woman",
+      "speaker_gender": "female",
+      "question": {
+        "file": "questions/seg_10_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "ഭക്ഷണക്രമത്തിലും ഉറക്കസമയത്തിലും എനിക്ക് ചില പ്രത്യേക ആവശ്യങ്ങളുണ്ട്. ജീവനക്കാർക്ക് ഇത്തരം കാര്യങ്ങളിൽ എന്നെ സഹായിക്കാൻ കഴിയുമോ?"
+      },
+      "answer": {
+        "file": "answers/seg_10_english_answer.mp3",
+        "language": "English",
+        "text": "I have some specific requirements regarding my diet and sleep routine. Will the staff be able to assist me with these matters?"
+      }
+    },
+    {
+      "number": 11,
+      "speaker": "Aged Care Facility Staff Member",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_11_english_question.mp3",
+        "language": "English",
+        "text": "Certainly. We consider each resident's individual needs. Our staff can assist with meals, daily activities, personal care and other essential requirements."
+      },
+      "answer": {
+        "file": "answers/seg_11_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "തീർച്ചയായും. ഓരോ താമസക്കാരന്റെയും വ്യക്തിഗത ആവശ്യങ്ങൾക്ക് ഞങ്ങൾ പരിഗണന നൽകുന്നു. ഭക്ഷണം, ദൈനംദിന പ്രവർത്തനങ്ങൾ, വ്യക്തിഗത പരിചരണം, മറ്റ് അവശ്യകാര്യങ്ങൾ എന്നിവയിൽ ഞങ്ങളുടെ ജീവനക്കാർ സഹായിക്കും."
+      }
+    },
+    {
+      "number": 12,
+      "speaker": "Woman",
+      "speaker_gender": "female",
+      "question": {
+        "file": "questions/seg_12_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "ഇവിടെ വന്ന് മുറികൾ നേരിട്ട് കാണാൻ കഴിയുമോ? താമസസൗകര്യങ്ങൾ മനസ്സിലാക്കിയതിനുശേഷം മാത്രമേ അന്തിമ തീരുമാനം എടുക്കാൻ ഞാൻ ആഗ്രഹിക്കുന്നുള്ളൂ."
+      },
+      "answer": {
+        "file": "answers/seg_12_english_answer.mp3",
+        "language": "English",
+        "text": "Can I come here and see the rooms in person? I would like to make a final decision only after understanding the accommodation arrangements."
+      }
+    },
+    {
+      "number": 13,
+      "speaker": "Aged Care Facility Staff Member",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_13_english_question.mp3",
+        "language": "English",
+        "text": "Of course. You can arrange a visit between 9 am and 5 pm. Please bring your identification documents and photographs when you visit."
+      },
+      "answer": {
+        "file": "answers/seg_13_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "തീർച്ചയായും. രാവിലെ ഒൻപത് മണിക്കും വൈകുന്നേരം അഞ്ച് മണിക്കും ഇടയിൽ നിങ്ങൾക്ക് സന്ദർശനം ക്രമീകരിക്കാം. നിങ്ങൾ വരുമ്പോൾ തിരിച്ചറിയൽ രേഖകളും ചിത്രങ്ങളും കൂടെ കൊണ്ടുവരിക."
+      }
+    },
+    {
+      "number": 14,
+      "speaker": "Woman",
+      "speaker_gender": "female",
+      "question": {
+        "file": "questions/seg_14_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "വളരെ നന്ദി. നിങ്ങളുടെ സഹായം എനിക്ക് ഏറെ പ്രയോജനപ്പെട്ടു. സന്ദർശനത്തിനുള്ള സമയം ഉറപ്പാക്കാൻ ഞാൻ പിന്നീട് വിളിക്കാം."
+      },
+      "answer": {
+        "file": "answers/seg_14_english_answer.mp3",
+        "language": "English",
+        "text": "Thank you very much. Your assistance has been very helpful to me. I will call later to confirm the time for the visit."
+      }
+    }
+  ],
+  "source_url": "https://chatgpt.com/s/t_6b1916fc89e8819192f06ac2d9b3a437",
+  "source_dialogue": 1
+}

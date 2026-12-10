@@ -1,0 +1,200 @@
+{
+  "source_pdf": "t_6b192ec1a9388191ab4a46d926e86a38.chatgpt",
+  "context": "Seeking Legal Advice Following a Car Accident, involving Mr Chow, vehicle damage, possible injuries, physiotherapy, insurance and a compensation claim.",
+  "speakers": [
+    {
+      "name": "Legal adviser",
+      "language": "english",
+      "gender": "male"
+    },
+    {
+      "name": "Mr Chow",
+      "language": "malayalam",
+      "gender": "male"
+    }
+  ],
+  "segments": [
+    {
+      "number": 1,
+      "speaker": "Legal adviser",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_1_english_question.mp3",
+        "language": "English",
+        "text": "Good morning, Mr Chow. I'm a legal adviser. I understand that you were recently involved in a car accident. How can I assist you today?"
+      },
+      "answer": {
+        "file": "answers/seg_1_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "സുപ്രഭാതം ശ്രീ ചൗ, ഞാൻ ഒരു നിയമോപദേശകനാണ്. അടുത്തിടെ നിങ്ങൾ ഒരു വാഹനാപകടത്തിൽപ്പെട്ടതായി ഞാൻ മനസ്സിലാക്കുന്നു. ഇന്ന് ഞാൻ നിങ്ങളെ എങ്ങനെയാണ് സഹായിക്കേണ്ടത്?"
+      }
+    },
+    {
+      "number": 2,
+      "speaker": "Mr Chow",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_2_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "അതെ ഏകദേശം മൂന്നാഴ്ച മുൻപാണ് അപകടമുണ്ടായത്. എന്റെ വാഹനം മറ്റൊരു വാഹനവുമായി കൂട്ടിയിടിക്കുകയായിരുന്നു. അപകടം നടന്ന സമയത്ത് എനിക്ക് പച്ചവെളിച്ചമായിരുന്നു. അതിനാൽ എന്റെ ഭാഗത്ത് തെറ്റൊന്നുമുണ്ടായിരുന്നില്ലെന്നാണ് ഞാൻ വിശ്വസിക്കുന്നത്."
+      },
+      "answer": {
+        "file": "answers/seg_2_english_answer.mp3",
+        "language": "English",
+        "text": "Yes, the accident happened about three weeks ago. My car collided with another vehicle. At the time of the accident, the traffic light was green for me, so I believe I was not at fault."
+      }
+    },
+    {
+      "number": 3,
+      "speaker": "Legal adviser",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_3_english_question.mp3",
+        "language": "English",
+        "text": "I understand. Did you report the accident to the police, and did you exchange contact and insurance details with the other driver?"
+      },
+      "answer": {
+        "file": "answers/seg_3_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "മനസ്സിലായി. നിങ്ങൾ അപകടത്തെക്കുറിച്ച് പോലീസിൽ വിവരമറിയിച്ചിരുന്നോ? കൂടാതെ മറ്റേ വാഹനം ഓടിച്ചയാളുമായി ബന്ധപ്പെടാനുള്ള വിവരങ്ങളും ഭീമാവിവരങ്ങളും കൈമാറിയിരുന്നോ?"
+      }
+    },
+    {
+      "number": 4,
+      "speaker": "Mr Chow",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_4_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "അതെ ഞങ്ങൾ ആവശ്യമായ വിവരങ്ങൾ കൈമാറിയിട്ടുണ്ട്. എന്റെ വാഹനത്തിന്റെ മുൻഭാഗത്തിന് കേടുപാടുകൾ സംഭവിച്ചു. അറ്റകുറ്റപ്പണികൾക്കായി നല്ലൊരു തുക ചെലവഴിക്കേണ്ടിവരുമെന്നാണ് ഞാൻ കരുതുന്നത്."
+      },
+      "answer": {
+        "file": "answers/seg_4_english_answer.mp3",
+        "language": "English",
+        "text": "Yes, we exchanged the necessary information. The front of my vehicle was damaged. I think I will have to spend quite a lot on repairs."
+      }
+    },
+    {
+      "number": 5,
+      "speaker": "Legal adviser",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_5_english_question.mp3",
+        "language": "English",
+        "text": "Have you contacted your insurance company? You should inform them about the accident and submit a claim with photographs and any relevant documents."
+      },
+      "answer": {
+        "file": "answers/seg_5_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "നിങ്ങൾ ഭീമാ സ്ഥാപനവുമായി ബന്ധപ്പെട്ടിട്ടുണ്ടോ? അപകടത്തെക്കുറിച്ച് അവരെ അറിയിക്കുകയും ചിത്രങ്ങളും പ്രസക്തമായ രേഖകളും സഹിതം നഷ്ടപരിഹാര അപേക്ഷ സമർപ്പിക്കുകയും വേണം."
+      }
+    },
+    {
+      "number": 6,
+      "speaker": "Mr Chow",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_6_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "എന്റെ ഒരു സുഹൃത്ത് നിയമോപദേശം തേടാൻ നിർദേശിച്ചു. അപകടത്തിനു ശേഷം കഴുത്തിന് വേദനയും അസ്വസ്ഥതയും അനുഭവപ്പെടുന്നുണ്ട്. അതുകൊണ്ട് ഒരു വൈദ്യനെ കാണുകയും ചെയ്തു."
+      },
+      "answer": {
+        "file": "answers/seg_6_english_answer.mp3",
+        "language": "English",
+        "text": "A friend of mine suggested that I seek legal advice. I have been experiencing neck pain and discomfort since the accident, so I also consulted a doctor."
+      }
+    },
+    {
+      "number": 7,
+      "speaker": "Legal adviser",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_7_english_question.mp3",
+        "language": "English",
+        "text": "Did the doctor examine your neck and recommend any treatment? It is important to keep all medical reports and receipts related to your injuries."
+      },
+      "answer": {
+        "file": "answers/seg_7_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "വൈദ്യൻ നിങ്ങളുടെ കഴുത്ത് പരിശോധിച്ച് എന്തെങ്കിലും ചികിത്സ നിർദേശിച്ചിരുന്നോ? പരിക്കുകളുമായി ബന്ധപ്പെട്ട എല്ലാ ചികിത്സാ രേഖകളും പണമടച്ച രസീതുകളും സൂക്ഷിക്കേണ്ടത് പ്രധാനമാണ്."
+      }
+    },
+    {
+      "number": 8,
+      "speaker": "Mr Chow",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_8_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "അതെ വൈദ്യൻ കഴുത്തിന്റെ ചലനശേഷി പരിശോധിച്ച് തുടർചികിത്സ ആവശ്യമാണെന്ന് നിർദേശിച്ചു. നാലാഴ്ചത്തെ ഭൗതികചികിത്സയും നിർദേശിച്ചിട്ടുണ്ട്. അതിന്റെ ചെലവും ഞാൻ തന്നെ വഹിക്കേണ്ടിവരും."
+      },
+      "answer": {
+        "file": "answers/seg_8_english_answer.mp3",
+        "language": "English",
+        "text": "Yes, the doctor checked the movement of my neck and advised that further treatment is needed. Four weeks of physiotherapy was also recommended, and I will have to bear that cost as well."
+      }
+    },
+    {
+      "number": 9,
+      "speaker": "Legal adviser",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_9_english_question.mp3",
+        "language": "English",
+        "text": "You may be eligible to claim compensation for your medical expenses and other losses, depending on the circumstances of the accident and the applicable insurance coverage."
+      },
+      "answer": {
+        "file": "answers/seg_9_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "അപകടത്തിന്റെ സാഹചര്യങ്ങളും ബാധകമായ ഭീമാ പരിരക്ഷയും അനുസരിച്ച് ചികിത്സാചെലവുകൾക്കും മറ്റ് നഷ്ടങ്ങൾക്കും നിങ്ങൾക്ക് നഷ്ടപരിഹാരം ലഭിക്കാൻ അർഹതയുണ്ടായേക്കാം."
+      }
+    },
+    {
+      "number": 10,
+      "speaker": "Mr Chow",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_10_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "നഷ്ടപരിഹാരത്തിനായി അപേക്ഷിക്കാൻ എനിക്ക് എത്ര സമയമുണ്ട്? കൂടാതെ വാഹനത്തിനുണ്ടായ കേടുപാടുകൾക്കും ചികിത്സാചെലവുകൾക്കും ഒരുമിച്ച് അപേക്ഷിക്കാനാകുമോ?"
+      },
+      "answer": {
+        "file": "answers/seg_10_english_answer.mp3",
+        "language": "English",
+        "text": "How much time do I have to apply for compensation? Also, can I claim for both the vehicle damage and medical expenses together?"
+      }
+    },
+    {
+      "number": 11,
+      "speaker": "Legal adviser",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_11_english_question.mp3",
+        "language": "English",
+        "text": "The time limit depends on the type of claim and the applicable laws. We should review your documents, medical records and insurance policy before proceeding."
+      },
+      "answer": {
+        "file": "answers/seg_11_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "നഷ്ടപരിഹാര അപേക്ഷയുടെ തരത്തെയും ബാധകമായ നിയമങ്ങളെയും ആശ്രയിച്ചാണ് സമയപരിധി നിശ്ചയിക്കുന്നത്. തുടർനടപടികളിലേക്ക് കടക്കുന്നതിന് മുൻപ് നിങ്ങളുടെ രേഖകളും ചികിത്സാ രേഖകളും ഭീമാ പത്രവും നമ്മൾ പരിശോധിക്കേണ്ടതുണ്ട്."
+      }
+    },
+    {
+      "number": 12,
+      "speaker": "Mr Chow",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_12_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "ശരി എന്റെ കൈവശമുള്ള എല്ലാ രേഖകളും അടുത്ത രണ്ടു ദിവസത്തിനുള്ളിൽ നിങ്ങൾക്ക് നൽകാം. ഈ വിഷയത്തിൽ കൂടുതൽ സഹായം ലഭിക്കുമെന്ന് ഞാൻ പ്രതീക്ഷിക്കുന്നു. എന്റെ പ്രശ്നങ്ങൾ കേട്ടതിന് നന്ദി."
+      },
+      "answer": {
+        "file": "answers/seg_12_english_answer.mp3",
+        "language": "English",
+        "text": "Alright, I will provide all the documents I have within the next two days. I hope to receive further assistance with this matter. Thank you for listening to my concerns."
+      }
+    }
+  ],
+  "source_url": "https://chatgpt.com/s/t_6b192ec1a9388191ab4a46d926e86a38",
+  "source_dialogue": 1
+}

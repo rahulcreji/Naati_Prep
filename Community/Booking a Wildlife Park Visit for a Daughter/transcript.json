@@ -1,0 +1,215 @@
+{
+  "source_pdf": "t_6b185777c56c819187842a618a65d485.chatgpt",
+  "context": "A parent contacts a wildlife park to enquire about admission fees, animal encounters and activities for their daughter's visit.",
+  "speakers": [
+    {
+      "name": "Alex",
+      "language": "english",
+      "gender": "male"
+    },
+    {
+      "name": "Parent",
+      "language": "malayalam",
+      "gender": "male"
+    }
+  ],
+  "segments": [
+    {
+      "number": 1,
+      "speaker": "Alex",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_1_english_question.mp3",
+        "language": "English",
+        "text": "Good morning, Wildlife Park. This is Alex speaking. How can I help you today?"
+      },
+      "answer": {
+        "file": "answers/seg_1_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "സുപ്രഭാതം, വന്യജീവി ഉദ്യാനം. ഞാൻ അലക്സ് ആണ് സംസാരിക്കുന്നത്. ഇന്ന് ഞാൻ നിങ്ങളെ എങ്ങനെയാണ് സഹായിക്കേണ്ടത്?"
+      }
+    },
+    {
+      "number": 2,
+      "speaker": "Parent",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_2_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "സുപ്രഭാതം. എന്റെ മകൾക്ക് മൃഗങ്ങളെ വളരെ ഇഷ്ടമാണ്. അവളുടെ ജന്മദിനത്തോടനുബന്ധിച്ച് ഒരു സന്ദർശനം ആസൂത്രണം ചെയ്യുകയാണ്. സിംഹങ്ങളെയും ആനകളെയും അടുത്തുനിന്ന് കാണാൻ അവൾക്ക് വലിയ ആഗ്രഹമുണ്ട്."
+      },
+      "answer": {
+        "file": "answers/seg_2_english_answer.mp3",
+        "language": "English",
+        "text": "Good morning. My daughter loves animals very much. I am planning a visit for her birthday. She really wants to see lions and elephants up close."
+      }
+    },
+    {
+      "number": 3,
+      "speaker": "Alex",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_3_english_question.mp3",
+        "language": "English",
+        "text": "That sounds lovely. We have several wildlife exhibits, including lions and elephants. Could you please tell me your daughter's age? Some activities have age restrictions, particularly those involving direct interaction with animals."
+      },
+      "answer": {
+        "file": "answers/seg_3_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "വളരെ സന്തോഷം. സിംഹങ്ങളും ആനകളും ഉൾപ്പെടെ നിരവധി വന്യജീവി പ്രദർശനങ്ങൾ ഞങ്ങൾക്കുണ്ട്. നിങ്ങളുടെ മകളുടെ പ്രായം പറയാമോ? ചില പരിപാടികൾക്ക് പ്രത്യേകിച്ച് മൃഗങ്ങളുമായി നേരിട്ട് ഇടപഴകുന്നവയ്ക്ക് പ്രായപരിധിയുണ്ട്."
+      }
+    },
+    {
+      "number": 4,
+      "speaker": "Parent",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_4_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "അവൾക്ക് പത്തു വയസ്സാണ്. മൃഗങ്ങളെ അടുത്തുനിന്ന് കാണാനും അവയെക്കുറിച്ച് കൂടുതൽ പഠിക്കാനും അവൾക്ക് താൽപര്യമുണ്ട്. പ്രായത്തിനനുസരിച്ചുള്ള പരിപാടികൾ ലഭ്യമാണോ?"
+      },
+      "answer": {
+        "file": "answers/seg_4_english_answer.mp3",
+        "language": "English",
+        "text": "She is 10 years old. She is interested in seeing animals up close and learning more about them. Are age-appropriate activities available?"
+      }
+    },
+    {
+      "number": 5,
+      "speaker": "Alex",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_5_english_question.mp3",
+        "language": "English",
+        "text": "Certainly. We organise special educational programmes and animal presentations for children. In some activities, they can get to know the animals closely with the help of trainers. We also offer guided wildlife tours, where visitors can learn about animal behaviour, feeding habits and conservation."
+      },
+      "answer": {
+        "file": "answers/seg_5_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "തീർച്ചയായും. കുട്ടികൾക്കായി പ്രത്യേക പഠനപരിപാടികളും മൃഗങ്ങളെ പരിചയപ്പെടുത്തുന്ന പ്രദർശനങ്ങളും ഞങ്ങൾ സംഘടിപ്പിക്കുന്നുണ്ട്. ചില പരിപാടികളിൽ പരിശീലകരുടെ സഹായത്തോടെ മൃഗങ്ങളെ അടുത്തറിയാനും കഴിയും. ഞങ്ങൾ വഴികാട്ടിയോടുകൂടിയ വന്യജീവി പര്യടനങ്ങളും നടത്താറുണ്ട്. ഇതിലൂടെ സന്ദർശകർക്ക് മൃഗങ്ങളുടെ പെരുമാറ്റം, ഭക്ഷണശീലങ്ങൾ, സംരക്ഷണം എന്നിവയെക്കുറിച്ച് മനസ്സിലാക്കാൻ സാധിക്കും."
+      }
+    },
+    {
+      "number": 6,
+      "speaker": "Parent",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_6_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "അത് വളരെ രസകരമായിരിക്കുന്നു. ഉദ്യാനത്തിൽ കുട്ടികൾക്ക് ചില മൃഗങ്ങളെ തൊടാനോ ഭക്ഷണം നൽകാനോ അനുവാദമുണ്ടോ? മേൽനോട്ടത്തിലുള്ള മൃഗങ്ങളുമായുള്ള ഇടപെടൽ എന്റെ മകൾക്ക് ഏറെ സന്തോഷം നൽകും. അതിന് പ്രത്യേക നിരക്ക് ഈടാക്കുമോ? കൂടാതെ സുരക്ഷാ നിർദേശങ്ങൾ നൽകുമോ?"
+      },
+      "answer": {
+        "file": "answers/seg_6_english_answer.mp3",
+        "language": "English",
+        "text": "That's interesting. Does the park allow children to touch or feed certain animals? My daughter would really enjoy a supervised animal interaction experience. Is an extra fee charged for that, and will safety instructions be provided?"
+      }
+    },
+    {
+      "number": 7,
+      "speaker": "Alex",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_7_english_question.mp3",
+        "language": "English",
+        "text": "Yes, an additional fee is charged for some special activities, but touching or feeding is not permitted for all animals. Animal welfare and visitor safety are our priorities. All interactions are supervised by trained staff, and visitors must follow the instructions provided."
+      },
+      "answer": {
+        "file": "answers/seg_7_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "അതെ, ചില പ്രത്യേക പരിപാടികൾക്ക് അധിക നിരക്ക് ഈടാക്കും. എന്നാൽ എല്ലാ മൃഗങ്ങളെയും തൊടാനോ ഭക്ഷണം നൽകാനോ അനുവാദമില്ല. മൃഗങ്ങളുടെ ക്ഷേമവും സന്ദർശകരുടെ സുരക്ഷയുമാണ് ഞങ്ങളുടെ മുൻഗണന. എല്ലാ ഇടപെടലുകളും പരിശീലനം ലഭിച്ച ജീവനക്കാരുടെ മേൽനോട്ടത്തിലാണ് നടക്കുന്നത്. നൽകിയിരിക്കുന്ന നിർദേശങ്ങൾ സന്ദർശകർ പാലിക്കുകയും വേണം."
+      }
+    },
+    {
+      "number": 8,
+      "speaker": "Parent",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_8_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "പ്രവേശന നിരക്കുകളെക്കുറിച്ച് വ്യക്തമാക്കാമോ? സാധാരണ പ്രവേശനച്ചീട്ടിന് എത്രയാണ് നിരക്ക്? കുട്ടികൾക്കും മുതിർന്നവർക്കും വ്യത്യസ്ത നിരക്കുകളുണ്ടോ? ഞാൻ കുടുംബാംഗങ്ങളെയും ഒപ്പം കൂട്ടുന്നുണ്ട്. അതിനാൽ അഞ്ചോ അതിലധികമോ പേർ വന്നാൽ സംഘങ്ങൾക്ക് ഇളവ് ലഭ്യമാണോ?"
+      },
+      "answer": {
+        "file": "answers/seg_8_english_answer.mp3",
+        "language": "English",
+        "text": "Could you also explain the admission charges? What is the general ticket rate, and are there different rates for children and adults? I will be bringing family members, so are group discounts available for five or more people?"
+      }
+    },
+    {
+      "number": 9,
+      "speaker": "Alex",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_9_english_question.mp3",
+        "language": "English",
+        "text": "There are different ticket rates for children and adults, and special discounts are available for groups of 5 or more. Some special exhibits may require extra tickets. We recommend booking online in advance, especially during weekends and school holidays, to avoid queues and secure places."
+      },
+      "answer": {
+        "file": "answers/seg_9_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "കുട്ടികൾക്കും മുതിർന്നവർക്കും വ്യത്യസ്ത പ്രവേശനച്ചീട്ട് നിരക്കുകളുണ്ട്. അഞ്ചോ അതിലധികമോ പേരടങ്ങുന്ന സംഘങ്ങൾക്ക് പ്രത്യേക ഇളവ് ലഭ്യമാണ്. ചില പ്രത്യേക പ്രദർശനങ്ങൾക്ക് അധിക പ്രവേശനച്ചീട്ട് ആവശ്യമായി വന്നേക്കാം. വരികൾ ഒഴിവാക്കാനും സ്ഥാനം ഉറപ്പാക്കാനും പ്രത്യേകിച്ച് വാരാന്ത്യങ്ങളിലും വിദ്യാലയ അവധിക്കാലത്തും അന്തർജാലം വഴി മുൻകൂട്ടി വാങ്ങാൻ ഞങ്ങൾ നിർദേശിക്കുന്നു."
+      }
+    },
+    {
+      "number": 10,
+      "speaker": "Parent",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_10_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "വളരെ നല്ലത്. മൃഗങ്ങളുടെ പ്രദർശനങ്ങൾ കണ്ടതിനുശേഷം കുടുംബങ്ങൾക്ക് വിശ്രമിക്കാനും ഭക്ഷണം കഴിക്കാനും ലഘുഭക്ഷണശാലയോ ഉല്ലാസഭക്ഷണ സ്ഥലമോ ഉണ്ടോ? സന്ദർശനത്തിനായി എത്ര സമയം മാറ്റിവെക്കേണ്ടി വരും? ഒരു ദിവസം മുഴുവൻ വേണ്ടി വരുമോ?"
+      },
+      "answer": {
+        "file": "answers/seg_10_english_answer.mp3",
+        "language": "English",
+        "text": "That is very good. Is there a café or picnic area where families can relax and have food after visiting the animal exhibits? How much time should we set aside for the visit? Will we need a full day?"
+      }
+    },
+    {
+      "number": 11,
+      "speaker": "Alex",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_11_english_question.mp3",
+        "language": "English",
+        "text": "Yes, there are facilities for families to relax and eat, including a café and an outdoor picnic area. Most families spend around 4 to 5 hours here. However, if you wish to attend all presentations and guided activities, you may need a full day."
+      },
+      "answer": {
+        "file": "answers/seg_11_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "അതെ, കുടുംബങ്ങൾക്ക് വിശ്രമിക്കാനും ഭക്ഷണം കഴിക്കാനും ലഘുഭക്ഷണശാലയും പുറത്തിരുന്ന് ഭക്ഷണം കഴിക്കാനുള്ള പ്രത്യേക സ്ഥലവും ഉൾപ്പെടെയുള്ള സൗകര്യങ്ങളുണ്ട്. മിക്ക കുടുംബങ്ങളും ഇവിടെ നാലോ അഞ്ചോ മണിക്കൂർ ചെലവഴിക്കാറുണ്ട്. എന്നാൽ എല്ലാ പ്രദർശനങ്ങളിലും വഴികാട്ടിയോടുകൂടിയ പരിപാടികളിലും പങ്കെടുക്കാൻ നിങ്ങൾ ആഗ്രഹിക്കുന്നുവെങ്കിൽ ഒരു മുഴുവൻ ദിവസം വേണ്ടി വന്നേക്കാം."
+      }
+    },
+    {
+      "number": 12,
+      "speaker": "Parent",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_12_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "സന്ദർശനത്തിന് ഞങ്ങൾ എന്തെങ്കിലും കൊണ്ടുവരേണ്ടതുണ്ടോ? കൂടാതെ ഭക്ഷണത്തിനോ ചിത്രമെടുക്കുന്നതിനോ എന്തെങ്കിലും നിയന്ത്രണങ്ങളുണ്ടോ? ഞങ്ങൾ മുൻകൂട്ടി പ്രവേശനച്ചീട്ട് വാങ്ങാം. പ്രത്യേക മൃഗപ്രദർശനങ്ങളുടെ സമയക്രമവും പ്രവേശന നിരക്കുകളും വൈദ്യുത തപാൽ വഴി അയച്ചുതരാമോ?"
+      },
+      "answer": {
+        "file": "answers/seg_12_english_answer.mp3",
+        "language": "English",
+        "text": "Do we need to bring anything for the visit? Also, are there any restrictions regarding food or photography? We will book tickets in advance, so could you please send the schedule of special animal presentations and admission rates by email?"
+      }
+    },
+    {
+      "number": 13,
+      "speaker": "Alex",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_13_english_question.mp3",
+        "language": "English",
+        "text": "Certainly. You can bring comfortable clothes and drinking water, but outside food cannot be fed to the animals. I will email you the admission details and activity schedule. Thank you for calling, and we hope your daughter has a wonderful birthday visit."
+      },
+      "answer": {
+        "file": "answers/seg_13_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "തീർച്ചയായും. സൗകര്യപ്രദമായ വസ്ത്രങ്ങളും കുടിവെള്ളവും നിങ്ങൾക്ക് കൊണ്ടുവരാം. എന്നാൽ മൃഗങ്ങൾക്ക് പുറത്തുനിന്നുള്ള ഭക്ഷണം നൽകാൻ അനുവാദമില്ല. പ്രവേശന വിവരങ്ങളും പരിപാടികളുടെ സമയക്രമവും ഞാൻ വൈദ്യുത തപാൽ വഴി അയച്ചുതരാം. വിളിച്ചതിന് നന്ദി. നിങ്ങളുടെ മകൾക്ക് സന്തോഷകരമായ ഒരു ജന്മദിന സന്ദർശനം ആശംസിക്കുന്നു."
+      }
+    }
+  ],
+  "source_url": "https://chatgpt.com/s/t_6b185777c56c819187842a618a65d485",
+  "source_dialogue": 1
+}

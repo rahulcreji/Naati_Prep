@@ -1,0 +1,200 @@
+{
+  "source_pdf": "t_6b191215950881919356ea37d0b6d7e2.chatgpt",
+  "context": "A Business Adviser discusses starting a food business and getting driving assistance with a customer.",
+  "speakers": [
+    {
+      "name": "Business Adviser",
+      "language": "english",
+      "gender": "male"
+    },
+    {
+      "name": "Customer",
+      "language": "malayalam",
+      "gender": "male"
+    }
+  ],
+  "segments": [
+    {
+      "number": 1,
+      "speaker": "Business Adviser",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_1_english_question.mp3",
+        "language": "English",
+        "text": "Good morning. You mentioned that you were interested in starting your own business. We can discuss your business idea and the products you are planning to sell."
+      },
+      "answer": {
+        "file": "answers/seg_1_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "സുപ്രഭാതം. സ്വന്തമായി ഒരു വ്യവസായം ആരംഭിക്കാൻ താൽപ്പര്യമുണ്ടെന്ന് നിങ്ങൾ പറഞ്ഞിരുന്നു. നിങ്ങളുടെ വ്യവസായ ആശയത്തെക്കുറിച്ചും വിൽക്കാൻ ഉദ്ദേശിക്കുന്ന ഉൽപ്പന്നങ്ങളെക്കുറിച്ചും നമുക്ക് ചർച്ച ചെയ്യാം."
+      }
+    },
+    {
+      "number": 2,
+      "speaker": "Customer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_2_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "അതെ ഓസ്‌ട്രേലിയയിൽ സ്വന്തമായി ഒരു ഭക്ഷ്യോൽപ്പന്ന വ്യവസായം തുടങ്ങാനാണ് ആഗ്രഹം. ഇന്ത്യയിൽ നിന്ന് കൊണ്ടുവരുന്ന ഭക്ഷ്യവസ്തുക്കൾ ഇവിടെ വിൽക്കുന്നതിനെക്കുറിച്ചാണ് പ്രധാനമായും ആലോചിക്കുന്നത്."
+      },
+      "answer": {
+        "file": "answers/seg_2_english_answer.mp3",
+        "language": "English",
+        "text": "Yes, I would like to start my own food business in Australia. I am mainly considering selling food products brought from India."
+      }
+    },
+    {
+      "number": 3,
+      "speaker": "Business Adviser",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_3_english_question.mp3",
+        "language": "English",
+        "text": "That sounds interesting. What types of products are you planning to sell? You could consider dairy products, snacks and other packaged food items."
+      },
+      "answer": {
+        "file": "answers/seg_3_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "അത് താൽപ്പര്യമുണർത്തുന്നതാണ്. ഏതൊക്കെ തരത്തിലുള്ള ഉൽപ്പന്നങ്ങളാണ് വിൽക്കാൻ ഉദ്ദേശിക്കുന്നത്? പാലുൽപ്പന്നങ്ങൾ, ലഘുഭക്ഷണങ്ങൾ, മറ്റ് പൊതിഞ്ഞ ഭക്ഷ്യവസ്തുക്കൾ എന്നിവ പരിഗണിക്കാവുന്നതാണ്."
+      }
+    },
+    {
+      "number": 4,
+      "speaker": "Customer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_4_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "വെണ്ണ, പാൽക്കട്ട, പാൽ, അരികൊണ്ടുള്ള ലഘുഭക്ഷണങ്ങൾ, ചെറുധാന്യങ്ങൾ കൊണ്ടുള്ള ഭക്ഷ്യവസ്തുക്കൾ എന്നിവ വിൽക്കാനാണ് ആഗ്രഹിക്കുന്നത്. ഇവയെല്ലാം പൊതികളിലാക്കി വിപണിയിലെത്തിക്കാനും കഴിയും."
+      },
+      "answer": {
+        "file": "answers/seg_4_english_answer.mp3",
+        "language": "English",
+        "text": "I would like to sell butter, cheese, milk, rice snacks and millet-based food products. These items can also be packaged and marketed."
+      }
+    },
+    {
+      "number": 5,
+      "speaker": "Business Adviser",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_5_english_question.mp3",
+        "language": "English",
+        "text": "You should first research the market and identify customer demand. You also need to check the requirements for importing and selling packaged food products."
+      },
+      "answer": {
+        "file": "answers/seg_5_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "നിങ്ങൾ ആദ്യം വിപണിയെക്കുറിച്ച് പഠിക്കുകയും ഉപഭോക്താക്കളുടെ ആവശ്യങ്ങൾ തിരിച്ചറിയുകയും വേണം. പൊതിഞ്ഞ ഭക്ഷ്യവസ്തുക്കൾ ഇറക്കുമതി ചെയ്യുന്നതിനും വിൽക്കുന്നതിനുമുള്ള നിബന്ധനകളും പരിശോധിക്കേണ്ടതുണ്ട്."
+      }
+    },
+    {
+      "number": 6,
+      "speaker": "Customer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_6_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "ശരി. എന്നാൽ ഒരു വ്യവസായം ആരംഭിക്കുന്നതിനുള്ള നടപടിക്രമങ്ങളെക്കുറിച്ച് എനിക്ക് കൂടുതൽ അറിവില്ല. ഇതുമായി ബന്ധപ്പെട്ട് എന്നെ സഹായിക്കാൻ ആരെങ്കിലും ഉണ്ടോ?"
+      },
+      "answer": {
+        "file": "answers/seg_6_english_answer.mp3",
+        "language": "English",
+        "text": "All right. However, I do not know much about the procedures involved in starting a business. Is there anyone who can help me with this?"
+      }
+    },
+    {
+      "number": 7,
+      "speaker": "Business Adviser",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_7_english_question.mp3",
+        "language": "English",
+        "text": "Certainly. I can help you understand the basic requirements and guide you through the initial process free of charge."
+      },
+      "answer": {
+        "file": "answers/seg_7_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "തീർച്ചയായും. അടിസ്ഥാന ആവശ്യങ്ങൾ മനസ്സിലാക്കാനും തുടക്കത്തിലെ നടപടിക്രമങ്ങളിൽ മാർഗനിർദേശം നൽകാനും ഞാൻ നിങ്ങളെ സൗജന്യമായി സഹായിക്കാം."
+      }
+    },
+    {
+      "number": 8,
+      "speaker": "Customer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_8_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "വളരെ നന്ദി. എനിക്ക് വാഹനമോടിച്ച് പത്തു വർഷത്തെ പരിചയമുണ്ട്. എന്നാൽ ഓസ്‌ട്രേലിയയിൽ വാഹനമോടിക്കാൻ ആവശ്യമായ അനുമതിപത്രം എങ്ങനെ നേടാമെന്ന് അറിയില്ല."
+      },
+      "answer": {
+        "file": "answers/seg_8_english_answer.mp3",
+        "language": "English",
+        "text": "Thank you very much. I have ten years of driving experience. However, I do not know how to obtain the licence required to drive in Australia."
+      }
+    },
+    {
+      "number": 9,
+      "speaker": "Business Adviser",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_9_english_question.mp3",
+        "language": "English",
+        "text": "If you have been living here as a refugee for twelve months, you may need to check the local licensing requirements and complete the necessary driving tests."
+      },
+      "answer": {
+        "file": "answers/seg_9_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "നിങ്ങൾ അഭയാർഥിയായി ഇവിടെ താമസിക്കാൻ തുടങ്ങിയിട്ട് പന്ത്രണ്ടു മാസമായെങ്കിൽ പ്രാദേശിക അനുമതിപത്ര നിബന്ധനകൾ പരിശോധിക്കുകയും ആവശ്യമായ വാഹനമോടിക്കൽ പരീക്ഷകൾ പൂർത്തിയാക്കുകയും ചെയ്യേണ്ടി വന്നേക്കാം."
+      }
+    },
+    {
+      "number": 10,
+      "speaker": "Customer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_10_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "എനിക്ക് ഓസ്‌ട്രേലിയയിലെ വാഹനമോടിക്കൽ പരീക്ഷ എഴുതേണ്ടിവരുമോ? സൗജന്യ വാഹനമോടിക്കൽ പരിശീലനവും പരീക്ഷാ തയ്യാറെടുപ്പും നൽകുന്ന ഏതെങ്കിലും പദ്ധതിയുണ്ടോ?"
+      },
+      "answer": {
+        "file": "answers/seg_10_english_answer.mp3",
+        "language": "English",
+        "text": "Will I have to take the Australian driving test? Is there any program that provides free driving lessons and test preparation?"
+      }
+    },
+    {
+      "number": 11,
+      "speaker": "Business Adviser",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_11_english_question.mp3",
+        "language": "English",
+        "text": "There may be a free driving assistance program available. I can check the eligibility requirements and provide you with the relevant information."
+      },
+      "answer": {
+        "file": "answers/seg_11_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "സൗജന്യ വാഹനമോടിക്കൽ സഹായപദ്ധതി ലഭ്യമായേക്കാം. അതിനുള്ള യോഗ്യതാ മാനദണ്ഡങ്ങൾ പരിശോധിച്ച് ബന്ധപ്പെട്ട വിവരങ്ങൾ ഞാൻ നിങ്ങൾക്ക് നൽകാം."
+      }
+    },
+    {
+      "number": 12,
+      "speaker": "Customer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_12_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "അത് വളരെ സഹായകരമായിരിക്കും. ഭക്ഷ്യോൽപ്പന്ന വ്യവസായം തുടങ്ങുന്നതിനും വാഹനമോടിക്കാനുള്ള അനുമതിപത്രം നേടുന്നതിനും മാർഗനിർദേശം നൽകുന്നതിന് നന്ദി."
+      },
+      "answer": {
+        "file": "answers/seg_12_english_answer.mp3",
+        "language": "English",
+        "text": "That would be very helpful. Thank you for providing guidance on starting a food business and obtaining a driving licence."
+      }
+    }
+  ],
+  "source_url": "https://chatgpt.com/s/t_6b191215950881919356ea37d0b6d7e2",
+  "source_dialogue": 1
+}

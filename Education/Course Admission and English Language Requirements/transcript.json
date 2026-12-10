@@ -1,0 +1,200 @@
+{
+  "source_pdf": "t_6b19a503e3408191a978ecff1df4d290.chatgpt",
+  "context": "A student contacts an Australian education provider to enquire about diploma courses, English language requirements, course fees and admission.",
+  "speakers": [
+    {
+      "name": "Education Consultant",
+      "language": "english",
+      "gender": "male"
+    },
+    {
+      "name": "Student",
+      "language": "malayalam",
+      "gender": "male"
+    }
+  ],
+  "segments": [
+    {
+      "number": 1,
+      "speaker": "Education Consultant",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_1_english_question.mp3",
+        "language": "English",
+        "text": "Good morning. Welcome to our education centre. How can I help you? Are you enquiring about diploma courses or other study programmes?"
+      },
+      "answer": {
+        "file": "answers/seg_1_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "സുപ്രഭാതം. ഞങ്ങളുടെ വിദ്യാഭ്യാസ കേന്ദ്രത്തിലേക്ക് സ്വാഗതം. ഞാൻ നിങ്ങളെ എങ്ങനെയാണ് സഹായിക്കേണ്ടത്? ഡിപ്ലോമ പാഠ്യപദ്ധതികളെക്കുറിച്ചാണോ അതോ മറ്റ് പഠനപരിപാടികളെക്കുറിച്ചാണോ അന്വേഷിക്കുന്നത്?"
+      }
+    },
+    {
+      "number": 2,
+      "speaker": "Student",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_2_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "എനിക്ക് ഓസ്ട്രേലിയയിൽ തുടർപഠനം നടത്താൻ താല്പര്യമുണ്ട്. പ്രത്യേകിച്ച് ഡിപ്ലോമ പാഠ്യപദ്ധതികളെക്കുറിച്ചും അവയ്ക്കുള്ള പ്രവേശന യോഗ്യതകളെക്കുറിച്ചും അറിയാൻ ആഗ്രഹിക്കുന്നു."
+      },
+      "answer": {
+        "file": "answers/seg_2_english_answer.mp3",
+        "language": "English",
+        "text": "I am interested in pursuing further studies in Australia. In particular, I would like to know about diploma courses and their admission requirements."
+      }
+    },
+    {
+      "number": 3,
+      "speaker": "Education Consultant",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_3_english_question.mp3",
+        "language": "English",
+        "text": "We offer several diploma programmes. The admission requirements and course duration vary depending on the programme you choose."
+      },
+      "answer": {
+        "file": "answers/seg_3_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "ഞങ്ങൾ നിരവധി ഡിപ്ലോമ പഠനപരിപാടികൾ നൽകുന്നുണ്ട്. നിങ്ങൾ തിരഞ്ഞെടുക്കുന്ന പഠനപരിപാടിയെ ആശ്രയിച്ച് പ്രവേശന യോഗ്യതകളും പാഠ്യപദ്ധതിയുടെ കാലാവധിയും വ്യത്യാസപ്പെടും."
+      }
+    },
+    {
+      "number": 4,
+      "speaker": "Student",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_4_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "പ്രവേശനത്തിന് ഇംഗ്ലീഷ് ഭാഷാ പരീക്ഷ എഴുതേണ്ടതുണ്ടോ? വായന, എഴുത്ത്, സംസാരശേഷി എന്നിവയ്ക്ക് പ്രത്യേക മാർക്ക് ആവശ്യമായി വരുമോ?"
+      },
+      "answer": {
+        "file": "answers/seg_4_english_answer.mp3",
+        "language": "English",
+        "text": "Do I need to take an English language test for admission? Are there specific score requirements for reading, writing and speaking?"
+      }
+    },
+    {
+      "number": 5,
+      "speaker": "Education Consultant",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_5_english_question.mp3",
+        "language": "English",
+        "text": "Yes, English proficiency is required. Students must meet the specified language requirements, including the required scores in the relevant skills."
+      },
+      "answer": {
+        "file": "answers/seg_5_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "അതെ. ഇംഗ്ലീഷ് ഭാഷാ പ്രാവീണ്യം ആവശ്യമാണ്. ബന്ധപ്പെട്ട ഭാഷാ നൈപുണ്യങ്ങളിൽ നിശ്ചയിച്ചിട്ടുള്ള മാർക്കുകൾ ഉൾപ്പെടെയുള്ള ആവശ്യകതകൾ വിദ്യാർത്ഥികൾ പാലിക്കണം."
+      }
+    },
+    {
+      "number": 6,
+      "speaker": "Student",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_6_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "ഇംഗ്ലീഷ് പരീക്ഷയിൽ എനിക്ക് ഏകദേശം എൺപത് ശതമാനം മാർക്ക് ലഭിക്കേണ്ടതുണ്ടോ? പരീക്ഷ എഴുതിയ ശേഷം ഫലം സമർപ്പിക്കാനുള്ള സമയപരിധി എത്രയാണ്?"
+      },
+      "answer": {
+        "file": "answers/seg_6_english_answer.mp3",
+        "language": "English",
+        "text": "Do I need to obtain approximately 80 per cent in the English test? What is the deadline to submit the results after taking the test?"
+      }
+    },
+    {
+      "number": 7,
+      "speaker": "Education Consultant",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_7_english_question.mp3",
+        "language": "English",
+        "text": "The required scores depend on the course. You should check the specific entry requirements before submitting your application."
+      },
+      "answer": {
+        "file": "answers/seg_7_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "ആവശ്യമായ മാർക്കുകൾ പാഠ്യപദ്ധതിയെ ആശ്രയിച്ചിരിക്കും. അപേക്ഷ സമർപ്പിക്കുന്നതിന് മുൻപ് നിർദ്ദിഷ്ട പ്രവേശന യോഗ്യതകൾ പരിശോധിക്കണം."
+      }
+    },
+    {
+      "number": 8,
+      "speaker": "Student",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_8_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "ശരി. ഈ ഡിപ്ലോമ പാഠ്യപദ്ധതിയുടെ പഠനത്തുക ഏകദേശം എത്രയാണ്? തുക ഗഡുക്കളായി അടയ്ക്കാൻ സൗകര്യമുണ്ടോ?"
+      },
+      "answer": {
+        "file": "answers/seg_8_english_answer.mp3",
+        "language": "English",
+        "text": "All right. Approximately how much is the tuition fee for this diploma course? Is there an option to pay the fee in instalments?"
+      }
+    },
+    {
+      "number": 9,
+      "speaker": "Education Consultant",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_9_english_question.mp3",
+        "language": "English",
+        "text": "The tuition fee is approximately 10,000 Australian dollars. You can contact our administration department to enquire about payment arrangements."
+      },
+      "answer": {
+        "file": "answers/seg_9_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "പഠനത്തുക ഏകദേശം പതിനായിരം ഓസ്ട്രേലിയൻ ഡോളറാണ്. പണമടയ്ക്കുന്നതിനുള്ള ക്രമീകരണങ്ങളെക്കുറിച്ച് അന്വേഷിക്കാൻ ഞങ്ങളുടെ ഭരണവിഭാഗവുമായി ബന്ധപ്പെടാം."
+      }
+    },
+    {
+      "number": 10,
+      "speaker": "Student",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_10_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "അപേക്ഷയോടൊപ്പം ഏതെല്ലാം രേഖകളാണ് സമർപ്പിക്കേണ്ടത്? കൂടാതെ പാഠ്യപദ്ധതിയുടെ വിശദാംശങ്ങളും പ്രവേശന നടപടികളും ഇ-തപാൽ വഴി അയച്ചുതരാമോ?"
+      },
+      "answer": {
+        "file": "answers/seg_10_english_answer.mp3",
+        "language": "English",
+        "text": "Which documents should I submit along with the application? Also, could you send me the course details and admission procedures by email?"
+      }
+    },
+    {
+      "number": 11,
+      "speaker": "Education Consultant",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_11_english_question.mp3",
+        "language": "English",
+        "text": "Certainly. I can send you the course information and application requirements. You can also contact the New South Wales education department for further information."
+      },
+      "answer": {
+        "file": "answers/seg_11_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "തീർച്ചയായും. പാഠ്യപദ്ധതിയുടെ വിവരങ്ങളും അപേക്ഷാ ആവശ്യകതകളും ഞാൻ നിങ്ങൾക്ക് അയച്ചുതരാം. കൂടുതൽ വിവരങ്ങൾക്കായി ന്യൂ സൗത്ത് വെയിൽസ് വിദ്യാഭ്യാസ വകുപ്പുമായും ബന്ധപ്പെടാം."
+      }
+    },
+    {
+      "number": 12,
+      "speaker": "Student",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_12_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "വിവരങ്ങൾ നൽകിയതിന് നന്ദി. പാഠ്യപദ്ധതിയുടെ വിശദാംശങ്ങൾ പരിശോധിച്ച ശേഷം ആവശ്യമായ രേഖകൾ തയ്യാറാക്കി പ്രവേശനത്തിനായി അപേക്ഷിക്കാം."
+      },
+      "answer": {
+        "file": "answers/seg_12_english_answer.mp3",
+        "language": "English",
+        "text": "Thank you for the information. I will review the course details, prepare the required documents and apply for admission."
+      }
+    }
+  ],
+  "source_url": "https://chatgpt.com/s/t_6b19a503e3408191a978ecff1df4d290",
+  "source_dialogue": 1
+}

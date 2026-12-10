@@ -1,0 +1,200 @@
+{
+  "source_pdf": "t_6b18589b43dc8191b7acc289445ca402.chatgpt",
+  "context": "A customer contacts a bakery after purchasing bread that contains mould and requests a refund.",
+  "speakers": [
+    {
+      "name": "Bakery Employee",
+      "language": "english",
+      "gender": "male"
+    },
+    {
+      "name": "Customer",
+      "language": "malayalam",
+      "gender": "male"
+    }
+  ],
+  "segments": [
+    {
+      "number": 1,
+      "speaker": "Bakery Employee",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_1_english_question.mp3",
+        "language": "English",
+        "text": "Good morning. Thank you for contacting our bakery. How can I help you today? Are you calling about a recent purchase or an order?"
+      },
+      "answer": {
+        "file": "answers/seg_1_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "സുപ്രഭാതം. ഞങ്ങളുടെ പലഹാരക്കടയുമായി ബന്ധപ്പെട്ടതിന് നന്ദി. ഇന്ന് ഞാൻ നിങ്ങളെ എങ്ങനെയാണ് സഹായിക്കേണ്ടത്? അടുത്തിടെ സാധനം വാങ്ങിയതിനെക്കുറിച്ചാണോ അതോ മുൻകൂട്ടി നൽകിയ ആവശ്യത്തെക്കുറിച്ചാണോ നിങ്ങൾ വിളിക്കുന്നത്?"
+      }
+    },
+    {
+      "number": 2,
+      "speaker": "Customer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_2_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "കഴിഞ്ഞ ആഴ്ച നിങ്ങളുടെ കടയിൽ നിന്ന് ഞാൻ ഒരു റൊട്ടി വാങ്ങിയിരുന്നു. എന്നാൽ വീട്ടിലെത്തി പൊതിയഴിച്ചപ്പോൾ അതിൽ പൂപ്പൽ കാണുകയും അത് ഉപയോഗിക്കാൻ കഴിയാത്ത അവസ്ഥയിലാണെന്ന് മനസ്സിലാകുകയും ചെയ്തു."
+      },
+      "answer": {
+        "file": "answers/seg_2_english_answer.mp3",
+        "language": "English",
+        "text": "I purchased a loaf of bread from your shop last week. However, when I opened the packaging at home, I noticed mould on it and realised that it was unusable."
+      }
+    },
+    {
+      "number": 3,
+      "speaker": "Bakery Employee",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_3_english_question.mp3",
+        "language": "English",
+        "text": "I'm sorry to hear that. We take product quality very seriously. Could you tell me when you purchased it and whether you still have the packaging?"
+      },
+      "answer": {
+        "file": "answers/seg_3_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "അങ്ങനെ സംഭവിച്ചതിൽ ഖേദിക്കുന്നു. ഞങ്ങൾ ഉൽപ്പന്നങ്ങളുടെ ഗുണനിലവാരത്തിന് വലിയ പ്രാധാന്യം നൽകുന്നുണ്ട്. നിങ്ങൾ ഇത് എപ്പോഴാണ് വാങ്ങിയതെന്നും അതിന്റെ പൊതി ഇപ്പോഴും കൈവശമുണ്ടോ എന്നും പറയാമോ?"
+      }
+    },
+    {
+      "number": 4,
+      "speaker": "Customer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_4_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "കഴിഞ്ഞ വെള്ളിയാഴ്ചയാണ് വാങ്ങിയത്. പൊതിയും ഉൽപ്പന്നത്തിന്റെ വിവരങ്ങളും ഇപ്പോഴും എന്റെ കൈവശമുണ്ട്. എന്നാൽ വാങ്ങിയതിന്റെ രസീത് നഷ്ടപ്പെട്ടതിനാൽ അത് നൽകാൻ കഴിയില്ല."
+      },
+      "answer": {
+        "file": "answers/seg_4_english_answer.mp3",
+        "language": "English",
+        "text": "I purchased it last Friday. I still have the packaging and the product details. However, I cannot provide the receipt because I lost it."
+      }
+    },
+    {
+      "number": 5,
+      "speaker": "Bakery Employee",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_5_english_question.mp3",
+        "language": "English",
+        "text": "That's alright. Do you have any other proof of purchase, such as a bank transaction or card payment record? We can use that to verify your purchase."
+      },
+      "answer": {
+        "file": "answers/seg_5_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "അത് സാരമില്ല. ബാങ്ക് ഇടപാടോ കാർഡ് വഴി പണമടച്ച രേഖയോ പോലുള്ള സാധനം വാങ്ങിയതിന്റെ മറ്റെന്തെങ്കിലും തെളിവ് നിങ്ങളുടെ കൈവശമുണ്ടോ? സാധനം വാങ്ങിയത് സ്ഥിരീകരിക്കാൻ ഞങ്ങൾക്ക് അത് ഉപയോഗിക്കാം."
+      }
+    },
+    {
+      "number": 6,
+      "speaker": "Customer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_6_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "അതെ. എന്റെ ബാങ്ക് ഖാതയിലെ പണമിടപാട് വിവരങ്ങൾ ലഭ്യമാണ്. അതിലൂടെ വാങ്ങിയ തീയതിയും അടച്ച തുകയും സ്ഥിരീകരിക്കാൻ കഴിയും. ആവശ്യമെങ്കിൽ ഞാൻ അത് അയച്ചുതരാം."
+      },
+      "answer": {
+        "file": "answers/seg_6_english_answer.mp3",
+        "language": "English",
+        "text": "Yes, the transaction details from my bank account are available. They can confirm the purchase date and the amount paid. I can send them if required."
+      }
+    },
+    {
+      "number": 7,
+      "speaker": "Bakery Employee",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_7_english_question.mp3",
+        "language": "English",
+        "text": "Thank you. Could you also send us a photograph of the defective bread and its expiry date? This will help our quality control team investigate the issue."
+      },
+      "answer": {
+        "file": "answers/seg_7_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "നന്ദി. കേടായ റൊട്ടിയുടെയും അതിന്റെ കാലാവധി തീരുന്ന തീയതിയുടെയും ഒരു ചിത്രം കൂടി ഞങ്ങൾക്ക് അയച്ചുതരാമോ? പ്രശ്നത്തെക്കുറിച്ച് അന്വേഷിക്കാൻ ഇത് ഞങ്ങളുടെ ഗുണനിലവാര നിയന്ത്രണ വിഭാഗത്തെ സഹായിക്കും."
+      }
+    },
+    {
+      "number": 8,
+      "speaker": "Customer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_8_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "തീർച്ചയായും. റൊട്ടിയിലെ പൂപ്പലും പൊതിയിൽ രേഖപ്പെടുത്തിയിരിക്കുന്ന കാലാവധി തീരുന്ന തീയതിയും വ്യക്തമായി കാണുന്ന ചിത്രങ്ങൾ ഞാൻ അയച്ചുതരാം. ഇത്തരമൊരു പ്രശ്നം വീണ്ടും ഉണ്ടാകില്ലെന്ന് ഞാൻ പ്രതീക്ഷിക്കുന്നു."
+      },
+      "answer": {
+        "file": "answers/seg_8_english_answer.mp3",
+        "language": "English",
+        "text": "Certainly. I will send photographs clearly showing the mould on the bread and the expiry date printed on the packaging. I hope such a problem will not happen again."
+      }
+    },
+    {
+      "number": 9,
+      "speaker": "Bakery Employee",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_9_english_question.mp3",
+        "language": "English",
+        "text": "After reviewing the details, we can offer either a replacement product or a full refund. Please let me know which option would be more convenient for you."
+      },
+      "answer": {
+        "file": "answers/seg_9_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "വിവരങ്ങൾ പരിശോധിച്ച ശേഷം പകരം മറ്റൊരു ഉൽപ്പന്നം നൽകാനോ മുഴുവൻ തുകയും തിരികെ നൽകാനോ ഞങ്ങൾക്ക് കഴിയും. ഇതിൽ ഏതാണ് നിങ്ങൾക്ക് കൂടുതൽ സൗകര്യപ്രദമെന്ന് ദയവായി അറിയിക്കുക."
+      }
+    },
+    {
+      "number": 10,
+      "speaker": "Customer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_10_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "എനിക്ക് പകരം മറ്റൊരു ഉൽപ്പന്നം ലഭിക്കുന്നതിനേക്കാൾ പണം തിരികെ ലഭിക്കുന്നതാണ് താല്പര്യം. അതേ ഉൽപ്പന്നത്തിന്റെ ഗുണനിലവാരത്തെക്കുറിച്ച് ഇപ്പോൾ എനിക്ക് ആശങ്കയുണ്ട്."
+      },
+      "answer": {
+        "file": "answers/seg_10_english_answer.mp3",
+        "language": "English",
+        "text": "I would prefer receiving a refund rather than getting a replacement product. I am now concerned about the quality of the same product."
+      }
+    },
+    {
+      "number": 11,
+      "speaker": "Bakery Employee",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_11_english_question.mp3",
+        "language": "English",
+        "text": "Certainly. We can process the refund to your original payment method. It generally takes three to five business days for the amount to appear in your account."
+      },
+      "answer": {
+        "file": "answers/seg_11_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "തീർച്ചയായും. നിങ്ങൾ ആദ്യം പണം നൽകിയ അതേ രീതിയിലൂടെ തന്നെ തുക തിരികെ നൽകാം. തുക നിങ്ങളുടെ ഖാതയിൽ എത്താൻ സാധാരണയായി മൂന്ന് മുതൽ അഞ്ച് പ്രവൃത്തി ദിവസങ്ങൾ വരെ വേണ്ടിവരും."
+      }
+    },
+    {
+      "number": 12,
+      "speaker": "Customer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_12_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "ശരി. അതിനുള്ള നടപടികൾ സ്വീകരിക്കുക. പരാതി സ്ഥിരീകരിച്ച വിവരങ്ങളും പണം തിരികെ നൽകുന്നതുമായി ബന്ധപ്പെട്ട വിവരങ്ങളും എന്റെ ഇ-തപാൽ വിലാസത്തിലേക്ക് അയച്ചുതരണമെന്ന് അഭ്യർത്ഥിക്കുന്നു."
+      },
+      "answer": {
+        "file": "answers/seg_12_english_answer.mp3",
+        "language": "English",
+        "text": "Alright, please proceed with the necessary steps. I request that you send the complaint confirmation and refund details to my email address."
+      }
+    }
+  ],
+  "source_url": "https://chatgpt.com/s/t_6b18589b43dc8191b7acc289445ca402",
+  "source_dialogue": 2
+}

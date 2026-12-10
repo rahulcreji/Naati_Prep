@@ -1,0 +1,200 @@
+{
+  "source_pdf": "t_6b1859d0bd348191b52eeae3c4a402b8.chatgpt",
+  "context": "An employee discusses an upcoming campaign, team meetings, staff participation and reporting responsibilities with a supervisor.",
+  "speakers": [
+    {
+      "name": "Employee",
+      "language": "english",
+      "gender": "male"
+    },
+    {
+      "name": "Supervisor",
+      "language": "malayalam",
+      "gender": "male"
+    }
+  ],
+  "segments": [
+    {
+      "number": 1,
+      "speaker": "Employee",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_1_english_question.mp3",
+        "language": "English",
+        "text": "Good morning. I wanted to discuss the new campaign we are planning for this year. I understand that the entire team will be involved in this project."
+      },
+      "answer": {
+        "file": "answers/seg_1_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "സുപ്രഭാതം. ഈ വർഷം നമ്മൾ ആസൂത്രണം ചെയ്യുന്ന പുതിയ പ്രചാരണ പരിപാടിയെക്കുറിച്ച് സംസാരിക്കാനാണ് ഞാൻ ആഗ്രഹിക്കുന്നത്. ഈ പദ്ധതിയിൽ മുഴുവൻ സംഘവും പങ്കാളികളാകുമെന്ന് ഞാൻ മനസ്സിലാക്കുന്നു."
+      }
+    },
+    {
+      "number": 2,
+      "speaker": "Supervisor",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_2_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "അതെ തീർച്ചയായും. ഈ പദ്ധതി വളരെ പ്രയോജനകരമായിരിക്കും. ഇതിന്റെ പ്രവർത്തനങ്ങൾ എങ്ങനെ മുന്നോട്ടുകൊണ്ടുപോകാമെന്നും ഓരോരുത്തരുടെയും പങ്കാളിത്തം എങ്ങനെ ഉറപ്പാക്കാമെന്നും നമുക്ക് ചർച്ച ചെയ്യാം."
+      },
+      "answer": {
+        "file": "answers/seg_2_english_answer.mp3",
+        "language": "English",
+        "text": "Yes, definitely. This project will be very beneficial. We can discuss how to proceed with the activities and how to ensure everyone's participation."
+      }
+    },
+    {
+      "number": 3,
+      "speaker": "Employee",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_3_english_question.mp3",
+        "language": "English",
+        "text": "I think we should begin with a small team meeting. This will give us an opportunity to discuss the campaign and identify the necessary preparations."
+      },
+      "answer": {
+        "file": "answers/seg_3_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "ഒരു ചെറിയ സംഘയോഗത്തോടെ നമുക്ക് ആരംഭിക്കാമെന്ന് ഞാൻ കരുതുന്നു. പ്രചാരണ പരിപാടിയെക്കുറിച്ച് ചർച്ച ചെയ്യാനും ആവശ്യമായ മുന്നൊരുക്കങ്ങൾ കണ്ടെത്താനും ഇത് നമുക്ക് അവസരം നൽകും."
+      }
+    },
+    {
+      "number": 4,
+      "speaker": "Supervisor",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_4_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "അത് നല്ലൊരു നിർദേശമാണ്. തിങ്കളാഴ്ച രാവിലെ യോഗം സംഘടിപ്പിക്കാൻ കഴിയുമോ? അന്ന് എല്ലാവർക്കും പങ്കെടുക്കാൻ കഴിയുമെന്ന് ഞാൻ പ്രതീക്ഷിക്കുന്നു."
+      },
+      "answer": {
+        "file": "answers/seg_4_english_answer.mp3",
+        "language": "English",
+        "text": "That's a good suggestion. Can we arrange the meeting on Monday morning? I hope everyone will be able to attend on that day."
+      }
+    },
+    {
+      "number": 5,
+      "speaker": "Employee",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_5_english_question.mp3",
+        "language": "English",
+        "text": "Yes, I can arrange that. I'll inform the team members and share the meeting details in advance so they can prepare their suggestions."
+      },
+      "answer": {
+        "file": "answers/seg_5_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "അതെ എനിക്ക് അത് ക്രമീകരിക്കാം. ഞാൻ സംഘാംഗങ്ങളെ അറിയിക്കുകയും അവർക്ക് നിർദേശങ്ങൾ തയ്യാറാക്കാനായി യോഗത്തിന്റെ വിവരങ്ങൾ മുൻകൂട്ടി പങ്കുവെക്കുകയും ചെയ്യാം."
+      }
+    },
+    {
+      "number": 6,
+      "speaker": "Supervisor",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_6_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "പദ്ധതിയുടെ വിവിധ ഘട്ടങ്ങൾ, ജോലികൾ വിഭജിക്കുന്ന രീതി, ഓരോരുത്തരുടെയും ഉത്തരവാദിത്തങ്ങൾ എന്നിവ യോഗത്തിൽ ചർച്ച ചെയ്യുന്നത് നല്ലതായിരിക്കും."
+      },
+      "answer": {
+        "file": "answers/seg_6_english_answer.mp3",
+        "language": "English",
+        "text": "It would be good to discuss the different stages of the project, the way tasks are divided and each person's responsibilities during the meeting."
+      }
+    },
+    {
+      "number": 7,
+      "speaker": "Employee",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_7_english_question.mp3",
+        "language": "English",
+        "text": "I agree. Although we may start with a small group, the entire team will eventually participate. Everyone should understand their respective responsibilities."
+      },
+      "answer": {
+        "file": "answers/seg_7_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "ഞാൻ യോജിക്കുന്നു. നമ്മൾ ഒരു ചെറിയ സംഘമായി തുടങ്ങിയേക്കാമെങ്കിലും ഒടുവിൽ മുഴുവൻ സംഘവും പങ്കെടുക്കും. ഓരോരുത്തരും അവരവരുടെ ഉത്തരവാദിത്തങ്ങൾ മനസ്സിലാക്കണം."
+      }
+    },
+    {
+      "number": 8,
+      "speaker": "Supervisor",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_8_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "കഴിഞ്ഞ പദ്ധതിയിൽ നിന്ന് ലഭിച്ച അനുഭവങ്ങൾ ഇത്തവണ പ്രയോജനപ്പെടുത്താം. കൂടാതെ പ്രവർത്തനങ്ങളുടെ പുരോഗതി വിലയിരുത്തുന്നതിനായി കൃത്യമായ വിവരണങ്ങൾ തയ്യാറാക്കുകയും വേണം."
+      },
+      "answer": {
+        "file": "answers/seg_8_english_answer.mp3",
+        "language": "English",
+        "text": "We can use the experience gained from the previous project this time. We should also prepare regular reports to assess the progress of the activities."
+      }
+    },
+    {
+      "number": 9,
+      "speaker": "Employee",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_9_english_question.mp3",
+        "language": "English",
+        "text": "That's right. I'll take responsibility for preparing the reports and coordinating the different tasks. I'll also contact other team members whenever assistance is needed."
+      },
+      "answer": {
+        "file": "answers/seg_9_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "അത് ശരിയാണ്. വിവരണങ്ങൾ തയ്യാറാക്കുന്നതിന്റെയും വിവിധ ജോലികൾ ഏകോപിപ്പിക്കുന്നതിന്റെയും ഉത്തരവാദിത്തം ഞാൻ ഏറ്റെടുക്കാം. സഹായം ആവശ്യമുള്ളപ്പോഴെല്ലാം ഞാൻ മറ്റ് സംഘാംഗങ്ങളെയും ബന്ധപ്പെടാം."
+      }
+    },
+    {
+      "number": 10,
+      "speaker": "Supervisor",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_10_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "വളരെ നല്ലത്. എല്ലാവരും സഹകരിച്ചാൽ ജോലികൾ സമയബന്ധിതമായി പൂർത്തിയാക്കാൻ കഴിയും. എന്തെങ്കിലും ബുദ്ധിമുട്ടുകൾ ഉണ്ടായാൽ യോഗത്തിൽ തന്നെ ചർച്ച ചെയ്ത് പരിഹാരം കണ്ടെത്താം."
+      },
+      "answer": {
+        "file": "answers/seg_10_english_answer.mp3",
+        "language": "English",
+        "text": "Very good. If everyone cooperates, we can complete the tasks on time. If any difficulties arise, we can discuss and find a solution in the meeting itself."
+      }
+    },
+    {
+      "number": 11,
+      "speaker": "Employee",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_11_english_question.mp3",
+        "language": "English",
+        "text": "I'll contact everyone today and confirm their availability. Once the meeting is arranged, we can finalise the project plan and begin the necessary preparations."
+      },
+      "answer": {
+        "file": "answers/seg_11_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "ഞാൻ ഇന്ന് തന്നെ എല്ലാവരെയും ബന്ധപ്പെട്ട് അവരുടെ ലഭ്യത ഉറപ്പാക്കാം. യോഗം ക്രമീകരിച്ച ശേഷം പദ്ധതിയുടെ രൂപരേഖ അന്തിമമാക്കി ആവശ്യമായ മുന്നൊരുക്കങ്ങൾ ആരംഭിക്കാം."
+      }
+    },
+    {
+      "number": 12,
+      "speaker": "Supervisor",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_12_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "ശരി അങ്ങനെ ചെയ്യാം. ഈ പുതിയ പ്രചാരണ പരിപാടി വിജയകരമാക്കാൻ എല്ലാവരുടെയും പിന്തുണ ആവശ്യമാണ്. യോഗത്തിൽ പങ്കെടുക്കാനും എന്റെ ഉത്തരവാദിത്തങ്ങൾ ഏറ്റെടുക്കാനും ഞാൻ തയ്യാറാണ്."
+      },
+      "answer": {
+        "file": "answers/seg_12_english_answer.mp3",
+        "language": "English",
+        "text": "Alright, let's do that. Everyone's support is needed to make this new campaign successful. I'm ready to attend the meeting and take on my responsibilities."
+      }
+    }
+  ],
+  "source_url": "https://chatgpt.com/s/t_6b1859d0bd348191b52eeae3c4a402b8",
+  "source_dialogue": 1
+}

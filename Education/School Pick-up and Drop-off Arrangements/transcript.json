@@ -1,0 +1,230 @@
+{
+  "source_pdf": "t_6b1856f8c1048191b3b6b321bbb3f3f0.chatgpt",
+  "context": "A parent discusses shared school transport arrangements with another parent due to traffic, work commitments and travel difficulties.",
+  "speakers": [
+    {
+      "name": "Parent 1",
+      "language": "english",
+      "gender": "male"
+    },
+    {
+      "name": "Parent 2",
+      "language": "malayalam",
+      "gender": "male"
+    }
+  ],
+  "segments": [
+    {
+      "number": 1,
+      "speaker": "Parent 1",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_1_english_question.mp3",
+        "language": "English",
+        "text": "Good morning. I wanted to discuss the school pick-up arrangements. The traffic has become quite difficult recently, and it takes me nearly 45 minutes to reach the school."
+      },
+      "answer": {
+        "file": "answers/seg_1_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "സുപ്രഭാതം. വിദ്യാലയത്തിൽനിന്ന് കുട്ടികളെ കൂട്ടിക്കൊണ്ടുപോകുന്ന ക്രമീകരണങ്ങളെക്കുറിച്ച് ചർച്ച ചെയ്യാനാണ് ഞാൻ ആഗ്രഹിക്കുന്നത്. അടുത്തിടെ ഗതാഗതക്കുരുക്ക് വളരെ ബുദ്ധിമുട്ടായതിനാൽ വിദ്യാലയത്തിലെത്താൻ എനിക്ക് ഏകദേശം നാൽപ്പത്തിയഞ്ച് മിനിറ്റ് എടുക്കുന്നുണ്ട്."
+      }
+    },
+    {
+      "number": 2,
+      "speaker": "Parent 2",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_2_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "അതെ. എനിക്കും ഇതേ ബുദ്ധിമുട്ടുണ്ട്. ദിവസവും കുട്ടികളെ കൂട്ടിക്കൊണ്ടുപോകാൻ ധാരാളം സമയവും ഊർജവും ചെലവഴിക്കേണ്ടിവരുന്നു. നമുക്ക് ഒരുമിച്ച് യാത്ര ചെയ്യുന്നതിനുള്ള ഒരു ക്രമീകരണം ആലോചിക്കാം."
+      },
+      "answer": {
+        "file": "answers/seg_2_english_answer.mp3",
+        "language": "English",
+        "text": "Yes, I have the same difficulty. Collecting the children every day takes a lot of time and energy. We could consider an arrangement for shared transport."
+      }
+    },
+    {
+      "number": 3,
+      "speaker": "Parent 1",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_3_english_question.mp3",
+        "language": "English",
+        "text": "That's a good idea. We could take turns collecting the children. Perhaps we can follow an alternating weekly schedule so that the responsibility is shared equally."
+      },
+      "answer": {
+        "file": "answers/seg_3_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "അത് നല്ലൊരു ആശയമാണ്. നമുക്ക് മാറിമാറി കുട്ടികളെ കൂട്ടിക്കൊണ്ടുപോകാം. ഉത്തരവാദിത്തം തുല്യമായി പങ്കിടുന്നതിനായി ഒരാഴ്ച ഇടവിട്ടുള്ള ഒരു സമയക്രമം ഒരുപക്ഷേ നമുക്ക് പിന്തുടരാം."
+      }
+    },
+    {
+      "number": 4,
+      "speaker": "Parent 2",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_4_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "എനിക്ക് തിങ്കളാഴ്ചകളിലും ബുധനാഴ്ചകളിലും കുട്ടികളെ കൂട്ടിക്കൊണ്ടുപോകാൻ സാധിക്കും. എന്നാൽ ചൊവ്വാഴ്ചകളിലും വ്യാഴാഴ്ചകളിലും ജോലിത്തിരക്കുള്ളതിനാൽ ആ ദിവസങ്ങളിൽ കുറച്ചു ബുദ്ധിമുട്ടായിരിക്കും."
+      },
+      "answer": {
+        "file": "answers/seg_4_english_answer.mp3",
+        "language": "English",
+        "text": "I can collect the children on Mondays and Wednesdays. However, it will be a bit difficult on Tuesdays and Thursdays because of work commitments."
+      }
+    },
+    {
+      "number": 5,
+      "speaker": "Parent 1",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_5_english_question.mp3",
+        "language": "English",
+        "text": "That's perfectly fine. I can manage Tuesdays and Thursdays. We should also discuss Fridays and decide whether we can alternate that day every week."
+      },
+      "answer": {
+        "file": "answers/seg_5_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "അതിൽ ഒട്ടും പ്രശ്നമില്ല. ചൊവ്വാഴ്ചയും വ്യാഴാഴ്ചയും എനിക്ക് കൈകാര്യം ചെയ്യാം. വെള്ളിയാഴ്ചകളെക്കുറിച്ചും നമ്മൾ ചർച്ച ചെയ്യണം. ആ ദിവസം ഓരോ ആഴ്ചയും മാറിമാറി എടുക്കാൻ സാധിക്കുമോ എന്ന് തീരുമാനിക്കുകയും വേണം."
+      }
+    },
+    {
+      "number": 6,
+      "speaker": "Parent 2",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_6_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "ശരി. അങ്ങനെ ചെയ്യാം. ഇതിലൂടെ യാത്രയ്ക്കുള്ള സമയവും ചെലവും കുറയ്ക്കാൻ കഴിയും. കൂടാതെ കുട്ടികൾക്കും ഒരുമിച്ച് യാത്ര ചെയ്യുന്നത് കൂടുതൽ സൗകര്യപ്രദമായിരിക്കും."
+      },
+      "answer": {
+        "file": "answers/seg_6_english_answer.mp3",
+        "language": "English",
+        "text": "Alright, we can do that. Through this, we can reduce our travel time and expenses. In addition, it will be more convenient for the children to travel together."
+      }
+    },
+    {
+      "number": 7,
+      "speaker": "Parent 1",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_7_english_question.mp3",
+        "language": "English",
+        "text": "We should inform the school about this arrangement beforehand. They may require the details of both parents and the authorised people collecting the children."
+      },
+      "answer": {
+        "file": "answers/seg_7_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "ഈ ക്രമീകരണത്തെക്കുറിച്ച് നമ്മൾ വിദ്യാലയത്തിൽ മുൻകൂട്ടി അറിയിക്കണം. രണ്ട് രക്ഷിതാക്കളുടെയും കുട്ടികളെ കൂട്ടിക്കൊണ്ടുപോകാൻ അധികാരമുള്ള ആളുകളുടെയും വിവരങ്ങൾ അവർ ആവശ്യപ്പെട്ടേക്കാം."
+      }
+    },
+    {
+      "number": 8,
+      "speaker": "Parent 2",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_8_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "അതെ. വിദ്യാലയ കാര്യാലയത്തിൽ ബന്ധപ്പെടാം. ആവശ്യമായ അപേക്ഷാ പത്രികയും ബന്ധപ്പെടാനുള്ള വിവരങ്ങളും നൽകാം. കുട്ടികളെ വിട്ടുനൽകുന്നതുമായി ബന്ധപ്പെട്ട സുരക്ഷാ നടപടികൾ പാലിക്കേണ്ടതും പ്രധാനമാണ്."
+      },
+      "answer": {
+        "file": "answers/seg_8_english_answer.mp3",
+        "language": "English",
+        "text": "Yes, we can contact the school office. We can provide the required application form and contact details. It is also important to follow the safety procedures for releasing the children."
+      }
+    },
+    {
+      "number": 9,
+      "speaker": "Parent 1",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_9_english_question.mp3",
+        "language": "English",
+        "text": "We should exchange our phone numbers as well. If either of us is delayed or unable to collect the children, we can inform each other in advance."
+      },
+      "answer": {
+        "file": "answers/seg_9_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "നമ്മുടെ ഫോൺ നമ്പറുകൾ കൂടി കൈമാറണം. നമ്മളിൽ ആർക്കെങ്കിലും വൈകുകയോ കുട്ടികളെ കൂട്ടിക്കൊണ്ടുപോകാൻ കഴിയാതെ വരികയോ ചെയ്താൽ പരസ്പരം മുൻകൂട്ടി അറിയിക്കാം."
+      }
+    },
+    {
+      "number": 10,
+      "speaker": "Parent 2",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_10_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "തീർച്ചയായും. അടിയന്തര സാഹചര്യങ്ങളിൽ പരസ്പരം ബന്ധപ്പെടാൻ ഇത് ഉപകരിക്കും. കൂടാതെ വിദ്യാലയത്തിന്റെ ഔദ്യോഗിക അറിയിപ്പുകളും സമയമാറ്റങ്ങളും നമ്മൾ ശ്രദ്ധിക്കേണ്ടതുണ്ട്."
+      },
+      "answer": {
+        "file": "answers/seg_10_english_answer.mp3",
+        "language": "English",
+        "text": "Absolutely. This will help us contact each other during emergencies. In addition, we need to pay attention to the school's official announcements and schedule changes."
+      }
+    },
+    {
+      "number": 11,
+      "speaker": "Parent 1",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_11_english_question.mp3",
+        "language": "English",
+        "text": "I agree. We can finalise the schedule today and start the arrangement next Monday. I'll also speak to the school administration about the necessary permissions."
+      },
+      "answer": {
+        "file": "answers/seg_11_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "ഞാൻ യോജിക്കുന്നു. നമുക്ക് ഇന്നുതന്നെ സമയക്രമം അന്തിമമാക്കി അടുത്ത തിങ്കളാഴ്ച മുതൽ ഈ ക്രമീകരണം ആരംഭിക്കാം. ആവശ്യമായ അനുമതികളെക്കുറിച്ച് ഞാൻ വിദ്യാലയ അധികൃതരോടും സംസാരിക്കാം."
+      }
+    },
+    {
+      "number": 12,
+      "speaker": "Parent 2",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_12_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "നല്ലതാണ്. കുട്ടികളെ കൂട്ടിക്കൊണ്ടുപോകുന്ന ദിവസങ്ങളും സമയവും വ്യക്തമായി രേഖപ്പെടുത്താം. പിന്നീട് എന്തെങ്കിലും മാറ്റങ്ങൾ ആവശ്യമായി വന്നാൽ പരസ്പരം ആലോചിച്ച് തീരുമാനിക്കാം."
+      },
+      "answer": {
+        "file": "answers/seg_12_english_answer.mp3",
+        "language": "English",
+        "text": "That's good. Let's clearly record the days and timings for collecting the children. If any changes are needed later, we can discuss and decide together."
+      }
+    },
+    {
+      "number": 13,
+      "speaker": "Parent 1",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_13_english_question.mp3",
+        "language": "English",
+        "text": "No problem. I'll prepare the schedule and share it with you. We can also provide a copy to the school so that everyone is aware of the arrangements."
+      },
+      "answer": {
+        "file": "answers/seg_13_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "ഒരു കുഴപ്പവുമില്ല. ഞാൻ സമയക്രമം തയ്യാറാക്കി നിങ്ങൾക്ക് നൽകാം. എല്ലാവർക്കും ക്രമീകരണങ്ങളെക്കുറിച്ച് അറിവുണ്ടാകുന്നതിനായി നമുക്ക് അതിന്റെ ഒരു പകർപ്പ് വിദ്യാലയത്തിനും നൽകാം."
+      }
+    },
+    {
+      "number": 14,
+      "speaker": "Parent 2",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_14_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "വളരെ നന്ദി. ഇത്തരമൊരു ക്രമീകരണം നമ്മുടെ ദൈനംദിന ജീവിതം കൂടുതൽ എളുപ്പമാക്കുമെന്ന് ഞാൻ കരുതുന്നു. കുട്ടികളുടെ സുരക്ഷ ഉറപ്പാക്കിക്കൊണ്ട് നമുക്ക് ഇത് മുന്നോട്ടുകൊണ്ടുപോകാം."
+      },
+      "answer": {
+        "file": "answers/seg_14_english_answer.mp3",
+        "language": "English",
+        "text": "Thank you very much. I believe such an arrangement will make our daily life much easier. We can move forward with this while ensuring the children's safety."
+      }
+    }
+  ],
+  "source_url": "https://chatgpt.com/s/t_6b1856f8c1048191b3b6b321bbb3f3f0",
+  "source_dialogue": 1
+}

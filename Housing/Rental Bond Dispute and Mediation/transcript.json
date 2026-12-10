@@ -1,0 +1,200 @@
+{
+  "source_pdf": "t_6b19a81f742081919718e1614b338f73.chatgpt",
+  "context": "A tenant contacts the tenancy authority to dispute deductions from their rental bond and asks about mediation procedures.",
+  "speakers": [
+    {
+      "name": "Tenancy Officer",
+      "language": "english",
+      "gender": "male"
+    },
+    {
+      "name": "Tenant",
+      "language": "malayalam",
+      "gender": "male"
+    }
+  ],
+  "segments": [
+    {
+      "number": 1,
+      "speaker": "Tenancy Officer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_1_english_question.mp3",
+        "language": "English",
+        "text": "Good morning. How can I assist you? Are you contacting us regarding a rental bond refund or a dispute with your landlord?"
+      },
+      "answer": {
+        "file": "answers/seg_1_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "സുപ്രഭാതം. ഞാൻ നിങ്ങളെ എങ്ങനെയാണ് സഹായിക്കേണ്ടത്? വാടക ജാമ്യത്തുക തിരികെ ലഭിക്കുന്നതിനെക്കുറിച്ചാണോ അതോ നിങ്ങളുടെ വീട്ടുടമയുമായുള്ള തർക്കത്തെക്കുറിച്ചാണോ നിങ്ങൾ ഞങ്ങളെ ബന്ധപ്പെടുന്നത്?"
+      }
+    },
+    {
+      "number": 2,
+      "speaker": "Tenant",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_2_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "എന്റെ വാടകക്കരാർ അവസാനിച്ചു. എന്നാൽ വീട്ടുടമ ജാമ്യത്തുക മുഴുവനായി തിരികെ നൽകാൻ തയ്യാറാകുന്നില്ല. ചില കേടുപാടുകൾ ഉണ്ടായിട്ടുണ്ടെന്ന് പറഞ്ഞ് അദ്ദേഹം തുകയിൽ നിന്ന് പണം കുറയ്ക്കുകയാണ്."
+      },
+      "answer": {
+        "file": "answers/seg_2_english_answer.mp3",
+        "language": "English",
+        "text": "My rental agreement has ended. However, the landlord is not willing to return the full bond. He is deducting money from the amount, claiming that there is some damage."
+      }
+    },
+    {
+      "number": 3,
+      "speaker": "Tenancy Officer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_3_english_question.mp3",
+        "language": "English",
+        "text": "Did the landlord explain what damage was found? Have you received any photographs or a condition report showing the alleged damage?"
+      },
+      "answer": {
+        "file": "answers/seg_3_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "കണ്ടെത്തിയ കേടുപാടുകൾ എന്തൊക്കെയാണെന്ന് വീട്ടുടമ വിശദീകരിച്ചിട്ടുണ്ടോ? ആരോപിക്കപ്പെടുന്ന കേടുപാടുകൾ കാണിക്കുന്ന ചിത്രങ്ങളോ അവസ്ഥാ വിവരണമോ നിങ്ങൾക്ക് ലഭിച്ചിട്ടുണ്ടോ?"
+      }
+    },
+    {
+      "number": 4,
+      "speaker": "Tenant",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_4_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "വീട്ടിൽ താമസിക്കാൻ തുടങ്ങിയ സമയത്തെ അവസ്ഥാ വിവരണം എന്റെ കൈവശമുണ്ട്. അന്ന് എടുത്ത ചില ചിത്രങ്ങളും ഞാൻ സൂക്ഷിച്ചിട്ടുണ്ട്. എന്നാൽ ഇപ്പോൾ പറയുന്ന കേടുപാടുകൾ എന്റെ ഉത്തരവാദിത്തമല്ലെന്നാണ് എന്റെ അഭിപ്രായം."
+      },
+      "answer": {
+        "file": "answers/seg_4_english_answer.mp3",
+        "language": "English",
+        "text": "I have the condition report from when I moved into the house. I have also kept some photographs taken at that time. However, in my opinion, the damage being mentioned now is not my responsibility."
+      }
+    },
+    {
+      "number": 5,
+      "speaker": "Tenancy Officer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_5_english_question.mp3",
+        "language": "English",
+        "text": "That is helpful. You should keep those photographs and documents as evidence. They may help support your claim when disputing the bond deductions."
+      },
+      "answer": {
+        "file": "answers/seg_5_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "അത് സഹായകരമാണ്. നിങ്ങൾ ആ ചിത്രങ്ങളും രേഖകളും തെളിവായി സൂക്ഷിക്കണം. ജാമ്യത്തുക കുറച്ചതിനെ ചോദ്യം ചെയ്യുമ്പോൾ അവ നിങ്ങളുടെ വാദത്തെ പിന്തുണയ്ക്കാൻ സഹായിച്ചേക്കാം."
+      }
+    },
+    {
+      "number": 6,
+      "speaker": "Tenant",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_6_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "ഈ പ്രശ്നത്തിൽ എനിക്ക് ഔദ്യോഗികമായി പരാതി നൽകാൻ കഴിയുമോ? അതിനായി പ്രത്യേക അപേക്ഷ സമർപ്പിക്കേണ്ടതുണ്ടോ?"
+      },
+      "answer": {
+        "file": "answers/seg_6_english_answer.mp3",
+        "language": "English",
+        "text": "Can I lodge a formal complaint about this issue? Do I need to submit a specific application for that?"
+      }
+    },
+    {
+      "number": 7,
+      "speaker": "Tenancy Officer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_7_english_question.mp3",
+        "language": "English",
+        "text": "Yes. You can submit a bond dispute application through our website. Make sure you provide the relevant documents and details of the disagreement."
+      },
+      "answer": {
+        "file": "answers/seg_7_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "അതെ. നിങ്ങൾക്ക് ഞങ്ങളുടെ വെബ്സൈറ്റ് വഴി ജാമ്യത്തുക തർക്കത്തിനുള്ള അപേക്ഷ സമർപ്പിക്കാം. പ്രസക്തമായ രേഖകളും അഭിപ്രായവ്യത്യാസത്തിന്റെ വിശദാംശങ്ങളും നൽകാൻ ശ്രദ്ധിക്കുക."
+      }
+    },
+    {
+      "number": 8,
+      "speaker": "Tenant",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_8_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "അപേക്ഷ സമർപ്പിച്ചതിനുശേഷം അടുത്തതായി എന്താണ് സംഭവിക്കുക? ഞാൻ വീട്ടുടമയുമായി നേരിട്ട് സംസാരിക്കേണ്ടിവരുമോ?"
+      },
+      "answer": {
+        "file": "answers/seg_8_english_answer.mp3",
+        "language": "English",
+        "text": "What happens next after submitting the application? Will I need to speak directly with the landlord?"
+      }
+    },
+    {
+      "number": 9,
+      "speaker": "Tenancy Officer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_9_english_question.mp3",
+        "language": "English",
+        "text": "We will first attempt to resolve the matter through mediation. Both parties will have an opportunity to explain their concerns and reach an agreement."
+      },
+      "answer": {
+        "file": "answers/seg_9_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "ഞങ്ങൾ ആദ്യം മധ്യസ്ഥതയിലൂടെ ഈ വിഷയം പരിഹരിക്കാൻ ശ്രമിക്കും. ഇരുവിഭാഗങ്ങൾക്കും തങ്ങളുടെ ആശങ്കകൾ വിശദീകരിക്കാനും ഒരു ധാരണയിലെത്താനും അവസരം ലഭിക്കും."
+      }
+    },
+    {
+      "number": 10,
+      "speaker": "Tenant",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_10_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "മധ്യസ്ഥതയിലൂടെ പ്രശ്നം പരിഹരിക്കാൻ കഴിഞ്ഞില്ലെങ്കിൽ എന്ത് സംഭവിക്കും? ഞാൻ കൂടുതൽ നിയമനടപടികൾ സ്വീകരിക്കേണ്ടിവരുമോ?"
+      },
+      "answer": {
+        "file": "answers/seg_10_english_answer.mp3",
+        "language": "English",
+        "text": "What will happen if the issue cannot be resolved through mediation? Will I need to take further legal action?"
+      }
+    },
+    {
+      "number": 11,
+      "speaker": "Tenancy Officer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_11_english_question.mp3",
+        "language": "English",
+        "text": "If mediation is unsuccessful, the matter may be referred to the relevant tribunal for further consideration. You will be informed about the next steps."
+      },
+      "answer": {
+        "file": "answers/seg_11_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "മധ്യസ്ഥത വിജയിച്ചില്ലെങ്കിൽ തുടർപരിശോധനയ്ക്കായി ഈ വിഷയം ബന്ധപ്പെട്ട ന്യായാധികരണത്തിലേക്ക് കൈമാറിയേക്കാം. അടുത്ത നടപടികളെക്കുറിച്ച് നിങ്ങളെ അറിയിക്കുന്നതാണ്."
+      }
+    },
+    {
+      "number": 12,
+      "speaker": "Tenant",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_12_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "മനസ്സിലായി. ആവശ്യമായ ചിത്രങ്ങളും രേഖകളും ശേഖരിച്ച് ഞാൻ അപേക്ഷ സമർപ്പിക്കാം. നടപടിക്രമങ്ങൾ വിശദീകരിച്ചതിന് നന്ദി."
+      },
+      "answer": {
+        "file": "answers/seg_12_english_answer.mp3",
+        "language": "English",
+        "text": "I understand. I will collect the necessary photographs and documents and submit the application. Thank you for explaining the procedure."
+      }
+    }
+  ],
+  "source_url": "https://chatgpt.com/s/t_6b19a81f742081919718e1614b338f73",
+  "source_dialogue": 1
+}

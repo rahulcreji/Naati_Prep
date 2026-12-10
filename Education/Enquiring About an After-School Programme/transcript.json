@@ -1,0 +1,200 @@
+{
+  "source_pdf": "t_6b191a6586788191afa3844a345f0dd3.chatgpt",
+  "context": "A parent enquires with an after-school programme organiser about activities available for their child.",
+  "speakers": [
+    {
+      "name": "After-school programme organiser",
+      "language": "english",
+      "gender": "male"
+    },
+    {
+      "name": "Parent",
+      "language": "malayalam",
+      "gender": "male"
+    }
+  ],
+  "segments": [
+    {
+      "number": 1,
+      "speaker": "After-school programme organiser",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_1_english_question.mp3",
+        "language": "English",
+        "text": "Good morning. How can I help you? Are you enquiring about our after-school programme for children?"
+      },
+      "answer": {
+        "file": "answers/seg_1_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "സുപ്രഭാതം. ഞാൻ നിങ്ങളെ എങ്ങനെയാണ് സഹായിക്കേണ്ടത്? കുട്ടികൾക്കായുള്ള ഞങ്ങളുടെ പഠനശേഷമുള്ള പരിപാടിയെക്കുറിച്ചാണോ നിങ്ങൾ അന്വേഷിക്കുന്നത്?"
+      }
+    },
+    {
+      "number": 2,
+      "speaker": "Parent",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_2_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "അതെ. ഞാൻ അടുത്തിടെയാണ് ഓസ്‌ട്രേലിയയിലേക്ക് താമസം മാറിയത്. എനിക്ക് ഒൻപത് വയസ്സുള്ള ഒരു കുട്ടിയുണ്ട്. കുട്ടി ഇപ്പോൾ വിദ്യാലയത്തിലാണ് പഠിക്കുന്നത്. ഇവിടെ ലഭ്യമായ പ്രവർത്തനങ്ങളെക്കുറിച്ച് അറിയാൻ ഞാൻ ആഗ്രഹിക്കുന്നു."
+      },
+      "answer": {
+        "file": "answers/seg_2_english_answer.mp3",
+        "language": "English",
+        "text": "Yes. I recently moved to Australia. I have a nine-year-old child who is currently attending school. I would like to know about the activities available here."
+      }
+    },
+    {
+      "number": 3,
+      "speaker": "After-school programme organiser",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_3_english_question.mp3",
+        "language": "English",
+        "text": "Certainly. We organise different activities for children. Our programme is a good way for them to learn new skills and interact with others."
+      },
+      "answer": {
+        "file": "answers/seg_3_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "തീർച്ചയായും. കുട്ടികൾക്കായി ഞങ്ങൾ വിവിധ പ്രവർത്തനങ്ങൾ സംഘടിപ്പിക്കുന്നുണ്ട്. പുതിയ കഴിവുകൾ പഠിക്കാനും മറ്റുള്ളവരുമായി ഇടപഴകാനും ഞങ്ങളുടെ പരിപാടി അവർക്ക് നല്ലൊരു മാർഗ്ഗമാണ്."
+      }
+    },
+    {
+      "number": 4,
+      "speaker": "Parent",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_4_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "എനിക്ക് ഇപ്പോഴും ഇംഗ്ലീഷ് ഭാഷയിൽ അത്ര പരിജ്ഞാനമില്ല. അതിനാൽ എന്റെ കുട്ടിക്ക് ഇവിടെ മറ്റുള്ളവരുമായി ഇടപഴകാനും പുതിയ കാര്യങ്ങൾ പഠിക്കാനും കഴിയുമോ എന്നറിയാൻ ഞാൻ ആഗ്രഹിക്കുന്നു."
+      },
+      "answer": {
+        "file": "answers/seg_4_english_answer.mp3",
+        "language": "English",
+        "text": "I still do not have much proficiency in English. So I would like to know whether my child can interact with others and learn new things here."
+      }
+    },
+    {
+      "number": 5,
+      "speaker": "After-school programme organiser",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_5_english_question.mp3",
+        "language": "English",
+        "text": "Of course. We also have information about local private schools. We can provide you with the relevant details and explain the available support."
+      },
+      "answer": {
+        "file": "answers/seg_5_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "തീർച്ചയായും. പ്രാദേശിക സ്വകാര്യ വിദ്യാലയങ്ങളെക്കുറിച്ചുള്ള വിവരങ്ങളും ഞങ്ങളുടെ പക്കലുണ്ട്. ഞങ്ങൾ നിങ്ങൾക്ക് പ്രസക്തമായ വിവരങ്ങൾ നൽകുകയും ലഭ്യമായ പിന്തുണയെക്കുറിച്ച് വിശദീകരിക്കുകയും ചെയ്യാം."
+      }
+    },
+    {
+      "number": 6,
+      "speaker": "Parent",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_6_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "ഈ പരിപാടിയിൽ ചേരുന്നതിന് എന്തെങ്കിലും പ്രത്യേക യോഗ്യതാ മാനദണ്ഡങ്ങൾ ആവശ്യമുണ്ടോ? എന്റെ കുട്ടിയെ ചേർക്കുന്നതിനായി ഞാൻ എന്തെങ്കിലും രേഖകൾ സമർപ്പിക്കേണ്ടതുണ്ടോ?"
+      },
+      "answer": {
+        "file": "answers/seg_6_english_answer.mp3",
+        "language": "English",
+        "text": "Are there any specific eligibility requirements for joining this programme? Do I need to submit any documents to enrol my child?"
+      }
+    },
+    {
+      "number": 7,
+      "speaker": "After-school programme organiser",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_7_english_question.mp3",
+        "language": "English",
+        "text": "We can provide you with an information letter explaining the programme. It also encourages parents to come here and learn more about the activities."
+      },
+      "answer": {
+        "file": "answers/seg_7_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "പരിപാടിയെക്കുറിച്ച് വിശദീകരിക്കുന്ന ഒരു വിവരക്കത്ത് ഞങ്ങൾ നിങ്ങൾക്ക് നൽകാം. ഇവിടെ വന്ന് പ്രവർത്തനങ്ങളെക്കുറിച്ച് കൂടുതൽ അറിയാൻ അത് മാതാപിതാക്കളെ പ്രോത്സാഹിപ്പിക്കുകയും ചെയ്യുന്നു."
+      }
+    },
+    {
+      "number": 8,
+      "speaker": "Parent",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_8_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "ഈ പരിപാടി കുട്ടികളെ പ്രോത്സാഹിപ്പിക്കുകയും അവരുടെ കഴിവുകൾ വികസിപ്പിക്കാൻ സഹായിക്കുകയും ചെയ്യുന്ന ഒന്നാണെന്ന് ഞാൻ മനസ്സിലാക്കുന്നു. ഇത് ആഴ്ചയിൽ എത്ര ദിവസമാണ് നടത്തുന്നത്?"
+      },
+      "answer": {
+        "file": "answers/seg_8_english_answer.mp3",
+        "language": "English",
+        "text": "I understand that this programme encourages children and helps develop their skills. How many days a week is it conducted?"
+      }
+    },
+    {
+      "number": 9,
+      "speaker": "After-school programme organiser",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_9_english_question.mp3",
+        "language": "English",
+        "text": "The programme runs six days every week. Children can participate in different activities, and there is no charge for joining the programme."
+      },
+      "answer": {
+        "file": "answers/seg_9_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "ആഴ്ചയിൽ ആറു ദിവസമാണ് ഈ പരിപാടി നടക്കുന്നത്. കുട്ടികൾക്ക് വിവിധ പ്രവർത്തനങ്ങളിൽ പങ്കെടുക്കാം. ഈ പരിപാടിയിൽ ചേരുന്നതിന് യാതൊരു നിരക്കുമില്ല."
+      }
+    },
+    {
+      "number": 10,
+      "speaker": "Parent",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_10_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "ഇത് വളരെ നല്ലൊരു കാര്യമാണ്. ഇത്തരം പ്രവർത്തനങ്ങൾ എന്റെ കുട്ടിക്ക് വളരെയധികം പ്രയോജനപ്പെടുമെന്ന് ഞാൻ കരുതുന്നു. എന്റെ ഒരു സുഹൃത്തും ഇതുപോലൊരു പരിപാടിയിൽ പങ്കെടുക്കുന്നുണ്ട്."
+      },
+      "answer": {
+        "file": "answers/seg_10_english_answer.mp3",
+        "language": "English",
+        "text": "This is a really good thing. I think such activities will be very beneficial for my child. One of my friends also participates in a similar programme."
+      }
+    },
+    {
+      "number": 11,
+      "speaker": "After-school programme organiser",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_11_english_question.mp3",
+        "language": "English",
+        "text": "That's good to hear. You can apply on behalf of your child. You can either complete the application online or fill in the form."
+      },
+      "answer": {
+        "file": "answers/seg_11_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "അത് കേട്ടതിൽ സന്തോഷം. നിങ്ങളുടെ കുട്ടിക്കുവേണ്ടി നിങ്ങൾക്ക് അപേക്ഷിക്കാം. നിങ്ങൾക്ക് അന്തർജാലത്തിലൂടെയോ അപേക്ഷാപത്രിക പൂരിപ്പിച്ചോ അപേക്ഷ സമർപ്പിക്കാം."
+      }
+    },
+    {
+      "number": 12,
+      "speaker": "Parent",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_12_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "ശരി വളരെ നന്ദി. അപേക്ഷിക്കുന്നതിനുള്ള നടപടിക്രമങ്ങൾ ഞാൻ പരിശോധിക്കാം. എന്റെ കുട്ടിക്ക് ഈ പരിപാടിയിൽ പങ്കെടുക്കാൻ കഴിയുമെന്ന് ഞാൻ പ്രതീക്ഷിക്കുന്നു."
+      },
+      "answer": {
+        "file": "answers/seg_12_english_answer.mp3",
+        "language": "English",
+        "text": "All right, thank you very much. I will check the application procedure. I hope my child will be able to participate in this programme."
+      }
+    }
+  ],
+  "source_url": "https://chatgpt.com/s/t_6b191a6586788191afa3844a345f0dd3",
+  "source_dialogue": 1
+}

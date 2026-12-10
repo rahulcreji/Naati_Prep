@@ -1,0 +1,200 @@
+{
+  "source_pdf": "t_6b186004d7ac819194a2d87f7e7d49c3.chatgpt",
+  "context": "A customer visits a bank to open a savings account. They enquire about account options, identification requirements, account-opening procedures and fees.",
+  "speakers": [
+    {
+      "name": "Bank Officer",
+      "language": "english",
+      "gender": "male"
+    },
+    {
+      "name": "Customer",
+      "language": "malayalam",
+      "gender": "male"
+    }
+  ],
+  "segments": [
+    {
+      "number": 1,
+      "speaker": "Bank Officer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_1_english_question.mp3",
+        "language": "English",
+        "text": "Good morning. Welcome to our bank. How can I assist you today? Are you interested in opening a new account or enquiring about our banking services?"
+      },
+      "answer": {
+        "file": "answers/seg_1_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "സുപ്രഭാതം. ഞങ്ങളുടെ ബാങ്കിലേക്ക് സ്വാഗതം. ഇന്ന് നിങ്ങളെ എങ്ങനെയാണ് സഹായിക്കേണ്ടത്? പുതിയൊരു അക്കൗണ്ട് തുടങ്ങാനാണോ അതോ ഞങ്ങളുടെ ബാങ്കിങ് സേവനങ്ങളെക്കുറിച്ച് അന്വേഷിക്കാനാണോ താൽപര്യം?"
+      }
+    },
+    {
+      "number": 2,
+      "speaker": "Customer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_2_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "എനിക്ക് ഒരു സമ്പാദ്യ അക്കൗണ്ട് തുടങ്ങണം. വ്യക്തിപരമായ ആവശ്യങ്ങൾക്കായി പണം നിക്ഷേപിക്കാനും പതിവായി ഇടപാടുകൾ നടത്താനും അനുയോജ്യമായ ഒരു അക്കൗണ്ടാണ് ഞാൻ അന്വേഷിക്കുന്നത്."
+      },
+      "answer": {
+        "file": "answers/seg_2_english_answer.mp3",
+        "language": "English",
+        "text": "I would like to open a savings account. I am looking for an account suitable for depositing money for personal needs and conducting regular transactions."
+      }
+    },
+    {
+      "number": 3,
+      "speaker": "Bank Officer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_3_english_question.mp3",
+        "language": "English",
+        "text": "Certainly. We offer different types of accounts. Could you tell me whether you prefer a basic savings account or one with additional banking facilities?"
+      },
+      "answer": {
+        "file": "answers/seg_3_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "തീർച്ചയായും. ഞങ്ങൾ വിവിധ തരത്തിലുള്ള അക്കൗണ്ടുകൾ നൽകുന്നുണ്ട്. ഒരു അടിസ്ഥാന സമ്പാദ്യ അക്കൗണ്ടാണോ അതോ അധിക ബാങ്കിങ് സൗകര്യങ്ങളുള്ള ഒന്നാണോ നിങ്ങൾ താൽപര്യപ്പെടുന്നത് എന്ന് പറയാമോ?"
+      }
+    },
+    {
+      "number": 4,
+      "speaker": "Customer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_4_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "ഒരു അടിസ്ഥാന സമ്പാദ്യ അക്കൗണ്ട് മതിയാകും. എന്നാൽ പണം നിക്ഷേപിക്കാനും പിൻവലിക്കാനും ഓൺലൈൻ വഴി ഇടപാടുകൾ നടത്താനും സാധിക്കണം."
+      },
+      "answer": {
+        "file": "answers/seg_4_english_answer.mp3",
+        "language": "English",
+        "text": "A basic savings account would be sufficient. However, I must be able to deposit and withdraw money and conduct transactions online."
+      }
+    },
+    {
+      "number": 5,
+      "speaker": "Bank Officer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_5_english_question.mp3",
+        "language": "English",
+        "text": "That is fine. To open the account, you will need valid identification, proof of address and some personal details. Do you have these documents with you?"
+      },
+      "answer": {
+        "file": "answers/seg_5_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "ശരി. അക്കൗണ്ട് തുടങ്ങുന്നതിന് സാധുവായ തിരിച്ചറിയൽ രേഖയും വിലാസം തെളിയിക്കുന്ന രേഖയും ചില വ്യക്തിഗത വിവരങ്ങളും ആവശ്യമാണ്. ഈ രേഖകൾ നിങ്ങളുടെ കൈവശമുണ്ടോ?"
+      }
+    },
+    {
+      "number": 6,
+      "speaker": "Customer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_6_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "അതെ ആവശ്യമായ രേഖകൾ എന്റെ കൈവശമുണ്ട്. തിരിച്ചറിയൽ രേഖയായി പാസ്‌പോർട്ടും വിലാസം തെളിയിക്കുന്ന രേഖയും സമർപ്പിക്കാൻ കഴിയും."
+      },
+      "answer": {
+        "file": "answers/seg_6_english_answer.mp3",
+        "language": "English",
+        "text": "Yes, I have the required documents with me. I can provide my passport as identification and a document as proof of address."
+      }
+    },
+    {
+      "number": 7,
+      "speaker": "Bank Officer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_7_english_question.mp3",
+        "language": "English",
+        "text": "Excellent. I will verify your documents and provide the account-opening application form. Please complete your personal information and contact details accurately."
+      },
+      "answer": {
+        "file": "answers/seg_7_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "വളരെ നല്ലത്. ഞാൻ നിങ്ങളുടെ രേഖകൾ പരിശോധിച്ച് അക്കൗണ്ട് തുടങ്ങുന്നതിനുള്ള അപേക്ഷാപത്രം നൽകാം. ദയവായി നിങ്ങളുടെ വ്യക്തിഗത വിവരങ്ങളും ബന്ധപ്പെടാനുള്ള വിവരങ്ങളും കൃത്യമായി പൂരിപ്പിക്കുക."
+      }
+    },
+    {
+      "number": 8,
+      "speaker": "Customer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_8_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "അക്കൗണ്ട് തുടങ്ങുന്നതിന് എന്തെങ്കിലും കുറഞ്ഞ നിക്ഷേപത്തുക ആവശ്യമുണ്ടോ? കൂടാതെ അക്കൗണ്ട് പരിപാലിക്കുന്നതിന് പ്രതിമാസ നിരക്ക് നൽകേണ്ടതുണ്ടോ എന്നും എനിക്കറിയണം."
+      },
+      "answer": {
+        "file": "answers/seg_8_english_answer.mp3",
+        "language": "English",
+        "text": "Is there any minimum deposit required to open the account? I would also like to know whether a monthly fee needs to be paid for maintaining the account."
+      }
+    },
+    {
+      "number": 9,
+      "speaker": "Bank Officer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_9_english_question.mp3",
+        "language": "English",
+        "text": "The minimum deposit and maintenance charges depend on the account type. I will explain the applicable fees and conditions before you finalise your application."
+      },
+      "answer": {
+        "file": "answers/seg_9_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "കുറഞ്ഞ നിക്ഷേപത്തുകയും പരിപാലന നിരക്കുകളും അക്കൗണ്ടിന്റെ തരത്തെ ആശ്രയിച്ചിരിക്കുന്നു. നിങ്ങൾ അപേക്ഷ അന്തിമമാക്കുന്നതിന് മുൻപ് ബാധകമായ നിരക്കുകളും നിബന്ധനകളും ഞാൻ വിശദീകരിക്കാം."
+      }
+    },
+    {
+      "number": 10,
+      "speaker": "Customer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_10_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "നന്ദി. അപേക്ഷ ഓൺലൈനായി സമർപ്പിക്കാൻ കഴിയുമോ? അക്കൗണ്ട് ആരംഭിച്ചുകഴിഞ്ഞാൽ ഇടപാടുകൾ പരിശോധിക്കുന്നതിനും പണം കൈമാറുന്നതിനും മൊബൈൽ ബാങ്കിങ് സൗകര്യം ലഭ്യമാകുമോ?"
+      },
+      "answer": {
+        "file": "answers/seg_10_english_answer.mp3",
+        "language": "English",
+        "text": "Thank you. Can I submit the application online? Once the account is opened, will mobile banking be available for checking transactions and transferring money?"
+      }
+    },
+    {
+      "number": 11,
+      "speaker": "Bank Officer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_11_english_question.mp3",
+        "language": "English",
+        "text": "Yes, you can access mobile and internet banking after activation. We will send you the account details and instructions once the account-opening process is completed."
+      },
+      "answer": {
+        "file": "answers/seg_11_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "അതെ അക്കൗണ്ട് സജീവമാക്കിയ ശേഷം നിങ്ങൾക്ക് മൊബൈൽ ബാങ്കിങ്ങും ഇന്റർനെറ്റ് ബാങ്കിങ്ങും ഉപയോഗിക്കാൻ കഴിയും. അക്കൗണ്ട് തുടങ്ങുന്ന നടപടികൾ പൂർത്തിയായിക്കഴിഞ്ഞാൽ ഞങ്ങൾ നിങ്ങൾക്ക് അക്കൗണ്ട് വിവരങ്ങളും നിർദേശങ്ങളും അയച്ചുതരാം."
+      }
+    },
+    {
+      "number": 12,
+      "speaker": "Customer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_12_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "വളരെ നന്ദി. ആവശ്യമായ രേഖകൾ സമർപ്പിച്ച് ഞാൻ അപേക്ഷാ നടപടികൾ പൂർത്തിയാക്കാം. അക്കൗണ്ട് സജീവമാകുമ്പോൾ സ്ഥിരീകരണ സന്ദേശം ലഭിക്കുമെന്ന് പ്രതീക്ഷിക്കുന്നു."
+      },
+      "answer": {
+        "file": "answers/seg_12_english_answer.mp3",
+        "language": "English",
+        "text": "Thank you very much. I will submit the required documents and complete the application process. I look forward to receiving a confirmation message once the account is activated."
+      }
+    }
+  ],
+  "source_url": "https://chatgpt.com/s/t_6b186004d7ac819194a2d87f7e7d49c3",
+  "source_dialogue": 1
+}

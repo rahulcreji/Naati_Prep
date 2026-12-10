@@ -1,0 +1,170 @@
+{
+  "source_pdf": "t_6b192aaa4ec0819189b4695d92026ff0.chatgpt",
+  "context": "Dr Smith, a medical practitioner, is speaking with a patient seeking treatment after a fall.",
+  "speakers": [
+    {
+      "name": "Dr Smith",
+      "language": "english",
+      "gender": "male"
+    },
+    {
+      "name": "Patient",
+      "language": "malayalam",
+      "gender": "male"
+    }
+  ],
+  "segments": [
+    {
+      "number": 1,
+      "speaker": "Dr Smith",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_1_english_question.mp3",
+        "language": "English",
+        "text": "Hello, I'm Dr Smith. What brings you in today? Are you experiencing any pain or discomfort following an injury?"
+      },
+      "answer": {
+        "file": "answers/seg_1_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "നമസ്കാരം ഞാൻ ഡോക്ടർ സ്മിത്താണ്. എന്താണ് ഇന്ന് വരാൻ കാരണം? പരിക്കിനെത്തുടർന്ന് എന്തെങ്കിലും വേദനയോ അസ്വസ്ഥതയോ അനുഭവപ്പെടുന്നുണ്ടോ?"
+      }
+    },
+    {
+      "number": 2,
+      "speaker": "Patient",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_2_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "ഞാൻ അടുത്തിടെ വീണിരുന്നു. അതിനുശേഷം കാലിൽ വേദനയും വീക്കവും അനുഭവപ്പെടുന്നുണ്ട്. ഇതിന്റെ ഗൗരവം അറിയാൻ പരിശോധനയ്ക്ക് വന്നതാണ്."
+      },
+      "answer": {
+        "file": "answers/seg_2_english_answer.mp3",
+        "language": "English",
+        "text": "I had a fall recently. Since then, I have been experiencing pain and swelling in my leg. I have come for a check-up to find out how serious it is."
+      }
+    },
+    {
+      "number": 3,
+      "speaker": "Dr Smith",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_3_english_question.mp3",
+        "language": "English",
+        "text": "Have you had an X-ray? We need to check whether there is any damage to the bone or a possible fracture."
+      },
+      "answer": {
+        "file": "answers/seg_3_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "നിങ്ങൾ എക്സ്-റേ എടുത്തിട്ടുണ്ടോ? എല്ലിന് എന്തെങ്കിലും കേടുപാടുകളോ ഒടിവോ ഉണ്ടോ എന്ന് പരിശോധിക്കേണ്ടതുണ്ട്."
+      }
+    },
+    {
+      "number": 4,
+      "speaker": "Patient",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_4_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "അതെ എക്സ്-റേ എടുത്തിരുന്നു. എല്ലിന് ഒടിവില്ലെന്നാണ് അറിയിച്ചത്. എന്നാൽ കാലിൽ ഇപ്പോഴും വീക്കവും വേദനയും തുടരുന്നുണ്ട്."
+      },
+      "answer": {
+        "file": "answers/seg_4_english_answer.mp3",
+        "language": "English",
+        "text": "Yes, I had an X-ray taken. I was told that there was no bone fracture. However, the swelling and pain in my leg still continue."
+      }
+    },
+    {
+      "number": 5,
+      "speaker": "Dr Smith",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_5_english_question.mp3",
+        "language": "English",
+        "text": "It may be a sprain or soft tissue injury. Physiotherapy could help reduce the swelling and improve your recovery."
+      },
+      "answer": {
+        "file": "answers/seg_5_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "ഇത് ഉളുക്കോ മൃദുകലകൾക്കേറ്റ പരിക്കോ ആയിരിക്കാം. വീക്കം കുറയ്ക്കാനും വേഗത്തിൽ സുഖം പ്രാപിക്കാനും ഭൗതികചികിത്സ സഹായിച്ചേക്കാം."
+      }
+    },
+    {
+      "number": 6,
+      "speaker": "Patient",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_6_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "ഭൗതികചികിത്സ എനിക്ക് കൂടുതൽ പ്രയോജനകരമാകുമെന്ന് ഞാൻ കരുതുന്നു. എന്നാൽ ദിവസവും ചികിത്സയ്ക്കായി യാത്ര ചെയ്യുന്നത് എനിക്ക് ബുദ്ധിമുട്ടായിരിക്കും."
+      },
+      "answer": {
+        "file": "answers/seg_6_english_answer.mp3",
+        "language": "English",
+        "text": "I think physiotherapy would be more beneficial for me. However, travelling every day for treatment would be difficult for me."
+      }
+    },
+    {
+      "number": 7,
+      "speaker": "Dr Smith",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_7_english_question.mp3",
+        "language": "English",
+        "text": "Regular physiotherapy sessions, along with appropriate exercises and massage, may help improve your recovery and physical movement."
+      },
+      "answer": {
+        "file": "answers/seg_7_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "കൃത്യമായ ഭൗതികചികിത്സയോടൊപ്പം അനുയോജ്യമായ വ്യായാമങ്ങളും തിരുമ്മലും നിങ്ങളുടെ രോഗമുക്തിയും ശാരീരിക ചലനശേഷിയും മെച്ചപ്പെടുത്താൻ സഹായിച്ചേക്കാം."
+      }
+    },
+    {
+      "number": 8,
+      "speaker": "Patient",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_8_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "ചികിത്സാച്ചെലവിനെക്കുറിച്ചും എനിക്ക് ആശങ്കയുണ്ട്. നിലവിൽ ഞാൻ ജോലി ചെയ്യുന്നില്ല. അതിനാൽ ചികിത്സയ്ക്കായി പണം കണ്ടെത്തുന്നത് ബുദ്ധിമുട്ടായിരിക്കും."
+      },
+      "answer": {
+        "file": "answers/seg_8_english_answer.mp3",
+        "language": "English",
+        "text": "I am also concerned about the cost of treatment. Currently I am not working, so finding money for the treatment will be difficult."
+      }
+    },
+    {
+      "number": 9,
+      "speaker": "Dr Smith",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_9_english_question.mp3",
+        "language": "English",
+        "text": "I understand your concern. We can check whether Medicare covers any of the physiotherapy expenses and discuss the available options."
+      },
+      "answer": {
+        "file": "answers/seg_9_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "നിങ്ങളുടെ ആശങ്ക എനിക്ക് മനസ്സിലാകും. ഭൗതികചികിത്സാ ചെലവുകൾക്ക് മെഡികെയർ പരിരക്ഷ ലഭിക്കുമോ എന്ന് പരിശോധിക്കുകയും ലഭ്യമായ മാർഗങ്ങളെക്കുറിച്ച് ചർച്ച ചെയ്യുകയും ചെയ്യാം."
+      }
+    },
+    {
+      "number": 10,
+      "speaker": "Patient",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_10_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "അത് വളരെ സഹായകരമായിരിക്കും. എന്റെ കുടുംബവും ഈ ചികിത്സയെക്കുറിച്ച് അന്വേഷിക്കുന്നുണ്ട്. എത്രയും വേഗം സുഖം പ്രാപിക്കാനാണ് ഞാൻ ആഗ്രഹിക്കുന്നത്."
+      },
+      "answer": {
+        "file": "answers/seg_10_english_answer.mp3",
+        "language": "English",
+        "text": "That would be very helpful. My family is also inquiring about this treatment. I want to recover as soon as possible."
+      }
+    }
+  ],
+  "source_url": "https://chatgpt.com/s/t_6b192aaa4ec0819189b4695d92026ff0",
+  "source_dialogue": 1
+}

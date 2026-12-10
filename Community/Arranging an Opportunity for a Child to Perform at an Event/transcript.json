@@ -1,0 +1,170 @@
+{
+  "source_pdf": "t_6b191c941b548191b78d92ef5aa43331.chatgpt",
+  "context": "English speaker: Local event organiser. Malayalam speaker: Parent enquiring about an opportunity for their son to perform.",
+  "speakers": [
+    {
+      "name": "Local event organiser",
+      "language": "english",
+      "gender": "male"
+    },
+    {
+      "name": "Parent",
+      "language": "malayalam",
+      "gender": "male"
+    }
+  ],
+  "segments": [
+    {
+      "number": 1,
+      "speaker": "Local event organiser",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_1_english_question.mp3",
+        "language": "English",
+        "text": "Good morning. How can I help you? Are you enquiring about the upcoming community event?"
+      },
+      "answer": {
+        "file": "answers/seg_1_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "സുപ്രഭാതം. ഞാൻ നിങ്ങളെ എങ്ങനെയാണ് സഹായിക്കേണ്ടത്? വരാനിരിക്കുന്ന സാമൂഹിക പരിപാടിയെക്കുറിച്ചാണോ നിങ്ങൾ അന്വേഷിക്കുന്നത്?"
+      }
+    },
+    {
+      "number": 2,
+      "speaker": "Parent",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_2_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "അതെ. എന്റെ മകന് സംഗീതത്തിലും നൃത്തത്തിലും വളരെയധികം താൽപര്യമുണ്ട്. അടുത്തിടെയായി അവൻ കൂടുതൽ പരിശീലനങ്ങളിൽ പങ്കെടുക്കുന്നുണ്ട്. ഒരു പരിപാടിയുടെ വേദിയിൽ അവതരിപ്പിക്കാൻ അവന് അവസരം ലഭിക്കുമോ എന്നറിയാനാണ് ഞാൻ വന്നത്."
+      },
+      "answer": {
+        "file": "answers/seg_2_english_answer.mp3",
+        "language": "English",
+        "text": "Yes. My son is very interested in music and dance. Recently, he has been attending more training sessions. I have come to find out if he can get an opportunity to perform on stage at an event."
+      }
+    },
+    {
+      "number": 3,
+      "speaker": "Local event organiser",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_3_english_question.mp3",
+        "language": "English",
+        "text": "That's interesting. We are organising a local event, and we are looking for talented children who can perform in music and dance shows."
+      },
+      "answer": {
+        "file": "answers/seg_3_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "അത് കൊള്ളാമല്ലോ. ഞങ്ങൾ ഒരു പ്രാദേശിക പരിപാടി സംഘടിപ്പിക്കുന്നുണ്ട്. സംഗീത-നൃത്ത പരിപാടികളിൽ അവതരിപ്പിക്കാൻ കഴിവുള്ള കുട്ടികളെയാണ് ഞങ്ങൾ അന്വേഷിക്കുന്നത്."
+      }
+    },
+    {
+      "number": 4,
+      "speaker": "Parent",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_4_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "അവന് പാടാനും നൃത്തം ചെയ്യാനും വളരെ ഇഷ്ടമാണ്. എന്നാൽ വേദിയിൽ കയറി അവതരിപ്പിക്കുന്നത് അത്ര എളുപ്പമല്ലെന്ന് എനിക്ക് തോന്നുന്നു. ഇതിനെക്കുറിച്ച് കൂടുതൽ വിവരങ്ങൾ പറഞ്ഞുതരാമോ?"
+      },
+      "answer": {
+        "file": "answers/seg_4_english_answer.mp3",
+        "language": "English",
+        "text": "He loves singing and dancing. However, I feel that performing on stage is not that easy. Could you give me more information about this?"
+      }
+    },
+    {
+      "number": 5,
+      "speaker": "Local event organiser",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_5_english_question.mp3",
+        "language": "English",
+        "text": "It's a good opportunity for him. Participating in such events will help him gain experience and confidence. We also welcome children with different talents."
+      },
+      "answer": {
+        "file": "answers/seg_5_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "ഇത് അവന് നല്ലൊരു അവസരമാണ്. ഇത്തരം പരിപാടികളിൽ പങ്കെടുക്കുന്നത് അവന് അനുഭവസമ്പത്തും ആത്മവിശ്വാസവും നേടാൻ സഹായിക്കും. വ്യത്യസ്ത കഴിവുകളുള്ള കുട്ടികളെയും ഞങ്ങൾ സ്വാഗതം ചെയ്യുന്നു."
+      }
+    },
+    {
+      "number": 6,
+      "speaker": "Parent",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_6_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "അത് വളരെ നല്ലതാണ്. അവൻ കഴിവുള്ള ഒരു കലാകാരനാണ്. വളരെ നന്നായി പാടുകയും നൃത്തം ചെയ്യുകയും ചെയ്യും. എന്നാൽ ഇതുവരെ വലിയ വേദികളിൽ അവതരിപ്പിക്കാൻ അവന് അധികം അവസരങ്ങൾ ലഭിച്ചിട്ടില്ല."
+      },
+      "answer": {
+        "file": "answers/seg_6_english_answer.mp3",
+        "language": "English",
+        "text": "That's very good. He is a talented performer. He sings and dances very well. However, he hasn't had many opportunities to perform on big stages so far."
+      }
+    },
+    {
+      "number": 7,
+      "speaker": "Local event organiser",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_7_english_question.mp3",
+        "language": "English",
+        "text": "I understand. This event could be a suitable opportunity for him. We can discuss his performance and consider including him in the programme."
+      },
+      "answer": {
+        "file": "answers/seg_7_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "എനിക്ക് മനസ്സിലായി. ഈ പരിപാടി അവന് അനുയോജ്യമായ ഒരു അവസരമായിരിക്കാം. അവന്റെ അവതരണത്തെക്കുറിച്ച് ചർച്ച ചെയ്ത് അവനെ പരിപാടിയിൽ ഉൾപ്പെടുത്തുന്നത് നമുക്ക് പരിഗണിക്കാം."
+      }
+    },
+    {
+      "number": 8,
+      "speaker": "Parent",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_8_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "അവന് ഈ അവസരം ലഭിക്കുന്നത് സന്തോഷകരമായിരിക്കും. എന്നാൽ ആദ്യം അവനോട് സംസാരിച്ച് അവന്റെ അഭിപ്രായം അറിയാൻ ഞാൻ ആഗ്രഹിക്കുന്നു."
+      },
+      "answer": {
+        "file": "answers/seg_8_english_answer.mp3",
+        "language": "English",
+        "text": "He would be happy to have this opportunity. However, I would like to speak to him first and know his opinion."
+      }
+    },
+    {
+      "number": 9,
+      "speaker": "Local event organiser",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_9_english_question.mp3",
+        "language": "English",
+        "text": "Of course. Please discuss it with him and let us know. We can arrange a meeting to discuss further details."
+      },
+      "answer": {
+        "file": "answers/seg_9_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "തീർച്ചയായും. ദയവായി അവനോട് സംസാരിച്ച് ഞങ്ങളെ അറിയിക്കൂ. കൂടുതൽ വിവരങ്ങൾ ചർച്ച ചെയ്യുന്നതിനായി നമുക്ക് ഒരു കൂടിക്കാഴ്ച ക്രമീകരിക്കാം."
+      }
+    },
+    {
+      "number": 10,
+      "speaker": "Parent",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_10_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "ശരി ഞാൻ അവനോട് സംസാരിക്കാം. ഈ അവസരത്തെക്കുറിച്ച് അറിയിച്ചതിന് നന്ദി. അടുത്ത ദിവസങ്ങളിൽ നമുക്ക് വീണ്ടും കാണാം."
+      },
+      "answer": {
+        "file": "answers/seg_10_english_answer.mp3",
+        "language": "English",
+        "text": "All right, I will speak to him. Thank you for informing me about this opportunity. We can meet again in the coming days."
+      }
+    }
+  ],
+  "source_url": "https://chatgpt.com/s/t_6b191c941b548191b78d92ef5aa43331",
+  "source_dialogue": 1
+}

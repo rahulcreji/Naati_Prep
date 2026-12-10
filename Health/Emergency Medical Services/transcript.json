@@ -1,0 +1,200 @@
+{
+  "source_pdf": "t_6b193527f1d88191bcf63f8f351a738c.chatgpt",
+  "context": "A customer contacts an insurance representative to enquire about emergency medical services covered under an existing insurance policy, including family coverage and additional charges.",
+  "speakers": [
+    {
+      "name": "Insurance Representative",
+      "language": "english",
+      "gender": "male"
+    },
+    {
+      "name": "Customer",
+      "language": "malayalam",
+      "gender": "male"
+    }
+  ],
+  "segments": [
+    {
+      "number": 1,
+      "speaker": "Insurance Representative",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_1_english_question.mp3",
+        "language": "English",
+        "text": "Good morning. Thank you for contacting our insurance service. How can I assist you today?"
+      },
+      "answer": {
+        "file": "answers/seg_1_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "സുപ്രഭാതം. ഞങ്ങളുടെ ഭീമാ സേവനവുമായി ബന്ധപ്പെട്ടതിന് നന്ദി. ഇന്ന് ഞാൻ നിങ്ങളെ എങ്ങനെയാണ് സഹായിക്കേണ്ടത്?"
+      }
+    },
+    {
+      "number": 2,
+      "speaker": "Customer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_2_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "സുപ്രഭാതം. എന്റെ നിലവിലുള്ള ഭീമാ പദ്ധതിയെക്കുറിച്ച് ചില കാര്യങ്ങൾ അറിയാനാണ് വിളിച്ചത്. അടിയന്തര ചികിത്സാ സേവനങ്ങൾ ഇതിൽ ഉൾപ്പെടുന്നുണ്ടോ എന്ന് അറിയാൻ ഞാൻ ആഗ്രഹിക്കുന്നു."
+      },
+      "answer": {
+        "file": "answers/seg_2_english_answer.mp3",
+        "language": "English",
+        "text": "Good morning. I am calling to enquire about a few things regarding my existing insurance plan. I would like to know whether emergency medical services are covered under it."
+      }
+    },
+    {
+      "number": 3,
+      "speaker": "Insurance Representative",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_3_english_question.mp3",
+        "language": "English",
+        "text": "Yes, emergency medical services are included in your current policy. However, additional charges may apply depending on the type of service required."
+      },
+      "answer": {
+        "file": "answers/seg_3_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "അതെ, നിങ്ങളുടെ നിലവിലുള്ള ഭീമാ പദ്ധതിയിൽ അടിയന്തര ചികിത്സാ സേവനങ്ങൾ ഉൾപ്പെടുന്നുണ്ട്. എന്നാൽ ആവശ്യമായ സേവനത്തിന്റെ തരമനുസരിച്ച് അധിക നിരക്കുകൾ ബാധകമായേക്കാം."
+      }
+    },
+    {
+      "number": 4,
+      "speaker": "Customer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_4_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "അങ്ങനെയാണെങ്കിൽ ഈ സേവനങ്ങൾ എന്റെ കുടുംബാംഗങ്ങൾക്കുള്ള ഭീമാ പരിരക്ഷയിലും ഉൾപ്പെടുമോ എന്ന് അറിയാൻ ഞാൻ ആഗ്രഹിക്കുന്നു. അതിനായി പ്രത്യേകം പണം നൽകേണ്ടതുണ്ടോ?"
+      },
+      "answer": {
+        "file": "answers/seg_4_english_answer.mp3",
+        "language": "English",
+        "text": "In that case, I would like to know whether these services are also covered under the insurance plan for my family members. Do I need to pay extra for that?"
+      }
+    },
+    {
+      "number": 5,
+      "speaker": "Insurance Representative",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_5_english_question.mp3",
+        "language": "English",
+        "text": "I can check the details of your family insurance plan as well. The coverage and any additional charges will depend on the conditions of the policy."
+      },
+      "answer": {
+        "file": "answers/seg_5_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "നിങ്ങളുടെ കുടുംബ ഭീമാ പദ്ധതിയുടെ വിവരങ്ങളും ഞാൻ പരിശോധിക്കാം. പരിരക്ഷയും അധിക നിരക്കുകളും ഭീമാ പദ്ധതിയുടെ വ്യവസ്ഥകളെ ആശ്രയിച്ചിരിക്കും."
+      }
+    },
+    {
+      "number": 6,
+      "speaker": "Customer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_6_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "ശരി. എന്റെ കുടുംബാംഗങ്ങൾക്കുള്ള പരിരക്ഷയെക്കുറിച്ചുള്ള വിവരങ്ങൾ കൂടി പരിശോധിച്ച് നൽകാമോ? എല്ലാ കാര്യങ്ങളിലും വ്യക്തത ലഭിക്കണമെന്ന് ഞാൻ ആഗ്രഹിക്കുന്നു."
+      },
+      "answer": {
+        "file": "answers/seg_6_english_answer.mp3",
+        "language": "English",
+        "text": "Alright. Could you also check and provide the details about the coverage for my family members? I would like to get clarity on all matters."
+      }
+    },
+    {
+      "number": 7,
+      "speaker": "Insurance Representative",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_7_english_question.mp3",
+        "language": "English",
+        "text": "Certainly. I will check the relevant details and explain which services are covered under your existing policy and your family plan."
+      },
+      "answer": {
+        "file": "answers/seg_7_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "തീർച്ചയായും. ബന്ധപ്പെട്ട വിവരങ്ങൾ പരിശോധിച്ച് നിങ്ങളുടെ നിലവിലുള്ള ഭീമാ പദ്ധതിയിലും കുടുംബ പദ്ധതിയിലും ഏതൊക്കെ സേവനങ്ങളാണ് ഉൾപ്പെടുന്നതെന്ന് ഞാൻ വിശദീകരിക്കാം."
+      }
+    },
+    {
+      "number": 8,
+      "speaker": "Customer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_8_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "നന്ദി. ഈ പദ്ധതികളുമായി ബന്ധപ്പെട്ട അധിക നിരക്കുകൾ ഉണ്ടെങ്കിൽ അവയെക്കുറിച്ചും വിശദമായി അറിയിക്കണം. അതിനുശേഷം മാത്രമേ എനിക്ക് ഒരു തീരുമാനമെടുക്കാൻ കഴിയൂ."
+      },
+      "answer": {
+        "file": "answers/seg_8_english_answer.mp3",
+        "language": "English",
+        "text": "Thank you. If there are any additional charges associated with these plans, please explain them in detail as well. Only after that can I make a decision."
+      }
+    },
+    {
+      "number": 9,
+      "speaker": "Insurance Representative",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_9_english_question.mp3",
+        "language": "English",
+        "text": "Of course. I will provide you with the complete policy information, including the coverage details, conditions and any applicable additional charges."
+      },
+      "answer": {
+        "file": "answers/seg_9_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "തീർച്ചയായും. പരിരക്ഷയുടെ വിവരങ്ങളും വ്യവസ്ഥകളും ബാധകമായ അധിക നിരക്കുകളും ഉൾപ്പെടെയുള്ള ഭീമാ പദ്ധതിയുടെ പൂർണ്ണ വിവരങ്ങൾ ഞാൻ നിങ്ങൾക്ക് നൽകാം."
+      }
+    },
+    {
+      "number": 10,
+      "speaker": "Customer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_10_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "ഇതിനായി ആവശ്യമായ രേഖകൾ ഏതൊക്കെയാണ്? എല്ലാ രേഖകളും വിവരങ്ങളും ഒരുമിച്ച് ലഭിച്ചാൽ എനിക്ക് അവ പരിശോധിക്കാൻ എളുപ്പമായിരിക്കും."
+      },
+      "answer": {
+        "file": "answers/seg_10_english_answer.mp3",
+        "language": "English",
+        "text": "Which documents are required for this? It would be easier for me to review them if I receive all the documents and information together."
+      }
+    },
+    {
+      "number": 11,
+      "speaker": "Insurance Representative",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_11_english_question.mp3",
+        "language": "English",
+        "text": "All the relevant documents and details will be provided to you. Please review them carefully and check the policy conditions before making your decision."
+      },
+      "answer": {
+        "file": "answers/seg_11_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "ബന്ധപ്പെട്ട എല്ലാ രേഖകളും വിവരങ്ങളും നിങ്ങൾക്ക് നൽകുന്നതാണ്. തീരുമാനമെടുക്കുന്നതിന് മുൻപ് അവ ശ്രദ്ധാപൂർവം വായിച്ച് ഭീമാ പദ്ധതിയുടെ വ്യവസ്ഥകൾ പരിശോധിക്കുക."
+      }
+    },
+    {
+      "number": 12,
+      "speaker": "Customer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_12_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "ശരി. വളരെ നന്ദി. രേഖകൾ ലഭിച്ച ശേഷം എല്ലാ വിവരങ്ങളും പരിശോധിച്ച് ഞാൻ തീരുമാനമെടുക്കാം. എന്തെങ്കിലും സംശയങ്ങളുണ്ടെങ്കിൽ ഞാൻ നിങ്ങളുമായി വീണ്ടും ബന്ധപ്പെടാം."
+      },
+      "answer": {
+        "file": "answers/seg_12_english_answer.mp3",
+        "language": "English",
+        "text": "Alright. Thank you very much. Once I receive the documents, I will review all the information and make a decision. I will contact you again if I have any questions."
+      }
+    }
+  ],
+  "source_url": "https://chatgpt.com/s/t_6b193527f1d88191bcf63f8f351a738c",
+  "source_dialogue": 1
+}

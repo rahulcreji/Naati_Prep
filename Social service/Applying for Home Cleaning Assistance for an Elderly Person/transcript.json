@@ -1,0 +1,200 @@
+{
+  "source_pdf": "t_6b185cbe8b4881918cf5ab22878ea3ef.chatgpt",
+  "context": "A person contacts a home and community care service to arrange domestic assistance for an elderly family member who has difficulty maintaining the house due to age and health concerns.",
+  "speakers": [
+    {
+      "name": "Service Provider",
+      "language": "english",
+      "gender": "male"
+    },
+    {
+      "name": "Client",
+      "language": "malayalam",
+      "gender": "male"
+    }
+  ],
+  "segments": [
+    {
+      "number": 1,
+      "speaker": "Service Provider",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_1_english_question.mp3",
+        "language": "English",
+        "text": "Good morning. You've contacted our home and community support service. How can I help you today? Are you looking for assistance with household activities?"
+      },
+      "answer": {
+        "file": "answers/seg_1_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "സുപ്രഭാതം. നിങ്ങൾ ബന്ധപ്പെട്ടിരിക്കുന്നത് ഞങ്ങളുടെ ഗാർഹിക സമൂഹ പിന്തുണാ സേവനവുമായാണ്. ഇന്ന് ഞാൻ നിങ്ങളെ എങ്ങനെയാണ് സഹായിക്കേണ്ടത്? വീട്ടുജോലികൾക്കുള്ള സഹായമാണോ അന്വേഷിക്കുന്നത്?"
+      }
+    },
+    {
+      "number": 2,
+      "speaker": "Client",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_2_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "അതെ. ഞാൻ പ്രായമായ ഒരു കുടുംബാംഗത്തെ വീട്ടിൽ പരിചരിക്കുന്നുണ്ട്. അദ്ദേഹത്തിന് വീട്ടുജോലികൾ സ്വയം ചെയ്യാൻ ബുദ്ധിമുട്ടുള്ളതിനാൽ ഗാർഹിക സഹായ സേവനത്തിനായി അപേക്ഷിക്കാൻ ഞാൻ ആഗ്രഹിക്കുന്നു."
+      },
+      "answer": {
+        "file": "answers/seg_2_english_answer.mp3",
+        "language": "English",
+        "text": "Yes. I am caring for an elderly family member at home. Since he has difficulty doing household chores on his own, I would like to apply for domestic assistance."
+      }
+    },
+    {
+      "number": 3,
+      "speaker": "Service Provider",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_3_english_question.mp3",
+        "language": "English",
+        "text": "Certainly. We provide support with general cleaning, kitchen and bathroom maintenance, vacuuming and some outdoor household activities. Could you explain what assistance is needed?"
+      },
+      "answer": {
+        "file": "answers/seg_3_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "തീർച്ചയായും. പൊതുവായ വൃത്തിയാക്കൽ, അടുക്കളയുടെയും കുളിമുറിയുടെയും പരിപാലനം, വാക്വം ക്ലീനർ ഉപയോഗിച്ചുള്ള വൃത്തിയാക്കൽ, വീടിന് പുറത്തുള്ള ചില ജോലികൾ എന്നിവയ്ക്ക് ഞങ്ങൾ സഹായം നൽകുന്നുണ്ട്. നിങ്ങൾക്ക് എന്തൊക്കെ സഹായങ്ങളാണ് ആവശ്യമെന്ന് വിശദീകരിക്കാമോ?"
+      }
+    },
+    {
+      "number": 4,
+      "speaker": "Client",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_4_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "പ്രധാനമായും അടുക്കളയും കുളിമുറിയും വൃത്തിയാക്കുന്നതിനാണ് സഹായം വേണ്ടത്. കൂടാതെ തറ വൃത്തിയാക്കാനും മുറികളിലെ പൊടിയും അഴുക്കും നീക്കം ചെയ്യാനും ഒരാളുടെ സഹായം ആവശ്യമുണ്ട്."
+      },
+      "answer": {
+        "file": "answers/seg_4_english_answer.mp3",
+        "language": "English",
+        "text": "Mainly, we need help with cleaning the kitchen and the bathroom. In addition, we need someone's help to clean the floors and remove dust and dirt from the rooms."
+      }
+    },
+    {
+      "number": 5,
+      "speaker": "Service Provider",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_5_english_question.mp3",
+        "language": "English",
+        "text": "That's understandable. We can arrange a support worker to visit the house. Before that, I'd like to ask whether the elderly person has any medical conditions."
+      },
+      "answer": {
+        "file": "answers/seg_5_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "അത് മനസ്സിലാക്കാവുന്നതേയുള്ളൂ. വീട്ടിൽ വന്ന് സഹായിക്കാൻ ഒരു ജീവനക്കാരനെ ഞങ്ങൾക്ക് ക്രമീകരിക്കാൻ കഴിയും. അതിനുമുമ്പ് ആ പ്രായമായ വ്യക്തിക്ക് എന്തെങ്കിലും ആരോഗ്യപ്രശ്നങ്ങൾ ഉണ്ടോയെന്ന് ചോദിക്കാൻ ഞാൻ ആഗ്രഹിക്കുന്നു."
+      }
+    },
+    {
+      "number": 6,
+      "speaker": "Client",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_6_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "അദ്ദേഹത്തിന് ശ്വാസംമുട്ടുണ്ട്. അതിനാൽ പൊടിയും ശക്തമായ രാസവസ്തുക്കളുടെ ഗന്ധവും ശ്വാസതടസ്സം ഉണ്ടാക്കാറുണ്ട്. വൃത്തിയാക്കുമ്പോൾ ഇത്തരം കാര്യങ്ങളിൽ പ്രത്യേകം ശ്രദ്ധിക്കണം."
+      },
+      "answer": {
+        "file": "answers/seg_6_english_answer.mp3",
+        "language": "English",
+        "text": "He has asthma. Therefore, dust and strong chemical smells can cause breathing difficulties. Special attention must be paid to these matters while cleaning."
+      }
+    },
+    {
+      "number": 7,
+      "speaker": "Service Provider",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_7_english_question.mp3",
+        "language": "English",
+        "text": "Thank you for informing me. I'll include these health concerns in the application. Our staff can use suitable cleaning products and follow the necessary precautions."
+      },
+      "answer": {
+        "file": "answers/seg_7_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "എന്നെ അറിയിച്ചതിന് നന്ദി. ഈ ആരോഗ്യപ്രശ്നങ്ങൾ ഞാൻ അപേക്ഷയിൽ ഉൾപ്പെടുത്താം. അനുയോജ്യമായ ശുചീകരണ ഉൽപന്നങ്ങൾ ഉപയോഗിക്കാനും ആവശ്യമായ മുൻകരുതലുകൾ സ്വീകരിക്കാനും ഞങ്ങളുടെ ജീവനക്കാർക്ക് കഴിയും."
+      }
+    },
+    {
+      "number": 8,
+      "speaker": "Client",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_8_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "അത് വളരെ നല്ലതാണ്. തോട്ടത്തിലെ ചെറിയ ജോലികൾക്കും സഹായം ലഭിക്കുമോ? ചെടികൾക്ക് വെള്ളമൊഴിക്കാനും പരിസരം വൃത്തിയായി സൂക്ഷിക്കാനും അദ്ദേഹം ഇപ്പോൾ ബുദ്ധിമുട്ടുന്നുണ്ട്."
+      },
+      "answer": {
+        "file": "answers/seg_8_english_answer.mp3",
+        "language": "English",
+        "text": "That is very good. Is assistance also available for small gardening tasks? Currently, he struggles to water the plants and keep the surroundings clean."
+      }
+    },
+    {
+      "number": 9,
+      "speaker": "Service Provider",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_9_english_question.mp3",
+        "language": "English",
+        "text": "We may be able to include basic gardening assistance, depending on the service plan and eligibility. I'll record your request for the assessment team to review."
+      },
+      "answer": {
+        "file": "answers/seg_9_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "സേവനപദ്ധതിയും യോഗ്യതയും അനുസരിച്ച് അടിസ്ഥാനപരമായ തോട്ടപരിപാലന സഹായം ഉൾപ്പെടുത്താൻ ഞങ്ങൾക്ക് കഴിഞ്ഞേക്കും. വിലയിരുത്തൽ സംഘം പരിശോധിക്കുന്നതിനായി നിങ്ങളുടെ ആവശ്യം ഞാൻ രേഖപ്പെടുത്താം."
+      }
+    },
+    {
+      "number": 10,
+      "speaker": "Client",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_10_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "നന്ദി. ഈ സേവനത്തിന് എന്തെങ്കിലും നിരക്ക് നൽകേണ്ടതുണ്ടോ? കൂടാതെ വൃത്തിയാക്കുന്നതിനുള്ള ഉപകരണങ്ങളും വാക്വം ക്ലീനറും ഞങ്ങൾ തന്നെ ഒരുക്കണമോ?"
+      },
+      "answer": {
+        "file": "answers/seg_10_english_answer.mp3",
+        "language": "English",
+        "text": "Thank you. Do we need to pay any fee for this service? Also, do we have to provide the cleaning equipment and vacuum cleaner ourselves?"
+      }
+    },
+    {
+      "number": 11,
+      "speaker": "Service Provider",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_11_english_question.mp3",
+        "language": "English",
+        "text": "The cost depends on your eligibility and the support arrangement. We can discuss the charges after assessing your circumstances. Our team will also explain the equipment requirements."
+      },
+      "answer": {
+        "file": "answers/seg_11_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "ഇതിന്റെ ചെലവ് നിങ്ങളുടെ യോഗ്യതയെയും സഹായ ക്രമീകരണത്തെയും ആശ്രയിച്ചിരിക്കും. നിങ്ങളുടെ സാഹചര്യങ്ങൾ വിലയിരുത്തിയ ശേഷം നമുക്ക് നിരക്കുകളെക്കുറിച്ച് ചർച്ച ചെയ്യാം. ഉപകരണങ്ങളുടെ ആവശ്യകതകളെക്കുറിച്ച് ഞങ്ങളുടെ സംഘം വിശദീകരിക്കുകയും ചെയ്യും."
+      }
+    },
+    {
+      "number": 12,
+      "speaker": "Client",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_12_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "ശരി. ആവശ്യമായ വിവരങ്ങളും രേഖകളും നൽകാൻ ഞാൻ തയ്യാറാണ്. അപേക്ഷയുടെ തുടർനടപടികൾ എന്തൊക്കെയാണെന്നും സേവനം ആരംഭിക്കാൻ എത്ര സമയമെടുക്കുമെന്നും അറിയിക്കാമോ?"
+      },
+      "answer": {
+        "file": "answers/seg_12_english_answer.mp3",
+        "language": "English",
+        "text": "Alright. I am ready to provide the necessary information and documents. Could you let me know what the next steps of the application are and how long it will take to start the service?"
+      }
+    }
+  ],
+  "source_url": "https://chatgpt.com/s/t_6b185cbe8b4881918cf5ab22878ea3ef",
+  "source_dialogue": 1
+}

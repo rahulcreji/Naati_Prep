@@ -1,0 +1,170 @@
+{
+  "source_pdf": "t_6b191e51705c819195f7565765b27992.chatgpt",
+  "context": "A small business owner talks to a tax adviser about business expenses and tax relief options.",
+  "speakers": [
+    {
+      "name": "Tax adviser",
+      "language": "english",
+      "gender": "male"
+    },
+    {
+      "name": "Small business owner",
+      "language": "malayalam",
+      "gender": "male"
+    }
+  ],
+  "segments": [
+    {
+      "number": 1,
+      "speaker": "Tax adviser",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_1_english_question.mp3",
+        "language": "English",
+        "text": "Good morning. How can I help you today? Are you here to discuss your business expenses or tax-related matters?"
+      },
+      "answer": {
+        "file": "answers/seg_1_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "സുപ്രഭാതം. ഇന്ന് ഞാൻ നിങ്ങളെ എങ്ങനെയാണ് സഹായിക്കേണ്ടത്? നിങ്ങളുടെ വ്യാപാരച്ചെലവുകളെക്കുറിച്ചോ നികുതിയുമായി ബന്ധപ്പെട്ട കാര്യങ്ങളെക്കുറിച്ചോ സംസാരിക്കാനാണോ നിങ്ങൾ വന്നിരിക്കുന്നത്?"
+      }
+    },
+    {
+      "number": 2,
+      "speaker": "Small business owner",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_2_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "എന്റെ മകൻ കഴിഞ്ഞ കുറച്ചു ദിവസങ്ങളായി വ്യാപാരകാര്യങ്ങളിൽ എന്നെ സഹായിക്കുന്നുണ്ട്. ഇതുമായി ബന്ധപ്പെട്ട ചെലവുകൾ എങ്ങനെ കണക്കാക്കാമെന്നും എന്തെങ്കിലും ഇളവുകൾ ലഭിക്കുമോ എന്നും അറിയാൻ ആഗ്രഹിക്കുന്നു."
+      },
+      "answer": {
+        "file": "answers/seg_2_english_answer.mp3",
+        "language": "English",
+        "text": "My son has been helping me with business matters for the past few days. I would like to know how to calculate related expenses and whether any concessions are available."
+      }
+    },
+    {
+      "number": 3,
+      "speaker": "Tax adviser",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_3_english_question.mp3",
+        "language": "English",
+        "text": "I understand. In that case, we need to look at your business expenses and the relevant records before determining what you can claim."
+      },
+      "answer": {
+        "file": "answers/seg_3_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "മനസ്സിലായി. അങ്ങനെയാണെങ്കിൽ നിങ്ങൾക്ക് എന്തൊക്കെ ഇളവുകൾക്ക് അർഹതയുണ്ടെന്ന് തീരുമാനിക്കുന്നതിന് മുൻപ് നിങ്ങളുടെ വ്യാപാരച്ചെലവുകളും ബന്ധപ്പെട്ട രേഖകളും നമ്മൾ പരിശോധിക്കേണ്ടതുണ്ട്."
+      }
+    },
+    {
+      "number": 4,
+      "speaker": "Small business owner",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_4_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "കഴിഞ്ഞ തവണയും ഞാൻ ഇതുമായി ബന്ധപ്പെട്ട ഇളവുകൾക്ക് അപേക്ഷിച്ചിരുന്നു. എന്നാൽ എല്ലാ ചെലവുകൾക്കും ഇളവ് ലഭിക്കുമോ എന്ന കാര്യത്തിൽ എനിക്ക് വ്യക്തതയില്ല."
+      },
+      "answer": {
+        "file": "answers/seg_4_english_answer.mp3",
+        "language": "English",
+        "text": "I applied for related concessions last time as well. However, I am not sure whether all expenses are eligible for concessions."
+      }
+    },
+    {
+      "number": 5,
+      "speaker": "Tax adviser",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_5_english_question.mp3",
+        "language": "English",
+        "text": "Not all expenses are necessarily eligible. We need to check your circumstances and the type of expenses involved."
+      },
+      "answer": {
+        "file": "answers/seg_5_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "എല്ലാ ചെലവുകൾക്കും ഇളവ് ലഭിക്കണമെന്നില്ല. നിങ്ങളുടെ സാഹചര്യങ്ങളും ഉൾപ്പെട്ടിരിക്കുന്ന ചെലവുകളുടെ തരവും നമ്മൾ പരിശോധിക്കേണ്ടതുണ്ട്."
+      }
+    },
+    {
+      "number": 6,
+      "speaker": "Small business owner",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_6_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "ചെറുകിട വ്യാപാരികൾക്ക് ലഭ്യമായ മറ്റ് സഹായങ്ങളെക്കുറിച്ചും അറിയാൻ ഞാൻ ആഗ്രഹിക്കുന്നു. അതിനായി പുതിയൊരു അപേക്ഷാ പത്രിക പൂരിപ്പിക്കേണ്ടതുണ്ടോ?"
+      },
+      "answer": {
+        "file": "answers/seg_6_english_answer.mp3",
+        "language": "English",
+        "text": "I would also like to know about other assistance available for small businesses. Do I need to fill out a new application form for that?"
+      }
+    },
+    {
+      "number": 7,
+      "speaker": "Tax adviser",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_7_english_question.mp3",
+        "language": "English",
+        "text": "There may be several options available. Let me check the relevant details and explain the application process to you."
+      },
+      "answer": {
+        "file": "answers/seg_7_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "നിരവധി മാർഗങ്ങൾ ലഭ്യമായേക്കാം. ബന്ധപ്പെട്ട വിവരങ്ങൾ പരിശോധിച്ച് അപേക്ഷാ നടപടിക്രമങ്ങൾ ഞാൻ നിങ്ങൾക്ക് വിശദീകരിച്ചുതരാം."
+      }
+    },
+    {
+      "number": 8,
+      "speaker": "Small business owner",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_8_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "ഇതിനായി ഒരു കൂടിക്കാഴ്ച ക്രമീകരിക്കാമോ? ബുധനാഴ്ചയോ വ്യാഴാഴ്ചയോ നിങ്ങൾക്ക് സൗകര്യമുണ്ടെങ്കിൽ എനിക്ക് വരാൻ കഴിയും."
+      },
+      "answer": {
+        "file": "answers/seg_8_english_answer.mp3",
+        "language": "English",
+        "text": "Can we arrange an appointment for this? I can come on Wednesday or Thursday if you are available."
+      }
+    },
+    {
+      "number": 9,
+      "speaker": "Tax adviser",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_9_english_question.mp3",
+        "language": "English",
+        "text": "Certainly. We can arrange a suitable appointment. Please bring the relevant business documents so that we can review your situation."
+      },
+      "answer": {
+        "file": "answers/seg_9_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "തീർച്ചയായും. അനുയോജ്യമായ ഒരു കൂടിക്കാഴ്ച നമുക്ക് ക്രമീകരിക്കാം. നിങ്ങളുടെ സാഹചര്യം പരിശോധിക്കുന്നതിനായി ബന്ധപ്പെട്ട വ്യാപാര രേഖകൾ ദയവായി കൊണ്ടുവരിക."
+      }
+    },
+    {
+      "number": 10,
+      "speaker": "Small business owner",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_10_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "ശരി. ആവശ്യമായ രേഖകളുമായി ഞാൻ വരാം. എന്റെ വ്യാപാരത്തിന് ലഭ്യമായ ഇളവുകളെക്കുറിച്ചും സഹായങ്ങളെക്കുറിച്ചും വ്യക്തമായി മനസ്സിലാക്കാൻ ഞാൻ ആഗ്രഹിക്കുന്നു."
+      },
+      "answer": {
+        "file": "answers/seg_10_english_answer.mp3",
+        "language": "English",
+        "text": "All right. I will come with the necessary documents. I would like to clearly understand the concessions and assistance available for my business."
+      }
+    }
+  ],
+  "source_url": "https://chatgpt.com/s/t_6b191e51705c819195f7565765b27992",
+  "source_dialogue": 1
+}

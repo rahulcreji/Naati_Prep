@@ -1,0 +1,200 @@
+{
+  "source_pdf": "t_6b185e35d66881919f90b3d25b231c00.chatgpt",
+  "context": "A customer meets a bank's loan manager to discuss purchasing a property. They enquire about home loan eligibility, interest rates, property valuation, required documents and repayment arrangements.",
+  "speakers": [
+    {
+      "name": "Loan Manager",
+      "language": "english",
+      "gender": "male"
+    },
+    {
+      "name": "Customer",
+      "language": "malayalam",
+      "gender": "male"
+    }
+  ],
+  "segments": [
+    {
+      "number": 1,
+      "speaker": "Loan Manager",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_1_english_question.mp3",
+        "language": "English",
+        "text": "Good morning. Welcome to our bank. How can I assist you today? Are you interested in opening an account or enquiring about a home loan?"
+      },
+      "answer": {
+        "file": "answers/seg_1_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "സുപ്രഭാതം. ഞങ്ങളുടെ ബാങ്കിലേക്ക് സ്വാഗതം. ഇന്ന് ഞാൻ നിങ്ങളെ എങ്ങനെയാണ് സഹായിക്കേണ്ടത്? ഒരു അക്കൗണ്ട് തുടങ്ങാനാണോ അതോ ഭവനവായ്പയെക്കുറിച്ച് അന്വേഷിക്കാനാണോ താത്പര്യം?"
+      }
+    },
+    {
+      "number": 2,
+      "speaker": "Customer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_2_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "ഞാൻ ഒരു വീട് വാങ്ങാൻ ആലോചിക്കുകയാണ്. അതിനായി ബാങ്കിൽ നിന്ന് ഭവനവായ്പ എടുക്കാൻ ആഗ്രഹിക്കുന്നു. വായ്പയ്ക്ക് അപേക്ഷിക്കുന്നതിനുള്ള നടപടിക്രമങ്ങളും യോഗ്യതാ മാനദണ്ഡങ്ങളും അറിയണം."
+      },
+      "answer": {
+        "file": "answers/seg_2_english_answer.mp3",
+        "language": "English",
+        "text": "I am planning to buy a house and would like to obtain a home loan from the bank for that. I would like to know the application procedures and eligibility criteria."
+      }
+    },
+    {
+      "number": 3,
+      "speaker": "Loan Manager",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_3_english_question.mp3",
+        "language": "English",
+        "text": "Certainly. I am the loan manager, and I can guide you through the process. Have you already selected a house, or are you still searching for one?"
+      },
+      "answer": {
+        "file": "answers/seg_3_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "തീർച്ചയായും. ഞാൻ വായ്പാ കാര്യനിർവാഹകനാണ്. ഈ നടപടിക്രമങ്ങളിൽ ഞാൻ നിങ്ങളെ സഹായിക്കാം. നിങ്ങൾ ഇതിനകം ഒരു വീട് തിരഞ്ഞെടുത്തിട്ടുണ്ടോ അതോ ഇപ്പോഴും അന്വേഷിക്കുകയാണോ?"
+      }
+    },
+    {
+      "number": 4,
+      "speaker": "Customer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_4_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "അതെ അനുയോജ്യമായ ഒരു വീട് കണ്ടെത്തിയിട്ടുണ്ട്. അതിന്റെ വിലയും സ്ഥലവും എനിക്ക് ഇഷ്ടപ്പെട്ടു. വിൽപ്പനക്കാരനുമായി പ്രാഥമികമായി സംസാരിക്കുകയും വാങ്ങുന്നതിനെക്കുറിച്ച് ധാരണയിലെത്തുകയും ചെയ്തിട്ടുണ്ട്."
+      },
+      "answer": {
+        "file": "answers/seg_4_english_answer.mp3",
+        "language": "English",
+        "text": "Yes, I have found a suitable house. I like its price and location. I have also had an initial discussion with the seller and reached an understanding about the purchase."
+      }
+    },
+    {
+      "number": 5,
+      "speaker": "Loan Manager",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_5_english_question.mp3",
+        "language": "English",
+        "text": "That is good. Before approving the loan, the bank will assess your financial position and arrange a property valuation. This helps us determine the suitable loan amount."
+      },
+      "answer": {
+        "file": "answers/seg_5_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "അത് നല്ലതാണ്. വായ്പ അനുവദിക്കുന്നതിന് മുൻപ് ബാങ്ക് നിങ്ങളുടെ സാമ്പത്തിക സ്ഥിതി വിലയിരുത്തുകയും വസ്തുവിന്റെ മൂല്യനിർണയം നടത്തുകയും ചെയ്യും. അനുയോജ്യമായ വായ്പാത്തുക നിശ്ചയിക്കാൻ ഇത് ഞങ്ങളെ സഹായിക്കും."
+      }
+    },
+    {
+      "number": 6,
+      "speaker": "Customer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_6_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "വായ്പയ്ക്ക് അപേക്ഷിക്കുന്നതിന് എന്തെല്ലാം രേഖകളാണ് സമർപ്പിക്കേണ്ടത്? എന്റെ വരുമാനത്തിന്റെ തെളിവ്, ബാങ്ക് അക്കൗണ്ട് വിവരങ്ങൾ, തൊഴിൽ സംബന്ധമായ രേഖകൾ എന്നിവ നൽകേണ്ടതുണ്ടോ?"
+      },
+      "answer": {
+        "file": "answers/seg_6_english_answer.mp3",
+        "language": "English",
+        "text": "What documents do I need to submit to apply for the loan? Do I need to provide proof of my income, bank account details and employment-related documents?"
+      }
+    },
+    {
+      "number": 7,
+      "speaker": "Loan Manager",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_7_english_question.mp3",
+        "language": "English",
+        "text": "Yes, you will need identification documents, income statements, recent bank statements and employment details. We may also require the property's sale agreement and valuation documents."
+      },
+      "answer": {
+        "file": "answers/seg_7_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "അതെ തിരിച്ചറിയൽ രേഖകൾ, വരുമാന രേഖകൾ, സമീപകാല ബാങ്ക് ഇടപാട് വിവരങ്ങൾ, തൊഴിൽ വിവരങ്ങൾ എന്നിവ ആവശ്യമാണ്. വസ്തുവിന്റെ വിൽപ്പന കരാറും മൂല്യനിർണയ രേഖകളും ഞങ്ങൾക്ക് ആവശ്യമായി വന്നേക്കാം."
+      }
+    },
+    {
+      "number": 8,
+      "speaker": "Customer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_8_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "മനസ്സിലായി. വായ്പയുടെ പലിശനിരക്ക് എത്രയായിരിക്കും? സ്ഥിരമായ പലിശനിരക്കും മാറിക്കൊണ്ടിരിക്കുന്ന പലിശനിരക്കും തമ്മിൽ എന്തെങ്കിലും വ്യത്യാസമുണ്ടോ?"
+      },
+      "answer": {
+        "file": "answers/seg_8_english_answer.mp3",
+        "language": "English",
+        "text": "Understood. What will be the interest rate of the loan? Is there any difference between a fixed interest rate and a variable interest rate?"
+      }
+    },
+    {
+      "number": 9,
+      "speaker": "Loan Manager",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_9_english_question.mp3",
+        "language": "English",
+        "text": "The interest rate depends on your financial profile and the loan product selected. A fixed rate remains unchanged for an agreed period, while a variable rate may fluctuate."
+      },
+      "answer": {
+        "file": "answers/seg_9_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "പലിശനിരക്ക് നിങ്ങളുടെ സാമ്പത്തിക സ്ഥിതിയെയും തിരഞ്ഞെടുക്കുന്ന വായ്പാ പദ്ധതിയെയും ആശ്രയിച്ചിരിക്കും. സ്ഥിരമായ നിരക്ക് സമ്മതിച്ച നിശ്ചിത കാലയളവിൽ മാറ്റമില്ലാതെ തുടരും. എന്നാൽ മാറിക്കൊണ്ടിരിക്കുന്ന നിരക്കിൽ വ്യതിയാനങ്ങൾ ഉണ്ടായേക്കാം."
+      }
+    },
+    {
+      "number": 10,
+      "speaker": "Customer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_10_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "വായ്പ തിരിച്ചടയ്ക്കുന്നതിനുള്ള കാലാവധി എത്രയായിരിക്കും? കൂടാതെ മുൻകൂട്ടി വായ്പ തിരിച്ചടച്ചാൽ അധിക നിരക്കുകളോ പിഴയോ നൽകേണ്ടിവരുമോ?"
+      },
+      "answer": {
+        "file": "answers/seg_10_english_answer.mp3",
+        "language": "English",
+        "text": "What will be the repayment period for the loan? Also, would I have to pay any additional charges or penalties if I repay the loan early?"
+      }
+    },
+    {
+      "number": 11,
+      "speaker": "Loan Manager",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_11_english_question.mp3",
+        "language": "English",
+        "text": "Repayment periods depend on the loan agreement. Any early repayment charges will be explained before you sign. We can also discuss suitable monthly instalments based on your income."
+      },
+      "answer": {
+        "file": "answers/seg_11_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "തിരിച്ചടവ് കാലാവധി വായ്പാ കരാറിനെ ആശ്രയിച്ചിരിക്കും. മുൻകൂട്ടിയുള്ള തിരിച്ചടവിന് എന്തെങ്കിലും അധിക നിരക്കുകൾ ഉണ്ടെങ്കിൽ നിങ്ങൾ ഒപ്പിടുന്നതിന് മുൻപ് അത് വിശദീകരിക്കും. നിങ്ങളുടെ വരുമാനത്തെ അടിസ്ഥാനമാക്കി അനുയോജ്യമായ പ്രതിമാസ ഗഡുക്കളെക്കുറിച്ചും നമുക്ക് ചർച്ച ചെയ്യാം."
+      }
+    },
+    {
+      "number": 12,
+      "speaker": "Customer",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_12_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "വളരെ നന്ദി. ആവശ്യമായ രേഖകൾ ശേഖരിച്ച് ഞാൻ അപേക്ഷ സമർപ്പിക്കാം. വായ്പയുടെ നിബന്ധനകളും എല്ലാ ചെലവുകളും പരിശോധിച്ച ശേഷം തുടർനടപടികൾ സ്വീകരിക്കാം."
+      },
+      "answer": {
+        "file": "answers/seg_12_english_answer.mp3",
+        "language": "English",
+        "text": "Thank you very much. I will collect the required documents and submit the application. I will proceed further after reviewing the loan terms and all the costs."
+      }
+    }
+  ],
+  "source_url": "https://chatgpt.com/s/t_6b185e35d66881919f90b3d25b231c00",
+  "source_dialogue": 1
+}

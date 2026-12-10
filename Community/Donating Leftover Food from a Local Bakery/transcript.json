@@ -1,0 +1,200 @@
+{
+  "source_pdf": "t_6b18589b43dc8191b7acc289445ca402.chatgpt",
+  "context": "A bakery owner contacts a community organisation to arrange donations of leftover bread and other food items to people in need.",
+  "speakers": [
+    {
+      "name": "Bakery Owner",
+      "language": "english",
+      "gender": "male"
+    },
+    {
+      "name": "Community Organisation Representative",
+      "language": "malayalam",
+      "gender": "male"
+    }
+  ],
+  "segments": [
+    {
+      "number": 1,
+      "speaker": "Bakery Owner",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_1_english_question.mp3",
+        "language": "English",
+        "text": "Good morning. I'm the owner of a local bakery. We often have leftover bread and other food items at the end of the day. I'd like to discuss donating them."
+      },
+      "answer": {
+        "file": "answers/seg_1_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "സുപ്രഭാതം. ഞാൻ ഒരു പ്രാദേശിക പലഹാരക്കടയുടെ ഉടമയാണ്. ദിവസാവസാനം പലപ്പോഴും റൊട്ടിയും മറ്റ് ഭക്ഷ്യവസ്തുക്കളും ബാക്കിവരാറുണ്ട്. അവ സംഭാവന ചെയ്യുന്നതിനെക്കുറിച്ച് സംസാരിക്കാൻ ഞാൻ ആഗ്രഹിക്കുന്നു."
+      }
+    },
+    {
+      "number": 2,
+      "speaker": "Community Organisation Representative",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_2_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "അത് വളരെ നല്ലൊരു ആശയമാണ്. ഭക്ഷണം പാഴാകുന്നത് തടയുന്നതിനൊപ്പം സാമ്പത്തികമായി ബുദ്ധിമുട്ടനുഭവിക്കുന്നവരെ സഹായിക്കാനും ഇതിലൂടെ കഴിയും. ദിവസവും ഏകദേശം എത്രത്തോളം ഭക്ഷണമാണ് ബാക്കിവരുന്നത്?"
+      },
+      "answer": {
+        "file": "answers/seg_2_english_answer.mp3",
+        "language": "English",
+        "text": "That's a great idea. Along with preventing food waste, this can help support people facing financial difficulties. Approximately how much food is left over each day?"
+      }
+    },
+    {
+      "number": 3,
+      "speaker": "Bakery Owner",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_3_english_question.mp3",
+        "language": "English",
+        "text": "We usually have several bags of bread and pastries remaining. Our bakery closes at 3:00 in the afternoon, and most items are still fresh."
+      },
+      "answer": {
+        "file": "answers/seg_3_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "സാധാരണയായി നിരവധി സഞ്ചികളിലായി റൊട്ടിയും പലഹാരങ്ങളും ബാക്കിവരാറുണ്ട്. ഞങ്ങളുടെ പലഹാരക്കട ഉച്ചകഴിഞ്ഞ് മൂന്നു മണിക്ക് അടയ്ക്കും. അപ്പോഴും മിക്ക സാധനങ്ങളും പുതിയതായിരിക്കും."
+      }
+    },
+    {
+      "number": 4,
+      "speaker": "Community Organisation Representative",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_4_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "മനസ്സിലായി. ഭക്ഷണം പാഴാകുന്നത് തടയുന്നതിനായി പ്രവർത്തിക്കുന്ന ഞങ്ങളുടെ സംഘടനയ്ക്ക് ഇത്തരം സംഭാവനകൾ വളരെ പ്രയോജനപ്പെടും. എന്നാൽ ഭക്ഷണത്തിന്റെ ഗുണനിലവാരവും ഉപയോഗിക്കാവുന്ന അവസാന തീയതിയും ഉറപ്പാക്കണം."
+      },
+      "answer": {
+        "file": "answers/seg_4_english_answer.mp3",
+        "language": "English",
+        "text": "I understand. Such donations would be very useful to our organisation, which works to prevent food waste. However, we must ensure the food's quality and expiry date."
+      }
+    },
+    {
+      "number": 5,
+      "speaker": "Bakery Owner",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_5_english_question.mp3",
+        "language": "English",
+        "text": "Certainly. Our staff can separate the fresh items and check their expiry dates before packing them. We want to ensure everything is safe for consumption."
+      },
+      "answer": {
+        "file": "answers/seg_5_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "തീർച്ചയായും. ഞങ്ങളുടെ ജീവനക്കാർക്ക് നല്ല സാധനങ്ങൾ വേർതിരിച്ച് അവയുടെ കാലാവധി പരിശോധിച്ച ശേഷം പൊതിയാൻ കഴിയും. എല്ലാം ഭക്ഷ്യയോഗ്യമാണെന്ന് ഉറപ്പാക്കാൻ ഞങ്ങൾ ആഗ്രഹിക്കുന്നു."
+      }
+    },
+    {
+      "number": 6,
+      "speaker": "Community Organisation Representative",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_6_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "നന്ദി. ഭക്ഷണം ശേഖരിക്കുന്നതിനായി ഞങ്ങളുടെ സന്നദ്ധപ്രവർത്തകർക്ക് ദിവസവും ഉച്ചകഴിഞ്ഞ് എത്താൻ കഴിയും. ഞങ്ങളുടെ സന്നദ്ധപ്രവർത്തകർ പ്രാദേശിക സ്ഥാപനങ്ങളിൽ നിന്ന് പതിവായി ഭക്ഷണം ശേഖരിച്ച് സ്ഥിരമായി ഭക്ഷണം വാങ്ങാൻ കഴിയാത്ത കുടുംബങ്ങൾക്കും അഭയകേന്ദ്രങ്ങൾക്കും എത്തിച്ചുനൽകാറുണ്ട്."
+      },
+      "answer": {
+        "file": "answers/seg_6_english_answer.mp3",
+        "language": "English",
+        "text": "Thank you. Our volunteers can come every afternoon to collect the food. Our volunteers regularly collect food from local businesses and deliver it to shelters and families who cannot afford regular meals."
+      }
+    },
+    {
+      "number": 7,
+      "speaker": "Bakery Owner",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_7_english_question.mp3",
+        "language": "English",
+        "text": "That's wonderful. Do we need to provide containers or packaging materials for transporting the food? It's also important to maintain the correct storage temperature."
+      },
+      "answer": {
+        "file": "answers/seg_7_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "വളരെ നല്ലത്. ഭക്ഷണം കൊണ്ടുപോകുന്നതിനുള്ള പാത്രങ്ങളോ പൊതിയുന്ന സാധനങ്ങളോ ഞങ്ങൾ നൽകേണ്ടതുണ്ടോ? കൂടാതെ ഭക്ഷണം ശരിയായ താപനിലയിൽ സൂക്ഷിക്കേണ്ടതും പ്രധാനമാണ്."
+      }
+    },
+    {
+      "number": 8,
+      "speaker": "Community Organisation Representative",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_8_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "ആവശ്യമായ ഭക്ഷണപ്പാത്രങ്ങളും താപനില നിലനിർത്തുന്ന സഞ്ചികളും ഞങ്ങൾ കൊണ്ടുവരാം. ശേഖരണം ആസൂത്രണം ചെയ്യുന്നതിനായി ദിവസവും ഏകദേശം എത്രത്തോളം ഭക്ഷണം ലഭ്യമാകുമെന്ന് ഞങ്ങളെ അറിയിക്കാമോ?"
+      },
+      "answer": {
+        "file": "answers/seg_8_english_answer.mp3",
+        "language": "English",
+        "text": "We can bring suitable food containers and insulated bags. Could you inform us about the approximate quantity available daily so we can plan the collections?"
+      }
+    },
+    {
+      "number": 9,
+      "speaker": "Bakery Owner",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_9_english_question.mp3",
+        "language": "English",
+        "text": "Certainly. The quantity of leftover food may vary each day. However, our staff can separate the items and prepare them for your volunteers."
+      },
+      "answer": {
+        "file": "answers/seg_9_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "തീർച്ചയായും. ദിവസവും ബാക്കിവരുന്ന ഭക്ഷണത്തിന്റെ അളവ് ഒരുപോലെയായിരിക്കില്ല. എങ്കിലും ഞങ്ങളുടെ ജീവനക്കാർക്ക് സാധനങ്ങൾ വേർതിരിച്ച് നിങ്ങളുടെ സന്നദ്ധപ്രവർത്തകർക്കായി തയ്യാറാക്കിവെക്കാൻ കഴിയും."
+      }
+    },
+    {
+      "number": 10,
+      "speaker": "Community Organisation Representative",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_10_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "അടുത്ത ആഴ്ച പരീക്ഷണാടിസ്ഥാനത്തിൽ ഭക്ഷണം ശേഖരിച്ചുകൊണ്ട് നമുക്ക് ആരംഭിക്കാം. എല്ലാം സുഗമമായി നടക്കുകയാണെങ്കിൽ നിങ്ങളുടെ പലഹാരക്കടയുമായി സ്ഥിരമായ ഒരു സംഭാവനാ ക്രമീകരണം ഏർപ്പെടുത്താം."
+      },
+      "answer": {
+        "file": "answers/seg_10_english_answer.mp3",
+        "language": "English",
+        "text": "We can start with a trial collection next week. If everything goes smoothly, we can establish a regular donation arrangement with your bakery."
+      }
+    },
+    {
+      "number": 11,
+      "speaker": "Bakery Owner",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_11_english_question.mp3",
+        "language": "English",
+        "text": "I'm pleased with that arrangement. This initiative will help reduce food waste and support disadvantaged families. Let's begin making the necessary arrangements."
+      },
+      "answer": {
+        "file": "answers/seg_11_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "എനിക്ക് ആ ക്രമീകരണത്തിൽ സന്തോഷമുണ്ട്. ഭക്ഷണം പാഴാകുന്നത് കുറയ്ക്കാനും ബുദ്ധിമുട്ടനുഭവിക്കുന്ന കുടുംബങ്ങൾക്ക് പിന്തുണ നൽകാനും ഈ സംരംഭം സഹായിക്കും. ആവശ്യമായ ക്രമീകരണങ്ങൾ നമുക്ക് ആരംഭിക്കാം."
+      }
+    },
+    {
+      "number": 12,
+      "speaker": "Community Organisation Representative",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_12_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "തീർച്ചയായും. അടുത്ത ആഴ്ചത്തെ ആദ്യ ശേഖരണത്തിനായുള്ള വിശദാംശങ്ങൾ ഞാൻ ഉടൻ തന്നെ അറിയിക്കാം. നിങ്ങളോടൊപ്പം പ്രവർത്തിക്കാൻ ഞങ്ങൾ കാത്തിരിക്കുന്നു."
+      },
+      "answer": {
+        "file": "answers/seg_12_english_answer.mp3",
+        "language": "English",
+        "text": "Certainly. I will provide the details for next week's first collection shortly. We look forward to working with you."
+      }
+    }
+  ],
+  "source_url": "https://chatgpt.com/s/t_6b18589b43dc8191b7acc289445ca402",
+  "source_dialogue": 1
+}

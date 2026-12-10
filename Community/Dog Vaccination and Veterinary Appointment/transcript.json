@@ -1,0 +1,200 @@
+{
+  "source_pdf": "t_6b185e9e1da88191a630477a2e93ba7f.chatgpt",
+  "context": "A pet owner contacts a veterinary clinic to enquire about vaccinations for their dog, confirm its vaccination history, arrange an appointment and understand the precautions to follow after vaccination.",
+  "speakers": [
+    {
+      "name": "Clinic Staff",
+      "language": "english",
+      "gender": "male"
+    },
+    {
+      "name": "Pet Owner",
+      "language": "malayalam",
+      "gender": "male"
+    }
+  ],
+  "segments": [
+    {
+      "number": 1,
+      "speaker": "Clinic Staff",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_1_english_question.mp3",
+        "language": "English",
+        "text": "Good morning. Welcome to Green Paws Veterinary Clinic. How can I help you today? Are you calling to arrange an appointment for your dog?"
+      },
+      "answer": {
+        "file": "answers/seg_1_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "സുപ്രഭാതം. ഗ്രീൻ പോസ് മൃഗാശുപത്രിയിലേക്ക് സ്വാഗതം. ഇന്ന് നിങ്ങളെ എങ്ങനെയാണ് സഹായിക്കേണ്ടത്? നിങ്ങളുടെ നായയ്ക്കായി കൂടിക്കാഴ്ചയ്ക്ക് സമയം നിശ്ചയിക്കാനാണോ വിളിക്കുന്നത്?"
+      }
+    },
+    {
+      "number": 2,
+      "speaker": "Pet Owner",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_2_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "അതെ. എന്റെ നായയ്ക്ക് പ്രതിരോധ കുത്തിവയ്പ്പ് നൽകേണ്ടതുണ്ട്. അതിന്റെ മുൻപത്തെ കുത്തിവയ്പ്പ് വിവരങ്ങൾ പരിശോധിക്കാനും അടുത്ത കുത്തിവയ്പ്പ് എപ്പോഴാണ് നൽകേണ്ടതെന്ന് അറിയാനുമാണ് വിളിക്കുന്നത്."
+      },
+      "answer": {
+        "file": "answers/seg_2_english_answer.mp3",
+        "language": "English",
+        "text": "Yes. My dog needs vaccinations. I am calling to check its vaccination history and find out when the next dose is due."
+      }
+    },
+    {
+      "number": 3,
+      "speaker": "Clinic Staff",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_3_english_question.mp3",
+        "language": "English",
+        "text": "Certainly. Could you provide your dog's name, date of birth and approximate age? I will check the records and help you determine which vaccinations are required."
+      },
+      "answer": {
+        "file": "answers/seg_3_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "തീർച്ചയായും. നിങ്ങളുടെ നായയുടെ പേര്, ജനനത്തീയതി, ഏകദേശ പ്രായം എന്നിവ പറയാമോ? ഞാൻ രേഖകൾ പരിശോധിച്ച് ഏതൊക്കെ പ്രതിരോധ കുത്തിവയ്പ്പുകളാണ് ആവശ്യമെന്ന് കണ്ടെത്താൻ സഹായിക്കാം."
+      }
+    },
+    {
+      "number": 4,
+      "speaker": "Pet Owner",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_4_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "അവന്റെ പേര് റോക്കി എന്നാണ്. അവന് ഏകദേശം ഇരുപത്തിരണ്ട് മാസം പ്രായമുണ്ട്. മുൻപ് ചില പ്രതിരോധ കുത്തിവയ്പ്പുകൾ നൽകിയിട്ടുണ്ട്. എന്നാൽ അടുത്ത കുത്തിവയ്പ്പ് എപ്പോഴാണെന്ന് ഉറപ്പില്ല."
+      },
+      "answer": {
+        "file": "answers/seg_4_english_answer.mp3",
+        "language": "English",
+        "text": "His name is Rocky. He is approximately 22 months old. He has received some vaccinations before, but I am not sure when the next dose is due."
+      }
+    },
+    {
+      "number": 5,
+      "speaker": "Clinic Staff",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_5_english_question.mp3",
+        "language": "English",
+        "text": "Do you have the previous vaccination certificate or medical records? These will help us identify which vaccines have already been administered and whether any boosters are required."
+      },
+      "answer": {
+        "file": "answers/seg_5_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "മുമ്പ് നൽകിയ പ്രതിരോധ കുത്തിവയ്പ്പുകളുടെ സാക്ഷ്യപത്രമോ ചികിത്സാ രേഖകളോ നിങ്ങളുടെ പക്കലുണ്ടോ? ഏതൊക്കെ കുത്തിവയ്പ്പുകളാണ് ഇതിനകം നൽകിയതെന്നും തുടർ കുത്തിവയ്പ്പുകൾ ആവശ്യമുണ്ടോയെന്നും കണ്ടെത്താൻ അവ ഞങ്ങളെ സഹായിക്കും."
+      }
+    },
+    {
+      "number": 6,
+      "speaker": "Pet Owner",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_6_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "അതെ. മുൻപത്തെ പ്രതിരോധ കുത്തിവയ്പ്പ് രേഖകൾ എന്റെ പക്കലുണ്ട്. നായ്ക്കളിൽ കാണപ്പെടുന്ന കനൈൻ ഡിസ്റ്റംപർ, പാർവോവൈറസ് തുടങ്ങിയ രോഗങ്ങൾക്കെതിരെയുള്ള കുത്തിവയ്പ്പുകൾ നൽകിയിട്ടുണ്ടോ എന്നും പരിശോധിക്കാൻ ഞാൻ ആഗ്രഹിക്കുന്നു."
+      },
+      "answer": {
+        "file": "answers/seg_6_english_answer.mp3",
+        "language": "English",
+        "text": "Yes. I have the previous vaccination records. I would also like to check whether he has received vaccinations against diseases such as canine distemper and parvovirus."
+      }
+    },
+    {
+      "number": 7,
+      "speaker": "Clinic Staff",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_7_english_question.mp3",
+        "language": "English",
+        "text": "That is helpful. Please bring those records when you visit. The veterinarian will review them and recommend any necessary vaccinations based on your dog's medical history."
+      },
+      "answer": {
+        "file": "answers/seg_7_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "അത് സഹായകരമാണ്. വരുമ്പോൾ ആ രേഖകൾ കൊണ്ടുവരിക. മൃഗവൈദ്യൻ അവ പരിശോധിച്ച് നിങ്ങളുടെ നായയുടെ ചികിത്സാ ചരിത്രത്തിന്റെ അടിസ്ഥാനത്തിൽ ആവശ്യമായ പ്രതിരോധ കുത്തിവയ്പ്പുകൾ നിർദേശിക്കും."
+      }
+    },
+    {
+      "number": 8,
+      "speaker": "Pet Owner",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_8_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "ശരി. ഈ ആഴ്ച തന്നെ കൂടിക്കാഴ്ചയ്ക്ക് സമയം ലഭിക്കുമോ? കൂടാതെ പ്രതിരോധ കുത്തിവയ്പ്പുകൾക്ക് ശേഷം വീണ്ടും ആശുപത്രിയിൽ വരേണ്ടതുണ്ടോ എന്നും അറിയാൻ ആഗ്രഹിക്കുന്നു."
+      },
+      "answer": {
+        "file": "answers/seg_8_english_answer.mp3",
+        "language": "English",
+        "text": "Alright. Is an appointment available this week? I would also like to know whether another visit to the clinic is necessary after the vaccinations."
+      }
+    },
+    {
+      "number": 9,
+      "speaker": "Clinic Staff",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_9_english_question.mp3",
+        "language": "English",
+        "text": "We have an available appointment on Wednesday morning. The veterinarian will confirm the vaccination schedule and let you know whether a booster or follow-up visit is required."
+      },
+      "answer": {
+        "file": "answers/seg_9_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "ബുധനാഴ്ച രാവിലെ കൂടിക്കാഴ്ചയ്ക്ക് സമയം ലഭ്യമാണ്. മൃഗവൈദ്യൻ പ്രതിരോധ കുത്തിവയ്പ്പുകളുടെ സമയക്രമം സ്ഥിരീകരിക്കുകയും തുടർ കുത്തിവയ്പ്പോ തുടർ സന്ദർശനമോ ആവശ്യമുണ്ടോ എന്ന് അറിയിക്കുകയും ചെയ്യും."
+      }
+    },
+    {
+      "number": 10,
+      "speaker": "Pet Owner",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_10_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "പ്രതിരോധ കുത്തിവയ്പ്പ് നൽകിയതിനുശേഷം എന്തെങ്കിലും പാർശ്വഫലങ്ങൾ ഉണ്ടാകുമോ? കുത്തിവയ്പ്പിന് ശേഷം നായയ്ക്ക് ക്ഷീണമോ ഉറക്കച്ചടവോ അനുഭവപ്പെടുകയാണെങ്കിൽ ഞാൻ എന്താണ് ചെയ്യേണ്ടത്?"
+      },
+      "answer": {
+        "file": "answers/seg_10_english_answer.mp3",
+        "language": "English",
+        "text": "Are there any side effects after vaccination? What should I do if my dog feels tired or sleepy after receiving the injection?"
+      }
+    },
+    {
+      "number": 11,
+      "speaker": "Clinic Staff",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_11_english_question.mp3",
+        "language": "English",
+        "text": "Some dogs may feel slightly tired or sleepy after vaccination. Allow him to rest, provide fresh water and monitor his condition. Contact us if you notice concerning symptoms."
+      },
+      "answer": {
+        "file": "answers/seg_11_malayalam_answer.mp3",
+        "language": "Malayalam",
+        "text": "പ്രതിരോധ കുത്തിവയ്പ്പിന് ശേഷം ചില നായ്ക്കൾക്ക് നേരിയ ക്ഷീണമോ ഉറക്കച്ചടവോ അനുഭവപ്പെടാം. അവനെ വിശ്രമിക്കാൻ അനുവദിക്കുകയും ശുദ്ധജലം നൽകുകയും ആരോഗ്യനില നിരീക്ഷിക്കുകയും ചെയ്യുക. ആശങ്കയുണ്ടാക്കുന്ന ലക്ഷണങ്ങൾ കണ്ടാൽ ഞങ്ങളെ ബന്ധപ്പെടുക."
+      }
+    },
+    {
+      "number": 12,
+      "speaker": "Pet Owner",
+      "speaker_gender": "male",
+      "question": {
+        "file": "questions/seg_12_malayalam_question.mp3",
+        "language": "Malayalam",
+        "text": "മനസ്സിലായി. അവന് സാധാരണപോലെ ഭക്ഷണം നൽകാമോ? വ്യായാമത്തിനും ഓട്ടത്തിനും എന്തെങ്കിലും നിയന്ത്രണമുണ്ടോ? നിങ്ങൾ നൽകുന്ന നിർദേശങ്ങൾ പാലിക്കുകയും നിശ്ചയിച്ച തുടർ കൂടിക്കാഴ്ചയ്ക്ക് വരികയും ചെയ്യാം."
+      },
+      "answer": {
+        "file": "answers/seg_12_english_answer.mp3",
+        "language": "English",
+        "text": "Understood. Can I feed him normally? Are there any restrictions on exercise and running? I will follow your instructions and return for the scheduled follow-up appointment."
+      }
+    }
+  ],
+  "source_url": "https://chatgpt.com/s/t_6b185e9e1da88191a630477a2e93ba7f",
+  "source_dialogue": 1
+}
